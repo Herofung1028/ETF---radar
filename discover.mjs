@@ -14,6 +14,7 @@ const LEVERAGED = /\b(2x|3x|4x|-1x|-2x|-3x|ultra|ultrapro|leveraged|inverse|shor
 
 // ---------- 美股：NASDAQ Trader 名單 ----------
 
+const NOT_COMMON = /\b(warrants?|rights?|units?|preferred|preference|notes?|debentures?|bonds?|depositary shares? each representing .* preferred)\b|%/i;
 export function parseNasdaq(txt) {
   const lines = txt.split(/\r?\n/).filter((l) => l.includes('|'));
   const head = lines.shift().split('|').map((h) => h.trim());
@@ -22,11 +23,13 @@ export function parseNasdaq(txt) {
   const out = [];
   for (const l of lines) {
     const f = l.split('|');
-    if (f[col('ETF')] !== 'Y' || f[col('Test Issue')] !== 'N') continue;
-    const symbol = (f[iSym] ?? '').trim();
-    if (!/^[A-Z]{1,5}$/.test(symbol)) continue;
+    if (f[col('Test Issue')] !== 'N') continue;
+    const raw = (f[iSym] ?? '').trim();
+    if (!/^[A-Z]{1,5}(\.[A-Z])?$/.test(raw)) continue;
     const name = (f[col('Security Name')] ?? '').trim();
-    out.push({ symbol, market: 'US', name, leveraged: LEVERAGED.test(name) });
+    const etf = f[col('ETF')] === 'Y';
+    if (!etf && NOT_COMMON.test(name)) continue;
+    out.push({ symbol: raw.replace('.', '-'), market: 'US', kind: etf ? 'etf' : 'stock', name, leveraged: etf && LEVERAGED.test(name) });
   }
   return out;
 }
@@ -91,16 +94,22 @@ export function parseHkex(rows) {
   const iCat = col(/^category/);
   const iSub = col(/sub-?category/);
   const iCur = col(/trading currency/);
+  const iIsin = col(/isin/);
   const out = [];
   for (const r of rows.slice(hi + 1)) {
-    const cat = `${r[iCat] ?? ''} ${r[iSub] ?? ''}`;
-    if (!/exchange traded/i.test(cat)) continue;
+    const cat = `${r[iCat] ?? ''} | ${r[iSub] ?? ''}`;
+    let kind = null;
+    if (/exchange traded/i.test(cat)) kind = 'etf';
+    else if (/real estate investment trust/i.test(cat)) kind = 'stock';
+    else if (/equity/i.test(r[iCat] ?? '') && /main board/i.test(r[iSub] ?? '')) kind = 'stock';
+    if (!kind) continue;
     const code = parseInt(r[iCode], 10);
     if (!Number.isFinite(code)) continue;
     if (iCur >= 0 && r[iCur] && !/HKD/i.test(r[iCur])) continue; // 只取港元櫃台
     if (code >= 80000) continue; // 人民幣（8xxxx）及美元（9xxxx）櫃台
     const name = (r[iName] ?? '').toString().trim();
-    out.push({ symbol: String(code).padStart(4, '0') + '.HK', market: 'HK', name, leveraged: /leveraged|inverse/i.test(cat) || LEVERAGED.test(name) });
+    const isin = iIsin >= 0 ? (r[iIsin] ?? '').toString().trim() : '';
+    out.push({ symbol: String(code).padStart(4, '0') + '.HK', market: 'HK', kind, name, leveraged: kind === 'etf' && (/leveraged|inverse/i.test(cat) || LEVERAGED.test(name)), hshare: kind === 'stock' && /^CNE/i.test(isin) });
   }
   return out;
 }
@@ -132,7 +141,7 @@ async function fetchMeta(symbols) {
         if (!res.ok) throw Object.assign(new Error('HTTP ' + res.status), { fatal: true });
         for (const q of (await res.json())?.quoteResponse?.result ?? []) {
           const y = q.trailingAnnualDividendYield ?? (q.dividendYield != null ? q.dividendYield / 100 : null) ?? (q.yield != null ? q.yield / 100 : null);
-          meta.set(q.symbol, { aum: q.netAssets ?? q.totalAssets ?? null, yieldHint: y, currency: q.currency ?? null, name: q.longName ?? q.shortName ?? null });
+          meta.set(q.symbol, { type: q.quoteType ?? null, aum: q.netAssets ?? q.totalAssets ?? null, mcap: q.marketCap ?? null, yieldHint: y, currency: q.currency ?? null, name: q.longName ?? q.shortName ?? null });
         }
         break;
       } catch (e) {
@@ -145,7 +154,9 @@ async function fetchMeta(symbols) {
       }
     }
     if (fails >= 5 && meta.size === 0) throw new Error('Yahoo 報價接口連續失敗');
+    if ((i / 50) % 40 === 39) console.log(`  已查詢 ${i + 50}/${symbols.length}`);
   }
+  meta.fails = fails;
   return meta;
 }
 
@@ -160,9 +171,17 @@ async function getText(url) {
 async function main() {
   const cfg = JSON.parse(readFileSync(new URL('./etfs.json', ROOT), 'utf8'));
   const d = cfg.settings.discover;
+  const today = new Date().toISOString().slice(0, 10);
   const up = new URL('./universe.json', ROOT);
   const old = existsSync(up) ? JSON.parse(readFileSync(up, 'utf8')) : { etfs: [] };
+  const firstV3 = old.v !== 3; // 第一次用 v3：不把全部標的標成「新納入」
   const oldBy = new Map(old.etfs.map((e) => [e.symbol, e]));
+  const sp = new URL('./data/state.json', ROOT);
+  const state = existsSync(sp) ? JSON.parse(readFileSync(sp, 'utf8')) : { items: {} };
+  const evicted = (sym) => {
+    const it = state.items?.[sym];
+    return !!(it?.evictedAt && (Date.parse(today) - Date.parse(it.evictedAt)) / 86400000 < d.reentryDays);
+  };
   const sources = {};
 
   let us;
@@ -170,62 +189,110 @@ async function main() {
     const a = parseNasdaq(await getText('https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt'));
     const b = parseNasdaq(await getText('https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt'));
     us = [...new Map([...a, ...b].map((e) => [e.symbol, e])).values()];
-    if (us.length < 500) throw new Error(`只得 ${us.length} 隻，數目不合理`);
-    sources.us = { ok: true, count: us.length };
+    if (us.filter((e) => e.kind === 'etf').length < 500) throw new Error('ETF 數目不合理');
+    sources.us = { ok: true, etf: us.filter((e) => e.kind === 'etf').length, stock: us.filter((e) => e.kind === 'stock').length };
   } catch (e) {
     us = old.etfs.filter((x) => x.market === 'US');
     sources.us = { ok: false, count: us.length, error: e.message };
   }
 
+  // 港股：先試港交所名單（有類別及 ISIN）；失敗就直接向 Yahoo 查 0001 至 9999 全部代號
   let hk;
-  try {
-    const r = await fetch('https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx', { headers: { 'User-Agent': UA } });
-    if (!r.ok) throw new Error('HTTP ' + r.status);
-    hk = parseHkex(xlsxRows(Buffer.from(await r.arrayBuffer())));
-    if (hk.length < 50) throw new Error(`只得 ${hk.length} 隻，數目不合理`);
-    sources.hk = { ok: true, count: hk.length };
-  } catch (e) {
-    hk = old.etfs.filter((x) => x.market === 'HK');
-    sources.hk = { ok: false, count: hk.length, error: e.message };
+  let hkScan = false;
+  const hkErrors = [];
+  for (const url of ['https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx', 'https://www.hkex.com.hk/chi/services/trading/securities/securitieslists/ListOfSecurities_c.xlsx']) {
+    try {
+      const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: '*/*' }, signal: AbortSignal.timeout(60000) });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const buf = Buffer.from(await r.arrayBuffer());
+      const list = parseHkex(xlsxRows(buf));
+      if (list.filter((e) => e.kind === 'etf').length < 50) throw new Error(`只認到 ${list.filter((e) => e.kind === 'etf').length} 隻 ETF（檔案 ${buf.length} bytes）`);
+      hk = list;
+      break;
+    } catch (e) {
+      hkErrors.push(e.message);
+    }
+  }
+  if (hk) sources.hk = { ok: true, via: '港交所名單', etf: hk.filter((e) => e.kind === 'etf').length, stock: hk.filter((e) => e.kind === 'stock').length };
+  else {
+    hkScan = true;
+    hk = [];
+    for (let c = 1; c <= 9999; c++) hk.push({ symbol: String(c).padStart(4, '0') + '.HK', market: 'HK', kind: null, name: '', leveraged: c >= 7200 && c <= 7599, hshare: false });
+    sources.hk = { ok: true, via: 'Yahoo 逐個代號查詢', hkexError: hkErrors.join('；') };
   }
 
   const all = [...us, ...hk];
   let meta = null;
   try {
     meta = await fetchMeta(all.map((e) => e.symbol));
-    sources.meta = { ok: true, count: meta.size };
+    sources.meta = { ok: true, count: meta.size, failedBatches: meta.fails };
   } catch (e) {
     sources.meta = { ok: false, error: e.message };
   }
+  if (hkScan) {
+    if (meta) {
+      hk = hk.filter((e) => meta.has(e.symbol)).map((e) => {
+        const m = meta.get(e.symbol);
+        const kind = m.type === 'ETF' ? 'etf' : m.type === 'EQUITY' ? 'stock' : null;
+        return { ...e, kind, name: m.name ?? e.symbol, leveraged: kind === 'etf' && (e.leveraged || LEVERAGED.test(m.name ?? '')) };
+      }).filter((e) => e.kind);
+      sources.hk.etf = hk.filter((e) => e.kind === 'etf').length;
+      sources.hk.stock = hk.filter((e) => e.kind === 'stock').length;
+    } else {
+      hk = old.etfs.filter((x) => x.market === 'HK');
+      sources.hk = { ok: false, count: hk.length, error: '港交所名單及 Yahoo 查詢都失敗：' + hkErrors.join('；') };
+    }
+  }
 
-  const etfs = all.map((e) => {
+  const hkWht = cfg.settings.hkWht ?? {};
+  const out = [];
+  for (const e of [...us, ...hk]) {
     const m = meta?.get(e.symbol);
     const prev = oldBy.get(e.symbol);
-    const aum = m ? m.aum : prev?.aum ?? null;
-    const yieldHint = m ? m.yieldHint : prev?.yieldHint ?? null;
-    let selected;
-    if (!meta) selected = prev?.selected ?? e.market === 'HK'; // 抓不到規模：沿用上次的選擇
-    else if (e.market === 'HK') selected = !e.leveraged;
-    else selected = !e.leveraged && aum != null && aum >= d.selectMinAumUSD && (yieldHint == null || yieldHint >= d.selectMinYield);
-    return { symbol: e.symbol, market: e.market, name: e.market === 'US' && m?.name ? m.name : e.name, aum, currency: m?.currency ?? prev?.currency ?? null, yieldHint, leveraged: !!e.leveraged, selected: !!selected };
-  });
+    let ok;
+    let size = null;
+    const y = m?.yieldHint ?? null;
+    if (!meta) ok = !!prev?.selected; // 抓不到規模：沿用上次的名單
+    else if (!m) ok = false;
+    else if (e.kind === 'etf') {
+      size = m.aum;
+      if (m.type && m.type !== 'ETF') ok = false;
+      else if (e.market === 'HK') ok = !e.leveraged;
+      else ok = !e.leveraged && size != null && size >= d.selectMinAumUSD && (y == null || y >= d.selectMinYield);
+    } else {
+      size = m.mcap;
+      ok = m.type === 'EQUITY' && size != null && size >= (e.market === 'US' ? d.stockMinCapUSD : d.stockMinCapHKD) && y != null && y >= d.stockMinYield;
+    }
+    if (!ok || evicted(e.symbol)) continue;
+    out.push({
+      symbol: e.symbol, market: e.market, kind: e.kind ?? prev?.kind ?? 'etf',
+      name: m?.name && (e.market === 'US' || hkScan || /^[A-Z0-9 &\-.']+$/.test(e.name)) ? m.name : e.name || prev?.name || e.symbol,
+      aum: meta ? size : prev?.aum ?? null, currency: m?.currency ?? prev?.currency ?? null, yieldHint: meta ? y : prev?.yieldHint ?? null,
+      leveraged: !!e.leveraged, hshare: !!(e.hshare || prev?.hshare || hkWht[e.symbol]),
+      addedAt: prev ? prev.addedAt ?? null : firstV3 ? null : today, selected: true,
+    });
+  }
 
-  writeFileSync(up, JSON.stringify({ generated: new Date().toISOString(), sources, etfs }));
-  const sel = etfs.filter((e) => e.selected);
+  writeFileSync(up, JSON.stringify({ v: 3, generated: new Date().toISOString(), sources, etfs: out }));
+  const n = (mk, k) => out.filter((e) => e.market === mk && e.kind === k).length;
   console.log('來源：', JSON.stringify(sources));
-  console.log(`全市場 ${etfs.length} 隻（美股 ${us.length}、港股 ${hk.length}）；選入每日分析 ${sel.length} 隻（美股 ${sel.filter((e) => e.market === 'US').length}、港股 ${sel.filter((e) => e.market === 'HK').length}）`);
+  console.log(`選入每日分析 ${out.length} 隻：美股 ETF ${n('US', 'etf')}、美股股票 ${n('US', 'stock')}、港股 ETF ${n('HK', 'etf')}、港股股票 ${n('HK', 'stock')}（其中 H 股 ${out.filter((e) => e.hshare).length}）`);
+  const fresh = out.filter((e) => e.addedAt === today);
+  if (fresh.length) console.log('今次新納入：' + fresh.map((e) => e.symbol).join('、'));
 }
 
 function selftest() {
   const checks = [];
-  const a = parseNasdaq('Symbol|Security Name|Market Category|Test Issue|Financial Status|Round Lot Size|ETF|NextShares\nJEPQ|JPMorgan Nasdaq Equity Premium Income ETF|G|N|N|100|Y|N\nAAPL|Apple Inc.|Q|N|N|100|N|N\nTQQQ|ProShares UltraPro QQQ|G|N|N|100|Y|N\nZZZT|Test ETF|G|Y|N|100|Y|N\nFile Creation Time: 1204202621:30|||||||');
-  checks.push(['NASDAQ 名單', a.length === 2 && a[0].symbol === 'JEPQ' && a[1].leveraged === true]);
-  const b = parseNasdaq('ACT Symbol|Security Name|Exchange|CQS Symbol|ETF|Round Lot Size|Test Issue|NASDAQ Symbol\nJEPI|JPMorgan Equity Premium Income ETF|P|JEPI|Y|100|N|JEPI\nBRK.A|Berkshire|N|BRK.A|N|1|N|BRK-A\nSPY|SPDR S&P 500|P|SPY|Y|100|N|SPY');
-  checks.push(['其他交易所名單', b.length === 2 && b[1].symbol === 'SPY']);
+  const a = parseNasdaq('Symbol|Security Name|Market Category|Test Issue|Financial Status|Round Lot Size|ETF|NextShares\nJEPQ|JPMorgan Nasdaq Equity Premium Income ETF|G|N|N|100|Y|N\nAAPL|Apple Inc. - Common Stock|Q|N|N|100|N|N\nTQQQ|ProShares UltraPro QQQ|G|N|N|100|Y|N\nZZZT|Test ETF|G|Y|N|100|Y|N\nABCDW|Abc Corp - Warrant|G|N|N|100|N|N\nFile Creation Time: 1204202621:30|||||||');
+  checks.push(['NASDAQ 名單', a.length === 3 && a[0].symbol === 'JEPQ' && a[0].kind === 'etf' && a[1].kind === 'stock' && a[2].leveraged === true]);
+  const b = parseNasdaq('ACT Symbol|Security Name|Exchange|CQS Symbol|ETF|Round Lot Size|Test Issue|NASDAQ Symbol\nJEPI|JPMorgan Equity Premium Income ETF|P|JEPI|Y|100|N|JEPI\nBRK.B|Berkshire Hathaway Inc. Common Stock|N|BRK.B|N|1|N|BRK-B\nBAC$B|Bank of America Preferred|N|BACpB|N|100|N|BAC-B\nSPY|SPDR S&P 500|P|SPY|Y|100|N|SPY');
+  checks.push(['其他交易所名單', b.length === 3 && b[1].symbol === 'BRK-B' && b[1].kind === 'stock' && b[2].symbol === 'SPY']);
   const xp = process.argv.find((x) => x.endsWith('.xlsx'));
   if (xp) {
     const hk = parseHkex(xlsxRows(readFileSync(xp)));
-    checks.push(['港交所 xlsx', hk.length === 3 && hk[0].symbol === '2800.HK' && hk[1].symbol === '3466.HK' && hk[2].leveraged === true && hk[1].name.includes('&')]);
+    const by = Object.fromEntries(hk.map((e) => [e.symbol, e]));
+    checks.push(['港交所 xlsx：ETF', by['2800.HK']?.kind === 'etf' && by['3466.HK']?.name.includes('&') && by['7200.HK']?.leveraged === true && !by['82800.HK']]);
+    checks.push(['港交所 xlsx：股票及 H 股', by['0001.HK']?.kind === 'stock' && by['0001.HK'].hshare === false && by['0939.HK']?.hshare === true && !by['8001.HK']]);
   }
   let ok = true;
   for (const [n, p] of checks) {
