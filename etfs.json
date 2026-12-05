@@ -30,6 +30,19 @@
       "rate": 0.034,
       "asOf": "2026-12-05",
       "note": "12 個月港元定存、低門檻的參考利率（手動填，來自網上比較文章）；個別銀行新資金或大額可較高"
+    },
+    "qii": {
+      "wht": 0.02,
+      "symbols": [ "SGOV", "BIL", "SHV", "TFLO", "USFR", "SHY", "IEI", "IEF", "TLT", "GOVT", "VGSH", "VGIT", "VGLT", "SCHO", "SCHR", "TBIL", "XBIL", "BILS", "XHLF" ],
+      "_note": "美國國債類 ETF：利息部分可能符合 QII，券商或會退回預扣稅。退稅是否發生、比例多少未經核實（富途尤其未查），所以兩個數都顯示"
+    },
+    "divFx": {
+      "_note": "港股 ETF 如以美元或人民幣派息，在此填「代號: 匯率」把派息換成報價貨幣，例如 \"3096.HK\": 7.8。Yahoo 不提供派息貨幣，不能自動判斷"
+    },
+    "discover": {
+      "selectMinAumUSD": 1000000000,
+      "selectMinYield": 0.02,
+      "_note": "美股：規模及息率（Yahoo 提供的粗略數字）過門檻才做每日分析；港股：所有非槓桿／反向的港元櫃台 ETF 都分析"
     }
   },
   "etfs": [
@@ -46,8 +59,10 @@
     {"symbol": "QDPL", "market": "US", "name": "Pacer Metaurus US Large Cap Dividend Multiplier 400", "type": "股息倍增", "group": "candidate", "benchmark": "SPY", "wht": 0.3, "aum": null},
     {"symbol": "XYLD", "market": "US", "name": "Global X S&P 500 Covered Call", "type": "備兌期權（標普）", "group": "candidate", "benchmark": "SPY", "wht": 0.3, "aum": null},
     {"symbol": "QYLD", "market": "US", "name": "Global X Nasdaq 100 Covered Call", "type": "備兌期權（納指）", "group": "candidate", "benchmark": "QQQ", "wht": 0.3, "aum": null, "note": "反面例子"},
-    {"symbol": "HYG", "market": "US", "name": "iShares iBoxx High Yield Corporate Bond", "type": "高息債券", "group": "bond", "benchmark": "SPY", "wht": 0.3, "aum": null, "note": "債券利息的預扣稅可能較低，未查清，暫按 30% 計"},
-    {"symbol": "SGOV", "market": "US", "name": "iShares 0-3 Month Treasury Bond", "type": "短期國債", "group": "bond", "benchmark": "SPY", "wht": 0.3, "aum": null, "note": "債券利息的預扣稅可能較低，未查清，暫按 30% 計"},
+    {"symbol": "HYG", "market": "US", "name": "iShares iBoxx High Yield Corporate Bond", "type": "高息債券", "group": "bond", "benchmark": "SPY", "wht": 0.3, "aum": null},
+    {"symbol": "SGOV", "market": "US", "name": "iShares 0-3 Month Treasury Bond", "type": "短期國債", "group": "bond", "benchmark": "SPY", "wht": 0.3, "aum": null},
+    {"symbol": "SHV", "market": "US", "name": "iShares Short Treasury Bond", "type": "短期國債", "group": "bond", "benchmark": "SPY", "wht": 0.3, "aum": null},
+    {"symbol": "BIL", "market": "US", "name": "SPDR Bloomberg 1-3 Month T-Bill", "type": "短期國債", "group": "bond", "benchmark": "SPY", "wht": 0.3, "aum": null},
     {"symbol": "3466.HK", "market": "HK", "name": "恒生高息股30指數 ETF", "type": "傳統高息股", "group": "candidate", "benchmark": "2800.HK", "wht": 0, "aum": null},
     {"symbol": "3419.HK", "market": "HK", "name": "Global X 恒指備兌認購期權主動型", "type": "備兌期權", "group": "candidate", "benchmark": "2800.HK", "wht": 0, "aum": null},
     {"symbol": "3416.HK", "market": "HK", "name": "Global X 國指備兌認購期權主動型", "type": "備兌期權", "group": "candidate", "benchmark": "2800.HK", "wht": 0, "aum": null},
