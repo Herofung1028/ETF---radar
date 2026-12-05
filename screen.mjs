@@ -7,7 +7,7 @@
 // 輸出：data/report.json（網站讀取）、summary.md（運行頁面顯示）、data/cache/（歷史數據緩存）
 // 只是資料整理，不是投資建議。
 
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 const DAY = 86400;
@@ -76,7 +76,7 @@ async function fetchRange(symbol, range, tries) {
 }
 
 // 開始前先用 SPY 試幾種請求，確定 Yahoo 肯回應，並決定「完整歷史」用哪個範圍
-let FULL_RANGE = 'max';
+let FULL_RANGE = 'max'; // 'max'｜'10y+max'（近 10 年日線＋更早的月線）｜'10y'
 async function probe() {
   const lines = [];
   const tryOne = async (label, path) => {
@@ -101,15 +101,31 @@ async function probe() {
   if (!a) fatal = 'Yahoo 連基本請求都拒絕（GitHub 伺服器被限流）。今次不更新，保留上次結果。';
   else if (!b || b.divs.size === 0) fatal = 'Yahoo 肯給價格，但加上派息紀錄就失敗。沒有派息數據不能計息率，今次不更新。';
   else if (c && c.granularity === '1d' && c.prices.size > 2600) FULL_RANGE = 'max';
-  else if (d) FULL_RANGE = '10y';
+  else if (d) FULL_RANGE = c ? '10y+max' : '10y';
   else fatal = 'Yahoo 不肯給長期歷史數據，今次不更新。';
-  if (!fatal) lines.push(`→ 完整歷史用 range=${FULL_RANGE}`);
+  if (!fatal) lines.push(`→ 完整歷史用 ${FULL_RANGE === '10y+max' ? '近 10 年日線＋更早的月線' : 'range=' + FULL_RANGE}`);
   return { lines, fatal };
 }
 
-async function fetchFull(symbol) {
-  const r = await fetchRange(symbol, FULL_RANGE);
-  return r ?? { currency: null, prices: new Map(), divs: new Map(), splits: 0 };
+async function fetchFull(symbol, now) {
+  const empty = { currency: null, prices: new Map(), divs: new Map(), splits: 0 };
+  if (FULL_RANGE === 'max') return (await fetchRange(symbol, 'max')) ?? empty;
+  const daily = await fetchRange(symbol, '10y');
+  if (!daily || !daily.prices.size) return daily ?? empty;
+  const firstDaily = Math.min(...daily.prices.keys());
+  // 日線已到 10 年上限，代表上市超過 10 年：再取月線補回更早的歷史（只影響「上市至今」及最大跌幅）
+  if (FULL_RANGE === '10y+max' && now - firstDaily > 9.7 * YEAR) {
+    try {
+      const m = parseChart(await yget(`/v8/finance/chart/${encodeURIComponent(symbol)}?range=max&interval=1d&includePrePost=false${EVENTS}`));
+      if (m) {
+        for (const [t, c] of m.prices) if (t + 35 * DAY < firstDaily) daily.prices.set(t, c);
+        for (const [t, a] of m.divs) if (t < firstDaily) daily.divs.set(t, a);
+      }
+    } catch (e) {
+      if (e.status === 429) throw e;
+    }
+  }
+  return daily;
 }
 
 const toArr = (m) => [...m].sort((a, b) => a[0] - b[0]);
@@ -156,7 +172,7 @@ async function updateSymbol(symbol, now) {
     how = data ? '增量' : '重抓';
   }
   if (!data) {
-    const full = await fetchFull(symbol);
+    const full = await fetchFull(symbol, now);
     data = { currency: full.currency, prices: toArr(full.prices), divs: toArr(full.divs) };
   }
   if (data.prices.length) writeFileSync(cachePath(symbol), JSON.stringify({ v: 2, symbol, updated: now, range: FULL_RANGE, ...data }));
@@ -265,6 +281,89 @@ function maxDrawdown(prices) {
   return mdd;
 }
 
+// 短線表現：最新收市價對比 n 個交易日之前；trNet 加回期間的稅後派息
+function shortPerf(prices, divs, n, wht) {
+  if (prices.length <= n) return null;
+  const last = prices[prices.length - 1];
+  const base = prices[prices.length - 1 - n];
+  if (last.t - base.t > (n * 2 + 6) * DAY) return null; // 中間缺數據太多
+  let d = 0;
+  for (const x of divs) if (x.t > base.t && x.t <= last.t) d += x.amt;
+  return { px: last.c / base.c - 1, trNet: (last.c - base.c + d * (1 - wht)) / base.c };
+}
+
+// 每年波幅：近 3 年日線回報的標準差 × √252
+function annualVol(prices) {
+  const last = prices[prices.length - 1];
+  const rets = [];
+  for (let i = prices.length - 1; i > 0 && prices[i].t > last.t - 3 * YEAR; i--) {
+    if (prices[i].t - prices[i - 1].t > 6 * DAY) continue;
+    rets.push(Math.log(prices[i].c / prices[i - 1].c));
+  }
+  if (rets.length < 60) return null;
+  const mean = rets.reduce((a, b) => a + b, 0) / rets.length;
+  return Math.sqrt(rets.reduce((a, b) => a + (b - mean) ** 2, 0) / rets.length) * Math.sqrt(252);
+}
+
+// 風險 1（低）至 5（高）：最大跌幅及每年波幅各自分級，取較高的一級
+export function riskLevel(mdd, vol, cfg) {
+  const lv = (x, th) => (x == null ? 0 : 1 + th.filter((t) => x > t).length);
+  const r = Math.max(lv(mdd == null ? null : Math.abs(mdd), cfg.mdd), lv(vol, cfg.vol));
+  return r || null;
+}
+
+// 紅線：回傳觸發的原因（空陣列＝健康）。固定名單、基準、現金類不適用
+export function redLines(r, settings) {
+  if (r.group !== 'universe' || r.lastPrice == null) return [];
+  const th = settings.thresholds;
+  const rl = settings.redLines;
+  const out = [];
+  const eroding = r.sinceInception.priceChangePerYear < th.maxPriceDeclinePerYear || (r.y3 && r.y3.priceChangePerYear < th.maxPriceDeclinePerYear);
+  if (eroding) out.push('股價長期下跌（賺息蝕價）');
+  if (r.kind === 'stock' && r.y1 && r.y1.priceChange < rl.crash1y && r.y1.totalReturnNet < 0) out.push('近 1 年股價急跌');
+  if (r.ttmDividendChange != null && r.ttmDividendChange < th.maxTtmDividendCut) out.push('派息大減');
+  if (r.kind === 'etf' && r.market === 'US' && r.aum != null && r.aum < rl.minAumUSD) out.push('規模萎縮');
+  return out;
+}
+
+// 新陳代謝狀態：個股要連續兩個不同交易日的數據都觸發紅線才淘汰（避免單日數據出錯誤殺）；ETF 連續多日未改善才淘汰
+// 回傳 { hidden:Set（未淘汰但不顯示的個股）, evicted:Set（今次或之前已淘汰） }
+export function updateState(state, results, settings, today) {
+  const rl = settings.redLines;
+  const items = (state.items ??= {});
+  const hidden = new Set();
+  const evicted = new Set();
+  const days = (a, b) => (Date.parse(a) - Date.parse(b)) / 86400000;
+  for (const r of results) {
+    if (r.group !== 'universe') continue;
+    const it = items[r.symbol];
+    if (it?.evictedAt) {
+      evicted.add(r.symbol);
+      continue;
+    }
+    const red = r.red ?? [];
+    if (!red.length) {
+      if (it) delete items[r.symbol];
+      continue;
+    }
+    const cur = (items[r.symbol] ??= { name: r.name, kind: r.kind, market: r.market, redSince: today, runs: 0, lastAsOf: null });
+    cur.reasons = red;
+    cur.name = r.name;
+    if (cur.lastAsOf !== r.asOf) {
+      cur.runs++;
+      cur.lastAsOf = r.asOf;
+    }
+    const out = r.kind === 'stock' ? cur.runs >= rl.stockRuns : days(today, cur.redSince) >= rl.etfGraceDays;
+    if (out) {
+      cur.evictedAt = today;
+      evicted.add(r.symbol);
+    } else if (r.kind === 'stock') hidden.add(r.symbol);
+  }
+  // 清理很久以前的淘汰紀錄（之後可重新納入）
+  for (const [sym, it] of Object.entries(items)) if (it.evictedAt && days(today, it.evictedAt) > settings.discover.reentryDays) delete items[sym];
+  return { hidden, evicted };
+}
+
 export function buyCostPct(market, lastPrice, settings) {
   const f = settings.fees[market];
   const amtHKD = settings.tradeAmountHKD;
@@ -290,7 +389,7 @@ function frequencyTag(n, years) {
 // etf：{symbol, market, name, group, wht, aum, ...}　raw：{currency, prices:[[t,c]], divs:[[t,amt]]}
 export function analyse(etf, raw, settings, nowSec) {
   const th = settings.thresholds;
-  const out = { symbol: etf.symbol, market: etf.market, name: etf.name, type: etf.type ?? null, group: etf.group ?? 'universe', benchmark: etf.benchmark ?? null, note: etf.note ?? null, currency: raw?.currency ?? null, aum: etf.aum ?? null, tags: [] };
+  const out = { symbol: etf.symbol, market: etf.market, kind: etf.kind ?? 'etf', name: etf.name, type: etf.type ?? null, group: etf.group ?? 'universe', benchmark: etf.benchmark ?? null, note: etf.note ?? null, currency: raw?.currency ?? null, aum: etf.aum ?? null, tags: [] };
   const prices = (raw?.prices ?? []).map(([t, c]) => ({ t, c }));
   if (prices.length < 20) return { ...out, tags: ['數據不足'] };
 
@@ -336,6 +435,11 @@ export function analyse(etf, raw, settings, nowSec) {
   out.sinceInception = periodStats(prices, divs, first.t, wht);
   for (const n of [1, 3, 5]) out['y' + n] = periodStats(prices, divs, last.t - n * YEAR, wht);
   out.maxDrawdown = maxDrawdown(prices);
+  out.d1 = shortPerf(prices, divs, 1, wht);
+  out.w1 = shortPerf(prices, divs, 5, wht);
+  out.m1 = shortPerf(prices, divs, 21, wht);
+  out.vol = annualVol(prices);
+  out.risk = riskLevel(out.maxDrawdown, out.vol, settings.risk);
 
   if (out.group === 'benchmark') tags.push('基準');
   if (out.group === 'cash') {
@@ -362,9 +466,12 @@ export function analyse(etf, raw, settings, nowSec) {
   if (small) tags.push('規模不足');
   if (out.aum == null) tags.push('規模未知');
   if (qii) tags.push('美債退稅（未核實）');
+  if (etf.hshare) tags.push('H股扣10%稅');
+  if (etf.addedAt && nowSec != null && nowSec - Date.parse(etf.addedAt) / 1000 < settings.redLines.listDays * DAY) tags.push('新納入');
   if (out.group !== 'cash' && out.group !== 'benchmark' && !stale && !suspicious && !short && !eroding && !cut && !small && !etf.leveraged && out.netYield >= th.minNetYield) tags.push('高息穩定');
 
   out.tags = tags;
+  out.red = redLines(out, settings);
   return out;
 }
 
@@ -372,16 +479,19 @@ export function analyse(etf, raw, settings, nowSec) {
 
 const round = (x, d = 5) => (x == null || !Number.isFinite(x) ? null : Math.round(x * 10 ** d) / 10 ** d);
 function compact(r) {
+  const sp = (x) => (x ? { px: round(x.px), trNet: round(x.trNet) } : null);
   const p = (s) => (s ? { yrs: round(s.years, 2), px: round(s.priceChange), pxYr: round(s.priceChangePerYear), tr: round(s.totalReturn), trNet: round(s.totalReturnNet), drip: round(s.dripCagr), dripNet: round(s.dripCagrNet) } : null);
   return {
-    symbol: r.symbol, market: r.market, name: r.name, type: r.type, group: r.group, benchmark: r.benchmark, note: r.note, tags: r.tags,
+    symbol: r.symbol, market: r.market, kind: r.kind, name: r.name, type: r.type, group: r.group, benchmark: r.benchmark, note: r.note, tags: r.tags, risk: r.risk ?? null, vol: round(r.vol), red: r.red?.length ? r.red : undefined,
     currency: r.currency, aum: r.aum, asOf: r.asOf ?? null, firstDate: r.firstDate ?? null, years: round(r.years, 2), lastPrice: round(r.lastPrice, 4), wht: r.wht ?? null,
     payments: r.paymentsIn12m ?? null, yield: round(r.yield), netYield: round(r.netYield), netYieldQii: round(r.netYieldQii),
     divChange: round(r.ttmDividendChange), divVar: round(r.dividendVariation), worstCut: round(r.worstSingleCut), mdd: round(r.maxDrawdown),
     si: p(r.sinceInception), y1: p(r.y1), y3: p(r.y3), y5: p(r.y5),
+    d1: sp(r.d1), w1: sp(r.w1), m1: sp(r.m1),
   };
 }
 
+const RISK = [null, '低', '中低', '中', '中高', '高'];
 const pct = (x, d = 1) => (x == null || Number.isNaN(x) ? '—' : (x * 100).toFixed(d) + '%');
 const spct = (x) => (x == null ? '—' : (x >= 0 ? '+' : '') + (x * 100).toFixed(1) + '%');
 
@@ -391,16 +501,21 @@ function buildSummary(results, meta) {
   L.push(`- 分析 ${results.length} 隻；今次抓取：增量 ${meta.fetch.增量 ?? 0}、完整 ${meta.fetch.完整 ?? 0}、重抓 ${meta.fetch.重抓 ?? 0}、沿用緩存 ${meta.fetch.緩存 ?? 0}、失敗 ${meta.fetch.失敗 ?? 0}`);
   if (meta.stoppedEarly) L.push(`- ⚠️ ${meta.stoppedEarly}`);
   if (meta.fullRange === '10y') L.push('- ⚠️ Yahoo 只肯給 10 年歷史：「上市至今」及「最大跌幅」最多只計近 10 年');
+  if (meta.fullRange === '10y+max') L.push('- 歷史：近 10 年用日線，更早用月線（只影響「上市至今」及最大跌幅）');
+  const ch = meta.changes;
+  if (ch) L.push(`- 新納入 ${ch.added.length} 隻${ch.added.length ? '：' + ch.added.map((x) => x.symbol).join('、') : ''}；近期淘汰 ${ch.evicted.length} 隻${ch.evicted.length ? '：' + ch.evicted.map((x) => `${x.symbol}（${x.reasons.join('、')}）`).join('、') : ''}；觸發紅線而暫不顯示的個股 ${ch.hiddenStocks} 隻`);
+  const kinds = results.reduce((a, r) => ((a[`${r.market === 'HK' ? '港股' : '美股'}${r.kind === 'stock' ? '股票' : ' ETF'}`] = (a[`${r.market === 'HK' ? '港股' : '美股'}${r.kind === 'stock' ? '股票' : ' ETF'}`] ?? 0) + 1), a), {});
+  L.push('- 組成：' + Object.entries(kinds).map(([k, n]) => `${k} ${n}`).join('、'));
   const count = {};
   for (const r of results) for (const t of r.tags) count[t] = (count[t] ?? 0) + 1;
   L.push('- 標籤：' + Object.entries(count).sort((a, b) => b[1] - a[1]).map(([t, n]) => `${t} ${n}`).join('、'), '');
   const top = results.filter((r) => r.tags.includes('高息穩定')).sort((a, b) => b.netYield - a.netYield).slice(0, 25);
-  L.push('## 「高息穩定」稅後息率最高 25 隻', '', '| 代號 | 名稱 | 派息 | 稅後息率 | 比定存 | 近 3 年股價 | 近 3 年稅後總回報 | 最大跌幅 |', '|---|---|---|---|---|---|---|---|');
-  for (const r of top) L.push(`| ${r.symbol} | ${r.name ?? ''} | ${r.tags.find((t) => t.endsWith('派')) ?? ''} | ${pct(r.netYield)} | ${spct(r.netYield - meta.deposit)} | ${spct(r.y3?.priceChange)} | ${spct(r.y3?.totalReturnNet)} | ${pct(r.maxDrawdown)} |`);
-  if (!top.length) L.push('| — | 沒有 | | | | | | |');
+  L.push('## 「高息穩定」稅後息率最高 25 隻', '', '| 代號 | 名稱 | 類型 | 風險 | 派息 | 稅後息率 | 比定存 | 近 3 年股價 | 近 3 年稅後總回報 | 最大跌幅 |', '|---|---|---|---|---|---|---|---|---|---|');
+  for (const r of top) L.push(`| ${r.symbol} | ${r.name ?? ''} | ${r.kind === 'stock' ? '股票' : 'ETF'} | ${RISK[r.risk] ?? '—'} | ${r.tags.find((t) => t.endsWith('派')) ?? ''} | ${pct(r.netYield)} | ${spct(r.netYield - meta.deposit)} | ${spct(r.y3?.priceChange)} | ${spct(r.y3?.totalReturnNet)} | ${pct(r.maxDrawdown)} |`);
+  if (!top.length) L.push('| — | 沒有 | | | | | | | | |');
   const pinned = results.filter((r) => r.group !== 'universe');
-  L.push('', '## 固定名單', '', '| 代號 | 標籤 | 稅後息率 | 12 個月派息次數 | 上市至今股價每年 | 近 3 年稅後總回報 | 數據至 |', '|---|---|---|---|---|---|---|');
-  for (const r of pinned) L.push(`| ${r.symbol} | ${r.tags.join('、')} | ${pct(r.netYield)}${r.netYieldQii != null ? `（若退稅 ${pct(r.netYieldQii)}）` : ''} | ${r.paymentsIn12m ?? '—'} | ${spct(r.sinceInception?.priceChangePerYear)} | ${spct(r.y3?.totalReturnNet)} | ${r.asOf ?? '—'} |`);
+  L.push('', '## 固定名單', '', '| 代號 | 風險 | 標籤 | 稅後息率 | 日 | 週 | 月 | 上市年期 | 上市至今股價每年 | 近 3 年稅後總回報 | 數據至 |', '|---|---|---|---|---|---|---|---|---|---|---|');
+  for (const r of pinned) L.push(`| ${r.symbol} | ${RISK[r.risk] ?? '—'} | ${r.tags.join('、')} | ${pct(r.netYield)}${r.netYieldQii != null ? `（若退稅 ${pct(r.netYieldQii)}）` : ''} | ${spct(r.d1?.px)} | ${spct(r.w1?.px)} | ${spct(r.m1?.px)} | ${r.years?.toFixed(1) ?? '—'} | ${spct(r.sinceInception?.priceChangePerYear)} | ${spct(r.y3?.totalReturnNet)} | ${r.asOf ?? '—'} |`);
   if (meta.probe?.length) L.push('', '## Yahoo 連線測試', '', ...meta.probe.map((l) => '- ' + l));
   L.push('', '只是資料整理，不是投資建議。派息及息率沒有保證，過去表現不代表將來。', '');
   return L.join('\n');
@@ -482,6 +597,48 @@ function selftest(settings) {
   // 14) 買入成本
   checks.push(['港股買入成本', near(buyCostPct('HK', 10, settings), (15 + 15 + 0.000085 * 50000) / 50000, 1e-6)]);
 
+  // 15) 短線表現：最後三日 100 → 100 → 102，最後一日除淨 0.5（稅 30%）
+  {
+    const prices = [];
+    for (let i = 0; i < 40; i++) prices.push([now - (40 - i) * DAY, 100]);
+    prices.push([now, 102]);
+    r = analyse(base, { currency: 'USD', prices, divs: [[now, 0.5]] }, settings, now);
+    checks.push(['日表現：股價 +2%', near(r.d1.px, 0.02, 1e-9)], ['日表現：含息 +2.35%', near(r.d1.trNet, 0.0235, 1e-9)], ['週表現', near(r.w1.px, 0.02, 1e-9)], ['月表現', near(r.m1.px, 0.02, 1e-9)]);
+  }
+  // 16) 風險分級
+  const rk = settings.risk;
+  checks.push(['風險：低', riskLevel(-0.01, 0.005, rk) === 1], ['風險：中低', riskLevel(-0.1, 0.05, rk) === 2], ['風險：取較高一級', riskLevel(-0.1, 0.3, rk) === 5], ['風險：高', riskLevel(-0.5, 0.1, rk) === 5], ['風險：中高', riskLevel(-0.3, null, rk) === 4]);
+  // 17) 紅線及新陳代謝
+  {
+    const uni = { ...base, group: 'universe', kind: 'stock' };
+    const bad = analyse(uni, mk(5, (y) => 100 * 0.9 ** y, () => 0.5), settings, now);
+    const good = analyse({ ...uni, symbol: 'G' }, mk(5, () => 100, () => 0.5), settings, now);
+    const pin = analyse(base, mk(5, (y) => 100 * 0.9 ** y, () => 0.5), settings, now);
+    checks.push(['紅線：蝕價個股', bad.red.length > 0 && good.red.length === 0], ['紅線：固定名單不適用', pin.red.length === 0]);
+    const st = { items: {} };
+    let u = updateState(st, [bad, good], settings, '2026-12-01');
+    checks.push(['個股第一次觸發：隱藏未淘汰', u.hidden.has('T') && !u.evicted.has('T') && !u.hidden.has('G')]);
+    u = updateState(st, [bad, good], settings, '2026-12-01');
+    checks.push(['同一日數據不重複計', u.hidden.has('T') && !u.evicted.has('T')]);
+    u = updateState(st, [{ ...bad, asOf: '2026-12-02' }, good], settings, '2026-12-02');
+    checks.push(['個股第二個交易日仍觸發：淘汰', u.evicted.has('T') && st.items.T.evictedAt === '2026-12-02']);
+    const etfBad = { ...bad, symbol: 'E', kind: 'etf' };
+    const st2 = { items: {} };
+    u = updateState(st2, [etfBad], settings, '2026-12-01');
+    const early = !u.evicted.has('E') && !u.hidden.has('E');
+    u = updateState(st2, [{ ...etfBad, asOf: 'x' }], settings, '2026-12-20');
+    const mid = !u.evicted.has('E');
+    u = updateState(st2, [{ ...etfBad, asOf: 'y' }], settings, '2026-12-30');
+    checks.push(['ETF：28 日未改善才淘汰', early && mid && u.evicted.has('E')]);
+    const st3 = { items: {} };
+    updateState(st3, [bad], settings, '2026-12-01');
+    updateState(st3, [{ ...good, symbol: 'T' }], settings, '2026-12-02');
+    checks.push(['改善後清除紅線紀錄', !st3.items.T]);
+  }
+  // 18) H 股扣 10%
+  r = analyse({ ...base, market: 'HK', kind: 'stock', group: 'universe', hshare: true, wht: settings.hShareWht }, mk(5, () => 100, () => 0.5), settings, now);
+  checks.push(['H 股稅後息率', near(r.netYield, 0.06 * 0.9) && has(r, 'H股扣10%稅')]);
+
   let ok = true;
   for (const [name, pass] of checks) {
     console.log((pass ? '✓ ' : '✗ ') + name);
@@ -493,8 +650,8 @@ function selftest(settings) {
 
 // ---------- 主程式 ----------
 
-function loadList(cfg) {
-  const list = cfg.etfs.map((e) => ({ ...e }));
+function loadList(cfg, state) {
+  const list = cfg.etfs.map((e) => ({ kind: 'etf', ...e }));
   const seen = new Set(list.map((e) => e.symbol));
   let universe = null;
   const up = new URL('./universe.json', ROOT);
@@ -506,9 +663,12 @@ function loadList(cfg) {
       if (u?.aum != null) e.aum = u.aum; // 用自動抓到的規模取代手動數字
       if (u?.name && /待查|對照）$/.test(e.name)) e.name = u.name;
     }
+    const hk = cfg.settings.hkWht ?? {};
     for (const u of universe.etfs) {
-      if (!u.selected || seen.has(u.symbol)) continue;
-      list.push({ symbol: u.symbol, market: u.market, name: u.name, group: 'universe', benchmark: u.market === 'US' ? 'SPY' : '2800.HK', aum: u.aum ?? null, leveraged: !!u.leveraged });
+      if (!u.selected || seen.has(u.symbol) || state.items?.[u.symbol]?.evictedAt) continue;
+      const kind = u.kind ?? 'etf';
+      const hshare = u.market === 'HK' && kind === 'stock' && !!(u.hshare || hk[u.symbol]);
+      list.push({ symbol: u.symbol, market: u.market, kind, name: u.name, group: 'universe', benchmark: u.market === 'US' ? 'SPY' : '2800.HK', aum: u.aum ?? null, leveraged: !!u.leveraged, hshare, wht: u.market === 'US' ? 0.3 : hshare ? cfg.settings.hShareWht : 0, addedAt: u.addedAt ?? null });
     }
   }
   return { list, universe };
@@ -524,7 +684,9 @@ async function main() {
   const budgetMs = Number(opt('budget-min', '40')) * 60000;
   const started = Date.now();
   const nowSec = Math.floor(started / 1000);
-  const { list, universe } = loadList(cfg);
+  const statePath = new URL('./data/state.json', ROOT);
+  const state = existsSync(statePath) ? JSON.parse(readFileSync(statePath, 'utf8')) : { items: {} };
+  const { list, universe } = loadList(cfg, state);
   mkdirSync(new URL('./data/cache/', ROOT), { recursive: true });
 
   let probeLines = [];
@@ -573,7 +735,19 @@ async function main() {
     console.log('✘ 全部抓不到數據');
     process.exit(2);
   }
-  const results = list.map((etf) => analyse(etf, data.get(etf.symbol), settings, nowSec));
+  const analysed = list.map((etf) => analyse(etf, data.get(etf.symbol), settings, nowSec));
+  // 新陳代謝：更新紅線狀態，淘汰的移出名單並刪除緩存
+  const today = new Date().toISOString().slice(0, 10);
+  const { hidden, evicted } = mock ? { hidden: new Set(), evicted: new Set() } : updateState(state, analysed, settings, today);
+  for (const sym of evicted) rmSync(cachePath(sym), { force: true });
+  if (!mock) writeFileSync(statePath, JSON.stringify(state, null, 1) + '\n');
+  const results = analysed.filter((r) => !hidden.has(r.symbol) && !evicted.has(r.symbol));
+  const recent = (d) => d && (Date.parse(today) - Date.parse(d)) / 86400000 <= settings.redLines.listDays;
+  const changes = {
+    added: results.filter((r) => r.tags.includes('新納入')).map((r) => ({ symbol: r.symbol, name: r.name, kind: r.kind })),
+    evicted: Object.entries(state.items ?? {}).filter(([, it]) => recent(it.evictedAt)).map(([symbol, it]) => ({ symbol, name: it.name, kind: it.kind, date: it.evictedAt, reasons: it.reasons })),
+    hiddenStocks: hidden.size,
+  };
   const meta = {
     generated: new Date().toISOString(),
     mode: mock ? '模擬數據' : 'Yahoo 真實數據',
@@ -581,11 +755,12 @@ async function main() {
     fetch: fetchStat,
     stoppedEarly,
     deposit: settings.deposit.rate,
+    changes,
     probe: probeLines,
     fullRange: mock ? null : FULL_RANGE,
     universe: universe ? { generated: universe.generated, sources: universe.sources, total: universe.etfs.length } : null,
   };
-  const pub = { tradeAmountHKD: settings.tradeAmountHKD, usdHkd: settings.usdHkd, thresholds: settings.thresholds, fees: settings.fees, deposit: settings.deposit, qii: settings.qii };
+  const pub = { references: settings.references ?? [], tradeAmountHKD: settings.tradeAmountHKD, usdHkd: settings.usdHkd, thresholds: settings.thresholds, fees: settings.fees, deposit: settings.deposit, qii: settings.qii };
   writeFileSync(new URL('./data/report.json', ROOT), JSON.stringify({ ...meta, settings: pub, results: results.map(compact) }));
   writeFileSync(new URL('./summary.md', ROOT), buildSummary(results, meta));
   console.log(`\n分析 ${results.length} 隻`, fetchStat, stoppedEarly ?? '');
