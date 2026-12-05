@@ -364,7 +364,7 @@ export function updateState(state, results, settings, today) {
   return { hidden, evicted };
 }
 
-export function buyCostPct(market, lastPrice, settings) {
+export function buyCostPct(market, lastPrice, settings, kind = 'etf') {
   const f = settings.fees[market];
   const amtHKD = settings.tradeAmountHKD;
   if (market === 'US') {
@@ -372,7 +372,8 @@ export function buyCostPct(market, lastPrice, settings) {
     const fee = Math.max(f.commissionMin, f.commissionPerShare * shares) + Math.max(f.platformMin, f.platformPerShare * shares);
     return fee / (shares * lastPrice);
   }
-  const fee = Math.max(f.commissionMin, f.commissionRate * amtHKD) + f.platformPerOrder + f.leviesRate * amtHKD;
+  const stamp = kind === 'stock' ? (f.stampDutyStock ?? 0) * amtHKD : 0; // 港股股票要交印花稅，ETF 豁免
+  const fee = Math.max(f.commissionMin, f.commissionRate * amtHKD) + f.platformPerOrder + f.leviesRate * amtHKD + stamp;
   return fee / amtHKD;
 }
 
@@ -417,7 +418,7 @@ export function analyse(etf, raw, settings, nowSec) {
   // 美國國債類：利息部分可能獲券商退回預扣稅（未核實），另外計一個數
   const qii = etf.market === 'US' && (settings.qii?.symbols ?? []).includes(etf.symbol);
   out.netYieldQii = qii ? out.yield * (1 - settings.qii.wht) : null;
-  out.buyCostPct = buyCostPct(etf.market, last.c, settings);
+  out.buyCostPct = buyCostPct(etf.market, last.c, settings, out.kind);
 
   // 派息穩定度
   const prevSum = prev.reduce((s, d) => s + d.amt, 0);
@@ -595,7 +596,8 @@ function selftest(settings) {
   m = mergeIncremental(c0, { currency: 'USD', splits: 1, prices: new Map([[4 * DAY, 13]]), divs: new Map() });
   checks.push(['有拆股 → 重抓', m === null]);
   // 14) 買入成本
-  checks.push(['港股買入成本', near(buyCostPct('HK', 10, settings), (15 + 15 + 0.000085 * 50000) / 50000, 1e-6)]);
+  checks.push(['港股 ETF 買入成本', near(buyCostPct('HK', 10, settings), (15 + 15 + 0.000085 * 50000) / 50000, 1e-6)]);
+  checks.push(['港股股票買入成本（含印花稅 0.1%）', near(buyCostPct('HK', 10, settings, 'stock'), (15 + 15 + 0.000085 * 50000) / 50000 + 0.001, 1e-6)]);
 
   // 15) 短線表現：最後三日 100 → 100 → 102，最後一日除淨 0.5（稅 30%）
   {
@@ -762,6 +764,19 @@ async function main() {
   };
   const pub = { references: settings.references ?? [], tradeAmountHKD: settings.tradeAmountHKD, usdHkd: settings.usdHkd, thresholds: settings.thresholds, fees: settings.fees, deposit: settings.deposit, qii: settings.qii };
   writeFileSync(new URL('./data/report.json', ROOT), JSON.stringify({ ...meta, settings: pub, results: results.map(compact) }));
+  // 模擬倉用：每隻近 3 年的派息紀錄（除淨日、每股金額，已按 divFx 換算）及預扣稅率
+  {
+    const from = nowSec - 3 * YEAR;
+    const divs = {};
+    for (const r of results) {
+      const raw = data.get(r.symbol);
+      if (!raw?.divs) continue;
+      const fx = settings.divFx?.[r.symbol] ?? 1;
+      const list = raw.divs.filter(([t]) => t >= from).map(([t, a]) => [new Date(t * 1000).toISOString().slice(0, 10), round(a * fx, 6)]);
+      if (list.length) divs[r.symbol] = list;
+    }
+    writeFileSync(new URL('./data/divs.json', ROOT), JSON.stringify({ generated: meta.generated, mode: meta.mode, from: new Date(from * 1000).toISOString().slice(0, 10), divs }));
+  }
   writeFileSync(new URL('./summary.md', ROOT), buildSummary(results, meta));
   console.log(`\n分析 ${results.length} 隻`, fetchStat, stoppedEarly ?? '');
   console.log('已寫入 data/report.json 及 summary.md');

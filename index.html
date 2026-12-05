@@ -68,6 +68,16 @@
   td.name .nm { font-size: .72rem; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
   tbody tr.r { cursor: pointer; }
   tr.detail td { white-space: normal; text-align: left; background: var(--bg); }
+  .pfsum { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; font-variant-numeric: tabular-nums; }
+  .pfsum span { display: block; color: var(--mute); font-size: .72rem; } .pfsum b { font-size: 1.05rem; }
+  .pfform { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+  .pfform label { font-size: .8rem; color: var(--mute); display: block; }
+  .pfform input { width: 100%; padding: 7px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); }
+  .btn { padding: 7px 14px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); cursor: pointer; }
+  .btn.main { background: var(--accent); color: var(--card); border-color: var(--accent); }
+  .btn.sm { padding: 2px 10px; font-size: .78rem; }
+  .err { color: var(--warn); font-size: .85rem; margin: 6px 0 0; min-height: 1.2em; }
+  dialog textarea { width: 100%; height: 110px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); font: .8rem/1.4 ui-monospace, monospace; padding: 8px; }
   .banner { background: var(--warn-soft); color: var(--warn); border-radius: 10px; padding: 8px 12px; font-size: .85rem; margin-bottom: 10px; }
   .morebtn { width: 100%; padding: 10px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); cursor: pointer; margin-top: 10px; }
   footer { color: var(--mute); font-size: .75rem; margin-top: 24px; }
@@ -89,10 +99,11 @@
 
   <div class="row">
     <div class="seg big" id="view">
-      <button data-v="rank" aria-pressed="true">排行榜</button><button data-v="cards" aria-pressed="false">收息分析</button>
+      <button data-v="rank" aria-pressed="true">排行榜</button><button data-v="cards" aria-pressed="false">收息分析</button><button data-v="pf" aria-pressed="false">我的倉</button>
     </div>
     <input type="search" id="q" placeholder="代號或名稱">
   </div>
+  <div id="filters">
   <div class="row">
     <div class="seg" id="market">
       <button data-v="all" aria-pressed="true">全部</button><button data-v="HK" aria-pressed="false">港股</button><button data-v="US" aria-pressed="false">美股</button>
@@ -166,11 +177,38 @@
   <div class="count" id="count"></div>
   <div id="list"></div>
   <button class="morebtn" id="moreBtn" hidden>顯示更多</button>
+  </div>
+
+  <div id="pf" hidden>
+    <div id="pfSum"></div>
+    <div id="pfList"></div>
+    <details class="set" id="pfAdd" open>
+      <summary>加入一筆買入</summary>
+      <div class="pfform">
+        <div><label for="pfSym">代號</label><input id="pfSym" list="symList" placeholder="例如 3466 或 JEPI" autocomplete="off"></div>
+        <div><label for="pfDate">買入日期</label><input id="pfDate" type="date"></div>
+        <div><label for="pfQty">股數</label><input id="pfQty" type="number" min="0" step="any" inputmode="decimal"></div>
+        <div><label for="pfPrice">買入價（每股）</label><input id="pfPrice" type="number" min="0" step="any" inputmode="decimal"></div>
+      </div>
+      <datalist id="symList"></datalist>
+      <p class="err" id="pfErr"></p>
+      <div class="row"><button class="btn main" id="pfAddBtn">加入</button><button class="btn" id="pfIO">備份／還原</button></div>
+    </details>
+    <p class="count">持倉只存在這部裝置的瀏覽器，不會上傳。換機或清除瀏覽器資料前，請先用「備份／還原」。派息按除淨日及股數估算（已扣稅），實際以券商入帳為準。</p>
+  </div>
 
   <footer>
     只是資料整理，不是投資建議。派息及息率沒有保證，公司及基金可以減派，基金亦可以由資本派息；過去表現不代表將來。數據來自 Yahoo Finance，可能有錯漏。
   </footer>
 </main>
+
+<dialog id="io">
+  <h2>備份／還原持倉</h2>
+  <p class="count" style="margin:0 0 6px">備份：複製下面整段文字保存。還原：把之前保存的文字貼上，再按「還原」（會取代現有持倉）。</p>
+  <textarea id="ioText" spellcheck="false"></textarea>
+  <p class="err" id="ioErr"></p>
+  <div class="row"><button class="btn main" id="ioLoad">還原</button><button class="btn" id="ioClose">關閉</button></div>
+</dialog>
 
 <dialog id="info">
   <h2>怎樣看</h2>
@@ -184,6 +222,7 @@
     <dt>新陳代謝</dt><dd>每週掃描全市場納入新標的。個股連續兩個交易日觸發紅線即淘汰；ETF 連續 28 日未改善才淘汰。</dd>
     <dt>稅後總回報／再投資回報</dt><dd>前者是股價升跌加稅後派息，派息不再投資；後者假設派息扣稅後即時買回，折算成每年複合回報。</dd>
     <dt>美債退稅（未核實）</dt><dd>美國國債 ETF 的利息，部分券商會退回預扣稅。是否退、退多少未經核實，所以另外顯示「若退稅」的數字。</dd>
+    <dt>我的倉</dt><dd>自己輸入買入日期、股數及買入價，系統每日按最新收市價計賺蝕，並估算買入後收到的稅後派息。美股按設定匯率折成港元。未計買賣手續費。</dd>
     <dt>歷史長度</dt><dd>近 10 年用每日價格，更早用每月價格。</dd>
   </dl>
   <form method="dialog"><button>關閉</button></form>
@@ -211,7 +250,8 @@ function buyCost(r) {
     const shares = Math.max(1, Math.floor(st.amt / s.usdHkd / r.lastPrice));
     return (Math.max(f.commissionMin, f.commissionPerShare * shares) + Math.max(f.platformMin, f.platformPerShare * shares)) / (shares * r.lastPrice);
   }
-  return (Math.max(f.commissionMin, f.commissionRate * st.amt) + f.platformPerOrder + f.leviesRate * st.amt) / st.amt;
+  const stamp = (r.kind ?? 'etf') === 'stock' ? (f.stampDutyStock ?? 0) * st.amt : 0;
+  return (Math.max(f.commissionMin, f.commissionRate * st.amt) + f.platformPerOrder + f.leviesRate * st.amt + stamp) / st.amt;
 }
 const aumUsd = (r) => (r.aum == null ? null : r.market === 'HK' ? r.aum / DATA.settings.usdHkd : r.aum);
 const aumText = (r) => (r.aum == null ? '—' : (r.aum / 1e8).toFixed(1) + (r.market === 'HK' ? ' 億港元' : ' 億美元'));
@@ -324,6 +364,11 @@ function table(rows) {
 
 function render() {
   if (!DATA) return;
+  const isPf = st.view === 'pf';
+  $('filters').hidden = isPf;
+  $('pf').hidden = !isPf;
+  $('q').style.visibility = isPf ? 'hidden' : 'visible';
+  if (isPf) return renderPf();
   const a = filtered();
   const rank = st.view === 'rank';
   $('rankBar').hidden = !rank;
@@ -337,6 +382,127 @@ function render() {
   for (const b of $('ranks').children) b.setAttribute('aria-pressed', b.dataset.s === st.rankSort && (b.dataset.d === '1') === st.rankRev);
   const refs = (DATA.settings.references ?? []).filter((x) => x && x.name && x.rate != null);
   $('refs').innerHTML = refs.length ? '<p>其他對照（手動填）：' + refs.map((x) => `${esc(x.name)} ${pct(x.rate, 2)}`).join('、') + '</p>' : '';
+}
+
+// ---------- 我的倉（只存在瀏覽器） ----------
+const PF_KEY = 'radar.portfolio.v1';
+let PF = [];
+let DIVS = null; // null＝未載入；false＝載入失敗
+function pfLoad() {
+  try { const a = JSON.parse(localStorage.getItem(PF_KEY) || '[]'); PF = Array.isArray(a) ? a.filter(pfValid) : []; } catch (e) { PF = []; }
+}
+function pfSave() {
+  try { localStorage.setItem(PF_KEY, JSON.stringify(PF)); return true; } catch (e) { return false; }
+}
+const pfValid = (x) => x && typeof x.symbol === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(x.date) && x.qty > 0 && x.price > 0;
+const hkToday = () => new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);
+function normSym(s) {
+  s = String(s).trim().toUpperCase().split(/\s/)[0];
+  if (/^\d{1,5}$/.test(s)) s = s.padStart(4, '0') + '.HK';
+  return s;
+}
+const money = (x, d = 0) => (x == null ? '—' : x.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d }));
+const smoney = (x) => (x == null ? '—' : (x >= 0 ? '+' : '−') + money(Math.abs(x)));
+// 計一筆持倉：金額以該市場貨幣計，另有 fx 折成港元
+function pfCalc(h) {
+  const r = DATA.results.find((x) => x.symbol === h.symbol);
+  const fx = h.symbol.endsWith('.HK') ? 1 : DATA.settings.usdHkd;
+  const cost = h.qty * h.price;
+  const o = { h, r, fx, cur: h.symbol.endsWith('.HK') ? 'HK$' : 'US$', cost, value: null, pxPL: null, divs: null, divN: 0, total: null, day: null, yoc: null };
+  if (!r || r.lastPrice == null) return o;
+  o.value = h.qty * r.lastPrice;
+  o.pxPL = o.value - cost;
+  if (DIVS) {
+    let d = 0, n = 0;
+    for (const [date, amt] of DIVS.divs[h.symbol] ?? []) if (date > h.date) { d += amt * h.qty * (1 - (r.wht ?? 0)); n++; }
+    o.divs = d; o.divN = n;
+    o.partial = h.date < DIVS.from;
+  }
+  o.total = o.pxPL + (o.divs ?? 0);
+  if (r.d1?.px != null && h.date < r.asOf) o.day = o.value - o.value / (1 + r.d1.px);
+  if (r.netYield != null) o.yoc = (r.netYield * r.lastPrice) / h.price;
+  return o;
+}
+function renderPf() {
+  $('symList').innerHTML = DATA.results.map((r) => `<option value="${esc(r.symbol.replace('.HK', ''))}">${esc(r.name ?? '')}</option>`).join('');
+  if (!$('pfDate').value) $('pfDate').value = hkToday();
+  if (DIVS === null) {
+    DIVS = false;
+    fetch('data/divs.json?t=' + Date.now()).then((x) => (x.ok ? x.json() : Promise.reject())).then((j) => { DIVS = j; if (st.view === 'pf') renderPf(); }).catch(() => {});
+  }
+  const rows = PF.map(pfCalc);
+  const sum = (k) => rows.reduce((a, x) => a + (x[k] ?? 0) * x.fx, 0);
+  const known = rows.filter((x) => x.value != null);
+  const cost = known.reduce((a, x) => a + x.cost * x.fx, 0);
+  const total = sum('total');
+  $('pfSum').innerHTML = !PF.length ? '<p class="count">未有持倉。在下面加入第一筆買入。</p>' : `<div class="pfsum">
+      <div><span>現值（港元）</span><b>${money(sum('value'))}</b></div>
+      <div><span>買入成本</span><b>${money(cost)}</b></div>
+      <div><span>今日變動</span><b class="${cls(sum('day'))}">${smoney(sum('day'))}</b></div>
+      <div><span>股價賺蝕</span><b class="${cls(sum('pxPL'))}">${smoney(sum('pxPL'))}</b></div>
+      <div><span>已收派息（稅後）</span><b>${DIVS ? money(sum('divs')) : '—'}</b></div>
+      <div><span>總賺蝕</span><b class="${cls(total)}">${smoney(total)}${cost ? `（${spct(total / cost)}）` : ''}</b></div>
+    </div>` + (DIVS ? '' : '<p class="count">未能讀取派息紀錄，「已收派息」暫時不計。</p>');
+  $('pfList').innerHTML = rows.map((x, i) => {
+    const { h, r } = x;
+    const head = `<div class="top"><div><span class="sym">${esc(h.symbol.replace('.HK', ''))}</span>${r ? `<span class="mk">${kindText(r)}</span>` : ''}<div class="nm">${esc(r?.name ?? '現時名單內沒有這隻，未能計現值')}</div></div>`;
+    if (x.value == null) return `<div class="card" style="cursor:default">${head}<div class="y"><b>—</b></div></div>
+      <div class="m4"><div><span>買入</span>${esc(h.date)}</div><div><span>股數</span>${money(h.qty, h.qty % 1 ? 4 : 0)}</div><div><span>買入價</span>${h.price}</div><div><span>成本</span>${x.cur}${money(x.cost)}</div></div>
+      <div class="tags"><button class="btn sm" data-del="${i}">刪除</button></div></div>`;
+    return `<div class="card" style="cursor:default">${head}
+        <div class="y"><b class="${cls(x.total)}">${smoney(x.total)}</b><small>總賺蝕 ${x.cur}</small><small class="${cls(x.total)}">${spct(x.total / x.cost)}</small></div></div>
+      <div class="m4">
+        <div><span>股價賺蝕</span><b class="${cls(x.pxPL)}">${smoney(x.pxPL)}</b></div>
+        <div><span>已收派息（稅後）</span>${x.divs == null ? '—' : money(x.divs) + `（${x.divN} 次）`}</div>
+        <div><span>今日</span><b class="${cls(x.day)}">${smoney(x.day)}</b></div>
+        <div><span>現值</span>${money(x.value)}</div>
+      </div>
+      <div class="m4">
+        <div><span>買入</span>${esc(h.date)}</div>
+        <div><span>股數 × 買入價</span>${money(h.qty, h.qty % 1 ? 4 : 0)} × ${h.price}</div>
+        <div><span>現價</span>${r.lastPrice}</div>
+        <div><span>按成本計稅後息率</span>${pct(x.yoc)}</div>
+      </div>
+      <div class="tags">${x.partial ? '<span class="tag w">派息只計近 3 年</span>' : ''}${r.tags.filter((t) => WARN.has(t)).map((t) => `<span class="tag w">${esc(t)}</span>`).join('')}<button class="btn sm" data-del="${i}">刪除</button></div>
+    </div>`;
+  }).join('');
+}
+function pfAdd() {
+  const symbol = normSym($('pfSym').value);
+  const date = $('pfDate').value;
+  const qty = +$('pfQty').value;
+  const price = +$('pfPrice').value;
+  let err = '';
+  if (!DATA.results.some((r) => r.symbol === symbol)) err = '名單內找不到這個代號。';
+  else if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || date > hkToday()) err = '買入日期不正確（不能是將來）。';
+  else if (!(qty > 0)) err = '請填股數。';
+  else if (!(price > 0)) err = '請填買入價。';
+  $('pfErr').textContent = err;
+  if (err) return;
+  PF.push({ symbol, date, qty, price });
+  PF.sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0));
+  if (!pfSave()) $('pfErr').textContent = '這個瀏覽器不能儲存資料，關閉頁面後持倉會不見，請用「備份／還原」保存。';
+  $('pfSym').value = ''; $('pfQty').value = ''; $('pfPrice').value = '';
+  renderPf();
+}
+function pfBind() {
+  $('pfAddBtn').addEventListener('click', pfAdd);
+  $('pfList').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-del]'); if (!b) return;
+    PF.splice(+b.dataset.del, 1); pfSave(); renderPf();
+  });
+  $('pfIO').addEventListener('click', () => { $('ioText').value = PF.length ? 'RADAR1:' + btoa(unescape(encodeURIComponent(JSON.stringify(PF)))) : ''; $('ioErr').textContent = ''; $('io').showModal(); });
+  $('ioClose').addEventListener('click', () => $('io').close());
+  $('ioLoad').addEventListener('click', () => {
+    try {
+      const t = $('ioText').value.trim();
+      if (!t.startsWith('RADAR1:')) throw 0;
+      const a = JSON.parse(decodeURIComponent(escape(atob(t.slice(7)))));
+      if (!Array.isArray(a) || !a.every(pfValid)) throw 0;
+      PF = a.map(({ symbol, date, qty, price }) => ({ symbol: normSym(symbol), date, qty: +qty, price: +price }));
+      pfSave(); $('io').close(); renderPf();
+    } catch (e) { $('ioErr').textContent = '這段文字不是有效的備份。'; }
+  });
 }
 
 function seg(id, key) {
@@ -382,6 +548,8 @@ function bind() {
     render();
   });
   $('infoBtn').addEventListener('click', () => $('info').showModal());
+  pfBind();
+  pfLoad();
 }
 
 function changes() {

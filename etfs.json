@@ -12,7 +12,7 @@
       "minAumHKD": 500000000
     },
     "fees": {
-      "_note": "富途牛牛收費，未經官方收費表核實，請在 App 內核對後修改",
+      "_note": "富途牛牛收費，未經官方收費表核實，請在 App 內核對後修改。stampDutyStock＝港股股票印花稅 0.1%（ETF 豁免）",
       "US": {
         "commissionPerShare": 0.0049,
         "commissionMin": 0.99,
@@ -23,7 +23,8 @@
         "commissionRate": 0.0003,
         "commissionMin": 3,
         "platformPerOrder": 15,
-        "leviesRate": 8.5e-05
+        "leviesRate": 8.5e-05,
+        "stampDutyStock": 0.001
       }
     },
     "deposit": {
