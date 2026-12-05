@@ -15,7 +15,7 @@ on:
   schedule:
     - cron: '30 9 * * 1-5'   # 香港時間 17:30，港股收市後
     - cron: '0 22 * * 1-5'   # 香港時間翌日 06:00，美股收市後
-    - cron: '0 3 * * 0'      # 香港時間星期日 11:00，更新全市場名單
+    - cron: '0 2 * * 0'      # 香港時間星期日 10:00，更新全市場名單及新陳代謝
 
 permissions:
   contents: write
@@ -27,7 +27,7 @@ concurrency:
 jobs:
   radar:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -43,7 +43,7 @@ jobs:
           case "$SCHEDULE" in
             '30 9 * * 1-5') echo "market=HK" >> "$GITHUB_OUTPUT"; echo "discover=false" >> "$GITHUB_OUTPUT" ;;
             '0 22 * * 1-5') echo "market=US" >> "$GITHUB_OUTPUT"; echo "discover=false" >> "$GITHUB_OUTPUT" ;;
-            '0 3 * * 0')    echo "market=all" >> "$GITHUB_OUTPUT"; echo "discover=true" >> "$GITHUB_OUTPUT" ;;
+            '0 2 * * 0')    echo "market=all" >> "$GITHUB_OUTPUT"; echo "discover=true" >> "$GITHUB_OUTPUT" ;;
             *)              echo "market=${IN_MARKET:-all}" >> "$GITHUB_OUTPUT"; echo "discover=${IN_DISCOVER:-true}" >> "$GITHUB_OUTPUT" ;;
           esac
       - name: 取回歷史數據緩存
@@ -74,6 +74,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/report.json
+          test -f data/state.json && git add data/state.json
           test -f universe.json && git add universe.json
           if git diff --cached --quiet; then
             echo "沒有變化"
