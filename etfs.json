@@ -42,8 +42,42 @@
     "discover": {
       "selectMinAumUSD": 1000000000,
       "selectMinYield": 0.02,
-      "_note": "美股：規模及息率（Yahoo 提供的粗略數字）過門檻才做每日分析；港股：所有非槓桿／反向的港元櫃台 ETF 都分析"
-    }
+      "_note": "美股 ETF：規模 10 億美元及息率約 2% 以上；港股 ETF：所有非槓桿／反向；個股：美股市值 200 億美元、港股 100 億港元以上，息率 3% 以上。被淘汰的 180 日內不會重新納入",
+      "stockMinCapUSD": 20000000000,
+      "stockMinCapHKD": 10000000000,
+      "stockMinYield": 0.03,
+      "reentryDays": 180
+    },
+    "hShareWht": 0.1,
+    "hkWht": {
+      "_note": "H 股（內地註冊公司）派息時扣 10% 稅。程式會用港交所名單的 ISIN（CNE 開頭）自動判斷；這裏是抓不到港交所名單時的後備名單，亦可手動加入",
+      "0939.HK": 0.1,
+      "1398.HK": 0.1,
+      "3988.HK": 0.1,
+      "1288.HK": 0.1,
+      "3328.HK": 0.1,
+      "0386.HK": 0.1,
+      "0857.HK": 0.1,
+      "1088.HK": 0.1,
+      "2318.HK": 0.1,
+      "2628.HK": 0.1,
+      "0728.HK": 0.1
+    },
+    "risk": {
+      "mdd": [ 0.05, 0.15, 0.25, 0.4 ],
+      "vol": [ 0.03, 0.08, 0.14, 0.22 ],
+      "_note": "風險 1 至 5 級：按最大跌幅及每年波幅分級，取較高的一級"
+    },
+    "redLines": {
+      "etfGraceDays": 28,
+      "stockRuns": 2,
+      "minAumUSD": 500000000,
+      "crash1y": -0.25,
+      "listDays": 14,
+      "_note": "紅線：股價長期每年跌超過 1.5%、近 1 年急跌 25% 且總回報為負（個股）、派息按年減超過 30%、美股 ETF 規模跌穿 5 億美元。個股連續 2 個交易日數據都觸發才淘汰；ETF 連續 28 日未改善才淘汰。固定名單不會被淘汰"
+    },
+    "references": [],
+    "_references_note": "直接買的債券（銀債、綠債、iBond、美國國債）沒有自動數據。想加對照線，在 references 填例如 {\"name\": \"銀色債券\", \"rate\": 0.04}"
   },
   "etfs": [
     {"symbol": "JEPI", "market": "US", "name": "JPMorgan Equity Premium Income", "type": "備兌期權（標普）", "group": "candidate", "benchmark": "SPY", "wht": 0.3, "aum": 45000000000},
@@ -63,11 +97,18 @@
     {"symbol": "SGOV", "market": "US", "name": "iShares 0-3 Month Treasury Bond", "type": "短期國債", "group": "bond", "benchmark": "SPY", "wht": 0.3, "aum": null},
     {"symbol": "SHV", "market": "US", "name": "iShares Short Treasury Bond", "type": "短期國債", "group": "bond", "benchmark": "SPY", "wht": 0.3, "aum": null},
     {"symbol": "BIL", "market": "US", "name": "SPDR Bloomberg 1-3 Month T-Bill", "type": "短期國債", "group": "bond", "benchmark": "SPY", "wht": 0.3, "aum": null},
+    {"symbol": "SHY", "market": "US", "name": "iShares 1-3 Year Treasury Bond", "type": "短期國債", "group": "bond", "benchmark": "SPY", "wht": 0.3, "aum": null},
+    {"symbol": "IEI", "market": "US", "name": "iShares 3-7 Year Treasury Bond", "type": "中期國債", "group": "bond", "benchmark": "SPY", "wht": 0.3, "aum": null},
+    {"symbol": "IEF", "market": "US", "name": "iShares 7-10 Year Treasury Bond", "type": "中期國債", "group": "bond", "benchmark": "SPY", "wht": 0.3, "aum": null},
+    {"symbol": "TLT", "market": "US", "name": "iShares 20+ Year Treasury Bond", "type": "長期國債", "group": "bond", "benchmark": "SPY", "wht": 0.3, "aum": null},
+    {"symbol": "GOVT", "market": "US", "name": "iShares U.S. Treasury Bond", "type": "綜合國債", "group": "bond", "benchmark": "SPY", "wht": 0.3, "aum": null},
     {"symbol": "3466.HK", "market": "HK", "name": "恒生高息股30指數 ETF", "type": "傳統高息股", "group": "candidate", "benchmark": "2800.HK", "wht": 0, "aum": null},
     {"symbol": "3419.HK", "market": "HK", "name": "Global X 恒指備兌認購期權主動型", "type": "備兌期權", "group": "candidate", "benchmark": "2800.HK", "wht": 0, "aum": null},
     {"symbol": "3416.HK", "market": "HK", "name": "Global X 國指備兌認購期權主動型", "type": "備兌期權", "group": "candidate", "benchmark": "2800.HK", "wht": 0, "aum": null},
     {"symbol": "3145.HK", "market": "HK", "name": "華夏亞洲高股息 ETF", "type": "亞太高息股", "group": "candidate", "benchmark": "2800.HK", "wht": 0, "aum": null},
     {"symbol": "3476.HK", "market": "HK", "name": "（名稱待查）", "type": "待查", "group": "candidate", "benchmark": "2800.HK", "wht": 0, "aum": null},
+    {"symbol": "2819.HK", "market": "HK", "name": "ABF 香港創富債券指數基金", "type": "香港政府及公營債券", "group": "bond", "benchmark": "2800.HK", "wht": 0, "aum": null},
+    {"symbol": "3433.HK", "market": "HK", "name": "南方東英富時美國國債20年+指數 ETF", "type": "美國長期國債（港股上市）", "group": "bond", "benchmark": "2800.HK", "wht": 0, "aum": null},
     {"symbol": "3110.HK", "market": "HK", "name": "Global X 恒生高股息率 ETF", "type": "高息股（半年派）", "group": "control", "benchmark": "2800.HK", "wht": 0, "aum": null},
     {"symbol": "3070.HK", "market": "HK", "name": "平安香港高息股 ETF", "type": "高息股（每季派）", "group": "control", "benchmark": "2800.HK", "wht": 0, "aum": null},
     {"symbol": "3190.HK", "market": "HK", "name": "（每季派息，對照）", "type": "高息股（每季派）", "group": "control", "benchmark": "2800.HK", "wht": 0, "aum": null},
