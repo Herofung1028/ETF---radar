@@ -1,28 +1,84 @@
-name: 收息 ETF 篩選
+name: 收息 ETF 雷達
 
 on:
   workflow_dispatch:
+    inputs:
+      market:
+        description: 更新哪個市場
+        type: choice
+        options: [all, HK, US]
+        default: all
+      discover:
+        description: 同時更新全市場 ETF 名單
+        type: boolean
+        default: true
   schedule:
-    - cron: '17 1 2 * *'   # 每月 2 日香港時間早上 9:17
+    - cron: '30 9 * * 1-5'   # 香港時間 17:30，港股收市後
+    - cron: '0 22 * * 1-5'   # 香港時間翌日 06:00，美股收市後
+    - cron: '0 3 * * 0'      # 香港時間星期日 11:00，更新全市場名單
+
+permissions:
+  contents: write
+
+concurrency:
+  group: etf-radar
+  cancel-in-progress: false
 
 jobs:
-  screen:
+  radar:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: 自測計算
-        run: node screen.mjs --selftest
-      - name: 用真實數據篩選
-        run: node screen.mjs
-      - name: 在頁面顯示報告
-        run: cat report.md >> "$GITHUB_STEP_SUMMARY"
-      - name: 上傳報告
-        uses: actions/upload-artifact@v4
+      - name: 決定今次做什麼
+        id: mode
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+          IN_MARKET: ${{ inputs.market }}
+          IN_DISCOVER: ${{ inputs.discover }}
+        run: |
+          case "$SCHEDULE" in
+            '30 9 * * 1-5') echo "market=HK" >> "$GITHUB_OUTPUT"; echo "discover=false" >> "$GITHUB_OUTPUT" ;;
+            '0 22 * * 1-5') echo "market=US" >> "$GITHUB_OUTPUT"; echo "discover=false" >> "$GITHUB_OUTPUT" ;;
+            '0 3 * * 0')    echo "market=all" >> "$GITHUB_OUTPUT"; echo "discover=true" >> "$GITHUB_OUTPUT" ;;
+            *)              echo "market=${IN_MARKET:-all}" >> "$GITHUB_OUTPUT"; echo "discover=${IN_DISCOVER:-true}" >> "$GITHUB_OUTPUT" ;;
+          esac
+      - name: 取回歷史數據緩存
+        uses: actions/cache/restore@v4
         with:
-          name: etf-report
-          path: |
-            report.md
-            data/report.json
+          path: data/cache
+          key: etf-cache-${{ github.run_id }}
+          restore-keys: etf-cache-
+      - name: 自測計算
+        run: node screen.mjs --selftest && node discover.mjs --selftest
+      - name: 更新全市場名單
+        if: steps.mode.outputs.discover == 'true'
+        continue-on-error: true
+        run: node discover.mjs
+      - name: 抓數據及分析
+        run: node screen.mjs --market=${{ steps.mode.outputs.market }}
+      - name: 在頁面顯示摘要
+        if: always()
+        run: test -f summary.md && cat summary.md >> "$GITHUB_STEP_SUMMARY" || true
+      - name: 儲存歷史數據緩存
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data/cache
+          key: etf-cache-${{ github.run_id }}
+      - name: 提交結果
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/report.json
+          test -f universe.json && git add universe.json
+          if git diff --cached --quiet; then
+            echo "沒有變化"
+          else
+            git commit -m "data: 更新 $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase
+            git push
+          fi
