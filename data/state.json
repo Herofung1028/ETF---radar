@@ -1,0 +1,4057 @@
+{
+ "items": {
+  "CMCSA": {
+   "name": "Comcast Corporation",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "COMT": {
+   "name": "iShares GSCI Commodity Dynamic Roll Strategy ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "DLCU": {
+   "name": "U.S. Large Company Portfolio ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "FIMU": {
+   "name": "Fidelity Intermediate Municipal Income Fund ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "FREI": {
+   "name": "Fidelity Real Estate Income Fund ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "IQQ": {
+   "name": "iShares Nasdaq 100 ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "KMB": {
+   "name": "Kimberly-Clark Corporation",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "MDLZ": {
+   "name": "Mondelez International, Inc.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "PAYX": {
+   "name": "Paychex, Inc.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "PEP": {
+   "name": "PepsiCo, Inc.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "PFF": {
+   "name": "iShares Preferred and Income Securities ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "QNDX": {
+   "name": "State Street SPDR Portfolio Nasdaq 100 ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "RADD": {
+   "name": "AB US Research Advanced ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "SKHY": {
+   "name": "SK hynix Inc.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "VCLT": {
+   "name": "Vanguard Long-Term Corporate Bond Index Fund ETF Shares",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "VGLT": {
+   "name": "Vanguard Long-Term Treasury Index Fund ETF Shares",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "VTC": {
+   "name": "Vanguard Total Corporate Bond ETF ETF Shares",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "ABEV": {
+   "name": "Ambev S.A.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "ADM": {
+   "name": "Archer-Daniels-Midland Company",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "AMT": {
+   "name": "American Tower Corporation",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "BABA": {
+   "name": "Alibaba Group Holding Limited",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "近 1 年股價急跌",
+    "派息大減"
+   ]
+  },
+  "BBD": {
+   "name": "Banco Bradesco S.A.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "BBDO": {
+   "name": "Banco Bradesco S.A.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "BEKE": {
+   "name": "KE Holdings Inc.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "BWX": {
+   "name": "State Street SPDR Bloomberg International Treasury Bond ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "CCI": {
+   "name": "Crown Castle Inc.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "DBC": {
+   "name": "Invesco DB Commodity Index Tracking Fund",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "DOW": {
+   "name": "Dow Inc.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "派息大減"
+   ]
+  },
+  "EMLC": {
+   "name": "VanEck J.P. Morgan EM Local Currency Bond ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "EWZ": {
+   "name": "iShares MSCI Brazil ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "GMIE": {
+   "name": "GMO International Equity ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "HDB": {
+   "name": "HDFC Bank Limited",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "派息大減"
+   ]
+  },
+  "HMC": {
+   "name": "Honda Motor Co., Ltd.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "HSY": {
+   "name": "The Hershey Company",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "IGEB": {
+   "name": "iShares Investment Grade Systematic Bond ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "IGLB": {
+   "name": "iShares 10+ Year Investment Grade Corporate Bond ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "INFY": {
+   "name": "Infosys Limited",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌",
+    "派息大減"
+   ]
+  },
+  "IX": {
+   "name": "ORIX Corporation",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "JNK": {
+   "name": "State Street SPDR Bloomberg High Yield Bond ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "JPHY": {
+   "name": "JPMorgan Active High Yield ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "KB": {
+   "name": "KB Financial Group Inc.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "KHC": {
+   "name": "The Kraft Heinz Company",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "LTPZ": {
+   "name": "PIMCO 15+ Year U.S. TIPS Index Exchange-Traded Fund",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "LVS": {
+   "name": "Las Vegas Sands Corp.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "MFG": {
+   "name": "Mizuho Financial Group, Inc.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "派息大減"
+   ]
+  },
+  "MUFG": {
+   "name": "Mitsubishi UFJ Financial Group, Inc.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "NKE": {
+   "name": "NIKE, Inc.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "NLR": {
+   "name": "VanEck Uranium and Nuclear ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "NMR": {
+   "name": "Nomura Holdings, Inc.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "NVO": {
+   "name": "Novo Nordisk A/S",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "PBR": {
+   "name": "Petróleo Brasileiro S.A. - Petrobras",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "PFFD": {
+   "name": "Global X U.S. Preferred ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "RYLD": {
+   "name": "Global X Russell 2000 Covered Call ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "SCHI": {
+   "name": "Schwab 5-10 Year Corporate Bond ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "SHG": {
+   "name": "Shinhan Financial Group Co., Ltd.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "SKYD": {
+   "name": "Skydance Corporation",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "SMFG": {
+   "name": "Sumitomo Mitsui Financial Group, Inc.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "SONY": {
+   "name": "Sony Group Corporation",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "SPTL": {
+   "name": "State Street SPDR Portfolio Long Term Treasury Index ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "TAK": {
+   "name": "Takeda Pharmaceutical Company Limited",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "TM": {
+   "name": "Toyota Motor Corporation",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "UPS": {
+   "name": "United Parcel Service, Inc.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "URA": {
+   "name": "Global X Uranium ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "VALE": {
+   "name": "Vale S.A.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "VICI": {
+   "name": "VICI Properties Inc.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "WIT": {
+   "name": "Wipro Limited",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "派息大減"
+   ]
+  },
+  "0010.HK": {
+   "name": "Hang Lung Group Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "近 1 年股價急跌"
+   ]
+  },
+  "0012.HK": {
+   "name": "Henderson Land Development Company Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "0027.HK": {
+   "name": "Galaxy Entertainment Group Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "0101.HK": {
+   "name": "Hang Lung Properties Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "0168.HK": {
+   "name": "Tsingtao Brewery Company Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "0267.HK": {
+   "name": "CITIC Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "0291.HK": {
+   "name": "China Resources Beer (Holdings) Company Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "0371.HK": {
+   "name": "Beijing Enterprises Water Group Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "0384.HK": {
+   "name": "China Gas Holdings Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌",
+    "派息大減"
+   ]
+  },
+  "0390.HK": {
+   "name": "China Railway Group Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌",
+    "派息大減"
+   ]
+  },
+  "0425.HK": {
+   "name": "Minth Group Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "近 1 年股價急跌"
+   ]
+  },
+  "0512.HK": {
+   "name": "Grand Pharmaceutical Group Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌",
+    "派息大減"
+   ]
+  },
+  "0564.HK": {
+   "name": "ZCZL Industrial Technology Group Company Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "近 1 年股價急跌"
+   ]
+  },
+  "0579.HK": {
+   "name": "Beijing Jingneng Clean Energy Co., Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "近 1 年股價急跌"
+   ]
+  },
+  "0586.HK": {
+   "name": "China Conch Venture Holdings Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "0590.HK": {
+   "name": "Luk Fook Holdings (International) Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "0639.HK": {
+   "name": "Shougang Fushan Resources Group Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "0688.HK": {
+   "name": "China Overseas Land & Investment Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "0696.HK": {
+   "name": "TravelSky Technology Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "0728.HK": {
+   "name": "China Telecom Corporation Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "近 1 年股價急跌"
+   ]
+  },
+  "0788.HK": {
+   "name": "China Tower Corporation Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "0867.HK": {
+   "name": "China Medical System Holdings Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "0868.HK": {
+   "name": "Xinyi Glass Holdings Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "0874.HK": {
+   "name": "Guangzhou Baiyunshan Pharmaceutical Holdings Company Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "0914.HK": {
+   "name": "Anhui Conch Cement Company Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "近 1 年股價急跌"
+   ]
+  },
+  "0921.HK": {
+   "name": "Hisense Home Appliances Group Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "近 1 年股價急跌"
+   ]
+  },
+  "0956.HK": {
+   "name": "China Suntien Green Energy Corporation Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "近 1 年股價急跌"
+   ]
+  },
+  "1044.HK": {
+   "name": "Hengan International Group Company Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "1066.HK": {
+   "name": "Shandong Weigao Group Medical Polymer Company Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "1071.HK": {
+   "name": "Huadian Power International Corporation Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "1072.HK": {
+   "name": "Dongfang Electric Corporation Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "近 1 年股價急跌"
+   ]
+  },
+  "1083.HK": {
+   "name": "Towngas Smart Energy Company Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "1088.HK": {
+   "name": "China Shenhua Energy Company Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "1099.HK": {
+   "name": "Sinopharm Group Co. Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "1113.HK": {
+   "name": "CK Asset Holdings Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "1128.HK": {
+   "name": "Wynn Macau, Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "1133.HK": {
+   "name": "Harbin Electric Company Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "近 1 年股價急跌"
+   ]
+  },
+  "1157.HK": {
+   "name": "Zoomlion Heavy Industry Science and Technology Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "1186.HK": {
+   "name": "China Railway Construction Corporation Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "1193.HK": {
+   "name": "China Resources Gas Group Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "1336.HK": {
+   "name": "New China Life Insurance Company Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "近 1 年股價急跌"
+   ]
+  },
+  "1357.HK": {
+   "name": "Meitu, Inc.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌",
+    "派息大減"
+   ]
+  },
+  "1359.HK": {
+   "name": "China Cinda Asset Management Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "1378.HK": {
+   "name": "China Hongqiao Group Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "近 1 年股價急跌"
+   ]
+  },
+  "1508.HK": {
+   "name": "China Reinsurance (Group) Corporation",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "1513.HK": {
+   "name": "Livzon Pharmaceutical Group Inc.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "近 1 年股價急跌"
+   ]
+  },
+  "1551.HK": {
+   "name": "Guangzhou Rural Commercial Bank Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "1578.HK": {
+   "name": "Bank of Tianjin Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "1585.HK": {
+   "name": "Yadea Group Holdings Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "1606.HK": {
+   "name": "China Development Bank Financial Leasing Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "1698.HK": {
+   "name": "Tencent Music Entertainment Group",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "近 1 年股價急跌"
+   ]
+  },
+  "1776.HK": {
+   "name": "GF Securities Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "1882.HK": {
+   "name": "Haitian International Holdings Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "1905.HK": {
+   "name": "Haitong Unitrust International Financial Leasing Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "1908.HK": {
+   "name": "C&D International Investment Group Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "1919.HK": {
+   "name": "COSCO SHIPPING Holdings Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "1929.HK": {
+   "name": "Chow Tai Fook Jewellery Group Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "1963.HK": {
+   "name": "Bank of Chongqing Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "1988.HK": {
+   "name": "China Minsheng Banking Corp., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "1997.HK": {
+   "name": "Wharf Real Estate Investment Company Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2016.HK": {
+   "name": "China Zheshang Bank Co., Ltd",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2208.HK": {
+   "name": "Goldwind Science&Technology Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "2282.HK": {
+   "name": "MGM China Holdings Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "2313.HK": {
+   "name": "Shenzhou International Group Holdings Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "2331.HK": {
+   "name": "Li Ning Company Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "2333.HK": {
+   "name": "Great Wall Motor Company Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "2367.HK": {
+   "name": "Giant Biogene Holding Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "2380.HK": {
+   "name": "China Power International Development Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2386.HK": {
+   "name": "SINOPEC Engineering (Group) Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2518.HK": {
+   "name": "Autohome Inc.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2579.HK": {
+   "name": "CNGR Advanced Material Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "2580.HK": {
+   "name": "Aux Electric Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "2600.HK": {
+   "name": "Aluminum Corporation of China Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "近 1 年股價急跌"
+   ]
+  },
+  "2602.HK": {
+   "name": "Onewo Inc.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2607.HK": {
+   "name": "Shanghai Pharmaceuticals Holding Co., Ltd",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2611.HK": {
+   "name": "Guotai Haitong Securities Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2669.HK": {
+   "name": "China Overseas Property Holdings Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "2688.HK": {
+   "name": "ENN Energy Holdings Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "近 1 年股價急跌"
+   ]
+  },
+  "2778.HK": {
+   "name": "Champion Real Estate Investment Trust",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2788.HK": {
+   "name": "Chuangxin Industries Holdings Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "2805.HK": {
+   "name": "Galaxy Bosera MSCI China ASEAN Economic Linkage Select Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2806.HK": {
+   "name": "Global X ETF Series OFC - Global X China Consumer Brand ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2811.HK": {
+   "name": "Value Partners Optical Communication Active Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2812.HK": {
+   "name": "Samsung Asset Management (Hong Kong) Limited- CSI China Dragon Internet ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2813.HK": {
+   "name": "Value Partners Printed Circuit Board Active Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2823.HK": {
+   "name": "iShares Asia Trust - iShares FTSE A50 China Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "2824.HK": {
+   "name": "E Fund ETFs Trust - E Fund (HK) Solactive Global Gold Miner Select Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2826.HK": {
+   "name": "Global X ETF Series - Global X China Cloud Computing ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2830.HK": {
+   "name": "CSOP Asset Management Limited - CSOP Saudi Arabia ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2831.HK": {
+   "name": "Pando Virtual Assets Etf Series Ofc - Pando Solana Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2835.HK": {
+   "name": "Phillip Capital Management HK - Phillip HK New LST EQ",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2836.HK": {
+   "name": "iShares Asia Trust - iShares Core SENSEX India ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "2837.HK": {
+   "name": "Global X ETF Series - Global X Hang Seng TECH ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2839.HK": {
+   "name": "ChinaAMC MSCI China A 50 Connect ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2841.HK": {
+   "name": "Global X China Medtech ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2866.HK": {
+   "name": "COSCO SHIPPING Development Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "2880.HK": {
+   "name": "Liaoning Port Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2883.HK": {
+   "name": "China Oilfield Services Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2899.HK": {
+   "name": "Zijin Mining Group Company Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "近 1 年股價急跌"
+   ]
+  },
+  "3002.HK": {
+   "name": "Microbit Funds Series (Hong Kong) ETF Ofc - Microbit Bitcoin & Gold Value ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3004.HK": {
+   "name": "CSOP ETF Series OFC - CSOP FTSE Vietnam 30 ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3008.HK": {
+   "name": "Bosera Global Exchange Traded Funds Series Open-ended Fund Company - Bosera Hashkey Bitcoin Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3009.HK": {
+   "name": "Bosera Global Exchange Traded Funds Series Open-ended Fund Company - Bosera Hashkey Ether ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3014.HK": {
+   "name": "Global X Exchange Traded Funds Series OFC - Global X Copper Miners ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3030.HK": {
+   "name": "Csop Etf Series Ii - Csop Gold Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3031.HK": {
+   "name": "Fullgoal Hang Seng Hk High Dividend Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3032.HK": {
+   "name": "Hang Seng Investment Index Funds Series - Hang Seng Tech Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3033.HK": {
+   "name": "CSOP ETF Series - CSOP Hang Seng TECH Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3037.HK": {
+   "name": "CSOP ETF Series III - CSOP Hang Seng Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3042.HK": {
+   "name": "China Asset Management (Hong Kong) Limited - Select OFC Bitcoin ETF Fund",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3046.HK": {
+   "name": "China Asset Management (Hong Kong) Limited - Select OFC Ether ETF Fund",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3047.HK": {
+   "name": "Ssif ETF I - Ssif Dce Iron Ore Futures Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3067.HK": {
+   "name": "iShares Hang Seng TECH ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3068.HK": {
+   "name": "CSOP ETF Series - CSOP Ether Futures ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3069.HK": {
+   "name": "CHINAAMC Hang Seng Biotech ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3081.HK": {
+   "name": "Value Gold ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3084.HK": {
+   "name": "Global X India Sector Leader Active ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3085.HK": {
+   "name": "Pando Virtual Assets ETF Series OFC - Pando Ethereum ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3088.HK": {
+   "name": "ChinaAMC Global ETF Series - ChinaAMC Hang Seng Tech Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3093.HK": {
+   "name": "Fullgoal ETF Series - Fullgoal Hang Seng HK-US Robotics ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3101.HK": {
+   "name": "CSOP Huatai-PB CSI A500 ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3102.HK": {
+   "name": "Icbc Ubs Etf Series - Icbc Ubs Kraneshares Kweb Csi China Internet Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3121.HK": {
+   "name": "Csop Etf Series - Csop Kospi 200 Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3134.HK": {
+   "name": "CSOP Huatai-PB CSI Photovoltaic Industry ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3135.HK": {
+   "name": "Samsung Bitcoin Futures Active Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3136.HK": {
+   "name": "Hang Seng Investment Index Funds Series II - Hsi ESG Enhanced Select Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "派息大減"
+   ]
+  },
+  "3137.HK": {
+   "name": "Global X ETF Series - Global X USD Money Market ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3140.HK": {
+   "name": "China Asset Management (HK) – ChinaAMC Hong Kong - US AI ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3143.HK": {
+   "name": "Da Cheng Galaxy Hkex Bursa Malaysia Large Cap Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3146.HK": {
+   "name": "Chinaamc 20+ Year Us Treasury Bond Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3147.HK": {
+   "name": "CSOP ETF Series - CSOP SZSE ChiNext ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3149.HK": {
+   "name": "Csop Hang Seng Pioneer Technology Index Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3153.HK": {
+   "name": "CSOP Nikkei 225 Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3158.HK": {
+   "name": "Global X K-pop and Culture ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3169.HK": {
+   "name": "Harvest ETF Series - Harvest Tech 50 ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3170.HK": {
+   "name": "Hang Seng Investment Funds Series V - Hang Seng Gold Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3174.HK": {
+   "name": "CSOP ETF Series OFC - CSOP Hang Seng Biotech ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3179.HK": {
+   "name": "Harvest Ether Spot ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3184.HK": {
+   "name": "Global X Etf Series - Global X India Select Top 10 Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3185.HK": {
+   "name": "Global X Innovative Finance ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3186.HK": {
+   "name": "E Fund ETFs Trust - E Fund (HK) Solactive Biopharma Select Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3188.HK": {
+   "name": "ChinaAMC ETF Series - ChinaAMC CSI 300 Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "3189.HK": {
+   "name": "E Fund ETFs Trust - E Fund (HK) CSI Liquor Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3193.HK": {
+   "name": "CSOP ETF Series - CSOP Yinhua CSI 5G Communications Theme ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3197.HK": {
+   "name": "Guotai Haitong Global Strategic Resources Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3311.HK": {
+   "name": "China State Construction International Holdings Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3320.HK": {
+   "name": "China Resources Pharmaceutical Group Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3323.HK": {
+   "name": "China National Building Material Company Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "3360.HK": {
+   "name": "Far East Horizon Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "3369.HK": {
+   "name": "Qinhuangdao Port Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3404.HK": {
+   "name": "ChinaAMC MSCI India ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3406.HK": {
+   "name": "Ping An of China Trust - Ping An Technology Select ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3408.HK": {
+   "name": "Global X Kospi 200 Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3415.HK": {
+   "name": "Global X Exchange Traded Funds Series OFC - Global X S&P 500 Covered Call Active ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3417.HK": {
+   "name": "Global X Hang Seng TECH Covered Call Active ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3418.HK": {
+   "name": "Chinaamc Digital Ofc - Chinaamc Digital Gold Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3423.HK": {
+   "name": "Cms Hang Seng Tech Index Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3425.HK": {
+   "name": "Microbit Funds Series (Hong Kong) Etf Ofc - Microbit Ether Spot Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3430.HK": {
+   "name": "Microbit Bitcoin Spot Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3434.HK": {
+   "name": "E Fund Etfs Trust - E Fund (hk) Wind Digital Technology Index Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3435.HK": {
+   "name": "Hang Seng Cms Bloomberg Us Treasury 7-10 Year Index Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3437.HK": {
+   "name": "Bosera China Reform Hong Kong Central-SOEs High Dividend Yield Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3438.HK": {
+   "name": "Hang Seng Investment Funds Series IV- Hang Seng Ai Advancement Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3439.HK": {
+   "name": "Harvest Bitcoin Spot ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3442.HK": {
+   "name": "CSOP Hang Seng HK-US TECH ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3444.HK": {
+   "name": "Hang Seng Ftse Hong Kong Equity ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3447.HK": {
+   "name": "CSOP ETF Series II - CSOP FTSE Asia Pacific Select REITs ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3448.HK": {
+   "name": "Global X Exchange Traded Funds Series Ofc - Global X China Core Tech Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3451.HK": {
+   "name": "Global X Exchange Traded Funds Series Ofc - Global X Nasdaq 100 Covered Call Active Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3453.HK": {
+   "name": "Premia Etf Series - Premia Ftse Twse Taiwan 50 Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "3456.HK": {
+   "name": "E Fund (Hk) Hkex Tech 100 Index Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3459.HK": {
+   "name": "Chinaamc Choice Fund - Chinaamc Ftse Hong Kong Growth Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3478.HK": {
+   "name": "Premia Partners Company Ltd - Bochk Saudi Arabia Government Sukuk Fund",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3479.HK": {
+   "name": "Chinaamc Hk-Us Halo Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3486.HK": {
+   "name": "E Fund ETFs Trust - E Fund (HK) Solactive Asia Semiconductor Select Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3489.HK": {
+   "name": "E Fund (HK) FTSE AI Select Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3509.HK": {
+   "name": "E Fund Etfs Trust Ii - E Fund (Hk) FTSE Mpf China A ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3510.HK": {
+   "name": "Ping An Ai Select Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3516.HK": {
+   "name": "Bosera Hkex Krx Semiconductor Index Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3519.HK": {
+   "name": "Hang Seng Hscei Covered Call Active Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3520.HK": {
+   "name": "Chinaamc Choice Fund - Chinaamc Franklin Hk-US Equity Cash Flow Focus ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3525.HK": {
+   "name": "Chinaamc Choice Fund - Chinaamc Franklin Ftse Global Innovative Drugs Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3533.HK": {
+   "name": "Global X Exchange Traded Funds Series Ofc - Global X Gold Covered Call Active Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3535.HK": {
+   "name": "Csop Nomura Ftse Hk-japan Cash Flow Index Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3536.HK": {
+   "name": "Cuam Solactive China & Global Semiconductor ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3555.HK": {
+   "name": "Global X Hang Seng High Dividend Yield Enhanced Income ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3566.HK": {
+   "name": "GFI ETF UNIT TRUST - GF MSCI Global Strategic Metals Select ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3569.HK": {
+   "name": "Huatai-pcg Public Open-ended Fund Company - Huatai-pcg Hkex Krx Semiconductor Index Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3579.HK": {
+   "name": "E Fund (hk) Ftse Mpf Hong Kong Equity Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3585.HK": {
+   "name": "Guotai Haitong Global Future Tech Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3587.HK": {
+   "name": "Icbc Ubs Etf Series - Icbc Ubs Hk-Global Artificial Intelligence Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3589.HK": {
+   "name": "Hang Seng Investment Funds Series IV - Hang Seng Tech Covered Call Active ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3590.HK": {
+   "name": "Chinaamc Choice Fund - Chinaamc FTSE Hong Kong High Dividend Income ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3592.HK": {
+   "name": "Chinaamc Choice Fund - Chinaamc FTSE Hong Kong High Dividend Income ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3599.HK": {
+   "name": "Gfi Etf Unit Trust - Gf Hkex Tech & Us Tech 100 Index Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3606.HK": {
+   "name": "Fuyao Glass Industry Group Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "近 1 年股價急跌"
+   ]
+  },
+  "3898.HK": {
+   "name": "Zhuzhou CRRC Times Electric Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "近 1 年股價急跌"
+   ]
+  },
+  "3933.HK": {
+   "name": "The United Laboratories International Holdings Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌",
+    "派息大減"
+   ]
+  },
+  "3958.HK": {
+   "name": "Orient Securities Company Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "3969.HK": {
+   "name": "China Railway Signal & Communication Corporation Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3993.HK": {
+   "name": "CMOC Group Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "近 1 年股價急跌"
+   ]
+  },
+  "3996.HK": {
+   "name": "China Energy Engineering Corporation Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "6049.HK": {
+   "name": "Poly Property Services Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "6066.HK": {
+   "name": "CSC Financial Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "近 1 年股價急跌"
+   ]
+  },
+  "6178.HK": {
+   "name": "Everbright Securities Company Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "6181.HK": {
+   "name": "Laopu Gold Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "近 1 年股價急跌"
+   ]
+  },
+  "6186.HK": {
+   "name": "China Feihe Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "6199.HK": {
+   "name": "Bank of Guizhou Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "6613.HK": {
+   "name": "Lens Technology Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "6680.HK": {
+   "name": "JL Mag Rare-Earth Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "6690.HK": {
+   "name": "Haier Smart Home Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "6806.HK": {
+   "name": "Shenwan Hongyuan Group Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "6862.HK": {
+   "name": "Haidilao International Holding Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "6881.HK": {
+   "name": "China Galaxy Securities Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "近 1 年股價急跌"
+   ]
+  },
+  "6886.HK": {
+   "name": "Huatai Securities Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "6936.HK": {
+   "name": "S.F. Holding Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "6963.HK": {
+   "name": "Sunshine Insurance Group Company Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "6969.HK": {
+   "name": "Smoore International Holdings Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "6993.HK": {
+   "name": "Blue Moon Group Holdings Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9001.HK": {
+   "name": "Premia China USD Property Bond ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9002.HK": {
+   "name": "Microbit Funds Series (Hong Kong) ETF Ofc - Microbit Bitcoin & Gold Value ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9008.HK": {
+   "name": "Bosera Global Exchange Traded Funds Series Open-ended Fund Company - Bosera Hashkey Bitcoin Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9009.HK": {
+   "name": "Bosera Global Exchange Traded Funds Series Open-ended Fund Company - Bosera Hashkey Ether ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9014.HK": {
+   "name": "Global X Exchange Traded Funds Series OFC - Global X Copper Miners ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9031.HK": {
+   "name": "Fullgoal Hang Seng Hk High Dividend Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9040.HK": {
+   "name": "Global X ETF Series - Global X MSCI China ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9042.HK": {
+   "name": "China Asset Management (Hong Kong) Limited - Select OFC Bitcoin ETF Fund",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9046.HK": {
+   "name": "China Asset Management (Hong Kong) Limited - Select OFC Ether ETF Fund",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9047.HK": {
+   "name": "Ssif ETF I - Ssif Dce Iron Ore Futures Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9067.HK": {
+   "name": "iShares Hang Seng TECH ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9069.HK": {
+   "name": "CHINAAMC Hang Seng Biotech ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9070.HK": {
+   "name": "Ping An of China Trust - Ping An of China CSI HK Dividend ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9081.HK": {
+   "name": "Value Gold ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9084.HK": {
+   "name": "Global X India Sector Leader Active ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9086.HK": {
+   "name": "ChinaAMC NASDAQ 100 ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9088.HK": {
+   "name": "ChinaAMC Global ETF Series - ChinaAMC Hang Seng Tech Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9102.HK": {
+   "name": "Icbc Ubs Etf Series - Icbc Ubs Kraneshares Kweb Csi China Internet Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9107.HK": {
+   "name": "Bosera 20+ Year Us Treasury Bond Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9140.HK": {
+   "name": "China Asset Management (HK) – ChinaAMC Hong Kong - US AI ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9141.HK": {
+   "name": "ChinaAMC Asia USD Investment Grade",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9146.HK": {
+   "name": "Chinaamc 20+ Year Us Treasury Bond Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9151.HK": {
+   "name": "Premia China STAR50 ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9156.HK": {
+   "name": "Bosera 20+ Year Us Treasury Bond Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9167.HK": {
+   "name": "CSOP ETF Series - CSOP S&P New China Sectors ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9173.HK": {
+   "name": "Premia ETF Series - Premia China New Economy ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9177.HK": {
+   "name": "Premia China Government and Policy Bank Bond Long Duration ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9179.HK": {
+   "name": "Harvest Ether Spot ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9187.HK": {
+   "name": "Samsung ETFs Trust II - Samsung S&P High Dividend APAC EX NZ REITs ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9188.HK": {
+   "name": "ChinaAMC ETF Series - ChinaAMC CSI 300 Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9191.HK": {
+   "name": "Global X ETF Series OFC - Global X China Semiconductor ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9197.HK": {
+   "name": "Guotai Haitong Global Strategic Resources Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9403.HK": {
+   "name": "China Asset Management (Hong Kong) Limited - ChinaAMC HSI ESG ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9404.HK": {
+   "name": "ChinaAMC MSCI India ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9406.HK": {
+   "name": "Ping An of China Trust - Ping An Technology Select ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9408.HK": {
+   "name": "Global X Kospi 200 Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9415.HK": {
+   "name": "Global X Exchange Traded Funds Series OFC - Global X S&P 500 Covered Call Active ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9416.HK": {
+   "name": "Global X HSCEI Covered Call Active ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9418.HK": {
+   "name": "Chinaamc Digital Ofc - Chinaamc Digital Gold Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9425.HK": {
+   "name": "Microbit Funds Series (Hong Kong) Etf Ofc - Microbit Ether Spot Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9430.HK": {
+   "name": "Microbit Bitcoin Spot Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9434.HK": {
+   "name": "E Fund Etfs Trust - E Fund (hk) Wind Digital Technology Index Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9437.HK": {
+   "name": "Bosera China Reform Hong Kong Central-SOEs High Dividend Yield Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9439.HK": {
+   "name": "Harvest Bitcoin Spot ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9446.HK": {
+   "name": "ChinaAMC 20+ Yr US Trs Bd ETF USDAccLstd",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9450.HK": {
+   "name": "Global X Etf Series Global X Us Treasury 3-5 Year Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9451.HK": {
+   "name": "Global X Exchange Traded Funds Series Ofc - Global X Nasdaq 100 Covered Call Active Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9459.HK": {
+   "name": "Chinaamc Choice Fund - Chinaamc Ftse Hong Kong Growth Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9460.HK": {
+   "name": "China Asset Management (HK) - Solana ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9478.HK": {
+   "name": "Premia Partners Company Ltd - Bochk Saudi Arabia Government Sukuk Fund",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9479.HK": {
+   "name": "Chinaamc Hk-Us Halo Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9618.HK": {
+   "name": "JD.com, Inc.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9801.HK": {
+   "name": "iShares Asia Trust - iShares Core MSCI China Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9803.HK": {
+   "name": "Premia ETF Series - Premia China Bedrock Economy ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9805.HK": {
+   "name": "Galaxy Bosera MSCI China ASEAN Economic Linkage Select Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9806.HK": {
+   "name": "Global X ETF Series OFC - Global X China Consumer Brand ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9807.HK": {
+   "name": "Global X ETF Series OFC - Global X China Robotics and Artificial Intelligence ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9809.HK": {
+   "name": "Global X ETF Series OFC - Global X China Clean Energy ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9810.HK": {
+   "name": "Premia ETF Series - Premia Emerging ASEAN Titans 100 ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9812.HK": {
+   "name": "Samsung Asset Management (Hong Kong) Limited- CSI China Dragon Internet ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9817.HK": {
+   "name": "Premia China Government and Policy Bank Bond Long Duration ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9820.HK": {
+   "name": "Global X ETF Series - Global X China Biotech ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9824.HK": {
+   "name": "E Fund ETFs Trust - E Fund (HK) Solactive Global Gold Miner Select Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9826.HK": {
+   "name": "Global X ETF Series - Global X China Cloud Computing ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9829.HK": {
+   "name": "iShares Asia Trust - iShares China Government Bond ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9836.HK": {
+   "name": "iShares Asia Trust - iShares Core SENSEX India ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "9839.HK": {
+   "name": "ChinaAMC MSCI China A 50 Connect ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9845.HK": {
+   "name": "Global X ETF Series OFC - Global X China Electric Vehicle and Battery ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9846.HK": {
+   "name": "iShares Asia Trust - iShares Core CSI 300 Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-03",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9889.HK": {
+   "name": "Dongguan Rural Commercial Bank Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9896.HK": {
+   "name": "MINISO Group Holding Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌",
+    "派息大減"
+   ]
+  },
+  "9901.HK": {
+   "name": "New Oriental Education & Technology Group Inc.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9927.HK": {
+   "name": "Seres Group Co.,Ltd",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "9973.HK": {
+   "name": "Chery Automobile Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "9980.HK": {
+   "name": "Eastroc Beverage (Group) Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "9985.HK": {
+   "name": "WEILONG Delicious Global Holdings Ltd",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "9988.HK": {
+   "name": "Alibaba Group Holding Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-05",
+   "runs": 1,
+   "lastAsOf": "2026-12-04",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌",
+    "派息大減"
+   ]
+  }
+ }
+}
