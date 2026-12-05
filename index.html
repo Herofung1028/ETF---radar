@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>收息 ETF 雷達</title>
+<style>
+  :root {
+    --bg: #f6f5f1; --card: #ffffff; --ink: #1c2321; --mute: #68716d; --line: #e2e0d8;
+    --accent: #0f6b5c; --accent-soft: #dcefe9; --warn: #a8431f; --warn-soft: #f8e4da; --good: #0f6b5c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #141817; --card: #1d2321; --ink: #e9ece9; --mute: #98a29d; --line: #2e3633;
+      --accent: #5cc4ae; --accent-soft: #1f3a34; --warn: #f0a07c; --warn-soft: #3d251b; --good: #5cc4ae; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 system-ui, -apple-system, "PingFang HK", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 16px 14px 60px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  h1 { font-size: 1.35rem; margin: 0; letter-spacing: .02em; }
+  .sub { color: var(--mute); font-size: .8rem; margin: 2px 0 14px; }
+  button, input, select { font: inherit; color: inherit; }
+  .info { border: 1px solid var(--line); background: var(--card); border-radius: 50%; width: 30px; height: 30px; cursor: pointer; }
+  .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; }
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--card); }
+  .seg button { border: 0; background: none; padding: 7px 14px; cursor: pointer; }
+  .seg button[aria-pressed="true"] { background: var(--accent); color: var(--card); }
+  input[type="search"] { flex: 1; min-width: 120px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); }
+  .chip { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 5px 12px; font-size: .85rem; cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+  details.set { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 8px 12px; margin-bottom: 12px; }
+  details.set summary { cursor: pointer; font-size: .9rem; color: var(--mute); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 14px; margin-top: 10px; }
+  .grid label { font-size: .8rem; color: var(--mute); display: block; }
+  .grid input[type="number"], .grid select { width: 100%; padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); }
+  .grid input[type="range"] { width: 100%; accent-color: var(--accent); }
+  .count { color: var(--mute); font-size: .8rem; margin: 4px 2px 8px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; cursor: pointer; }
+  .top { display: flex; justify-content: space-between; gap: 10px; }
+  .sym { font-weight: 700; font-size: 1.05rem; }
+  .mk { font-size: .7rem; color: var(--mute); border: 1px solid var(--line); border-radius: 5px; padding: 0 5px; margin-left: 6px; vertical-align: 2px; }
+  .nm { color: var(--mute); font-size: .8rem; overflow-wrap: anywhere; }
+  .y { text-align: right; white-space: nowrap; }
+  .y b { font-size: 1.45rem; font-variant-numeric: tabular-nums; }
+  .y small { display: block; color: var(--mute); font-size: .75rem; }
+  .pos { color: var(--good); } .neg { color: var(--warn); }
+  .m4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 10px; font-variant-numeric: tabular-nums; }
+  .m4 div, .more div { font-size: .9rem; }
+  .m4 span, .more span { display: block; color: var(--mute); font-size: .7rem; }
+  .tags { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 5px; }
+  .tag { font-size: .72rem; padding: 1px 8px; border-radius: 999px; background: var(--bg); color: var(--mute); border: 1px solid var(--line); }
+  .tag.g { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+  .tag.w { background: var(--warn-soft); color: var(--warn); border-color: transparent; }
+  .more { display: none; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--line); font-variant-numeric: tabular-nums; }
+  .card.open .more { display: grid; }
+  .banner { background: var(--warn-soft); color: var(--warn); border-radius: 10px; padding: 8px 12px; font-size: .85rem; margin-bottom: 12px; }
+  .morebtn { width: 100%; padding: 10px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); cursor: pointer; }
+  footer { color: var(--mute); font-size: .75rem; margin-top: 24px; }
+  dialog { border: 1px solid var(--line); border-radius: 14px; background: var(--card); color: var(--ink); max-width: 560px; width: calc(100% - 28px); padding: 16px 18px; }
+  dialog::backdrop { background: rgba(0,0,0,.45); }
+  dialog h2 { font-size: 1.05rem; margin: 0 0 8px; }
+  dialog dt { font-weight: 600; margin-top: 8px; } dialog dd { margin: 0; color: var(--mute); font-size: .88rem; }
+  dialog button { margin-top: 14px; padding: 6px 16px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); cursor: pointer; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>收息 ETF 雷達</h1>
+    <button class="info" id="infoBtn" aria-label="說明">ⓘ</button>
+  </header>
+  <p class="sub" id="updated">載入中…</p>
+  <div id="banner"></div>
+
+  <div class="row">
+    <div class="seg" id="market">
+      <button data-v="all" aria-pressed="true">全部</button><button data-v="HK" aria-pressed="false">港股</button><button data-v="US" aria-pressed="false">美股</button>
+    </div>
+    <input type="search" id="q" placeholder="代號或名稱">
+  </div>
+  <div class="row" id="chips">
+    <button class="chip" data-k="onlyStable" aria-pressed="false">只看高息穩定</button>
+    <button class="chip" data-k="onlyMonthly" aria-pressed="false">只看月派</button>
+    <button class="chip" data-k="hideErode" aria-pressed="true">隱藏賺息蝕價</button>
+    <button class="chip" data-k="hideSmall" aria-pressed="false">隱藏規模不足</button>
+    <button class="chip" data-k="hideShort" aria-pressed="false">隱藏紀錄不足</button>
+  </div>
+
+  <details class="set">
+    <summary>排序及設定</summary>
+    <div class="grid">
+      <div><label for="sort">排序</label>
+        <select id="sort">
+          <option value="netYield">稅後息率（高至低）</option>
+          <option value="divVar">派息穩定度（穩至不穩）</option>
+          <option value="y3tr">近 3 年稅後總回報（高至低）</option>
+          <option value="mdd">最大跌幅（細至大）</option>
+          <option value="y3px">近 3 年股價（高至低）</option>
+          <option value="y3drip">近 3 年再投資回報（高至低）</option>
+          <option value="aum">規模（大至細）</option>
+        </select></div>
+      <div><label for="rev">次序</label>
+        <select id="rev"><option value="0">正常</option><option value="1">倒轉</option></select></div>
+      <div><label for="dep">港元定存參考利率 %</label><input type="number" id="dep" step="0.05" min="0" max="20"></div>
+      <div><label for="amt">每次買入金額 HK$</label><input type="number" id="amt" step="5000" min="1000"></div>
+      <div><label for="minY">最低稅後息率 <b id="minYv">0%</b></label><input type="range" id="minY" min="0" max="15" step="0.5" value="0"></div>
+      <div><label for="minA">最低規模 <b id="minAv">不限</b></label><input type="range" id="minA" min="0" max="50" step="1" value="0"></div>
+    </div>
+  </details>
+
+  <div class="count" id="count"></div>
+  <div id="list"></div>
+  <button class="morebtn" id="moreBtn" hidden>顯示更多</button>
+
+  <footer>
+    只是資料整理，不是投資建議。派息及息率沒有保證，基金可以減派或由資本派息；過去表現不代表將來。數據來自 Yahoo Finance，可能有錯漏。
+  </footer>
+</main>
+
+<dialog id="info">
+  <h2>怎樣看</h2>
+  <dl>
+    <dt>稅後息率</dt><dd>過去 12 個月派息總和 ÷ 現價。美股扣 30% 預扣稅，港股不扣。</dd>
+    <dt>比定存</dt><dd>稅後息率減去你填的定存利率。定存本金不會跌，ETF 會。</dd>
+    <dt>近 3 年股價</dt><dd>只計股價升跌，不計派息。長期向下代表派息可能在蝕本金。</dd>
+    <dt>稅後總回報</dt><dd>股價升跌加上稅後派息，派息不再投資。</dd>
+    <dt>再投資回報</dt><dd>假設每次派息扣稅後即時買回同一隻 ETF，折算成每年複合回報，方便與指數比較。</dd>
+    <dt>派息波動</dt><dd>過去 12 個月每次派息金額的變異系數，愈低愈穩定。</dd>
+    <dt>高息穩定</dt><dd>稅後息率 3% 以上、上市滿 3 年、股價每年跌幅不超過 1.5%、派息按年減幅不超過 30%、規模達標。只是篩選訊號。</dd>
+    <dt>賺息蝕價警告</dt><dd>上市至今或近 3 年，股價每年跌超過 1.5%。</dd>
+    <dt>美債退稅（未核實）</dt><dd>美國國債 ETF 的利息部分，部分券商會退回預扣稅。是否退、退多少未經核實，所以另外顯示「若退稅」的數字。</dd>
+    <dt>規模</dt><dd>美股 10 億美元、港股 5 億港元以下標為規模不足。規模數字由 Yahoo 提供。</dd>
+  </dl>
+  <form method="dialog"><button>關閉</button></form>
+</dialog>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const pct = (x, d = 1) => (x == null ? '—' : (x * 100).toFixed(d) + '%');
+const spct = (x) => (x == null ? '—' : (x >= 0 ? '+' : '') + (x * 100).toFixed(1) + '%');
+const cls = (x) => (x == null ? '' : x >= 0 ? 'pos' : 'neg');
+const GOOD = new Set(['高息穩定', '月派']);
+const WARN = new Set(['賺息蝕價警告', '派息大減警告', '規模不足', '數據可疑', '數據過期', '數據不足', '槓桿/反向']);
+
+let DATA = null;
+let shown = 60;
+const st = { market: 'all', q: '', onlyStable: false, onlyMonthly: false, hideErode: true, hideSmall: false, hideShort: false, sort: 'netYield', rev: false, dep: 3.4, amt: 50000, minY: 0, minA: 0 };
+
+function buyCost(r) {
+  const s = DATA.settings, f = s.fees[r.market];
+  if (!r.lastPrice) return null;
+  if (r.market === 'US') {
+    const shares = Math.max(1, Math.floor(st.amt / s.usdHkd / r.lastPrice));
+    return (Math.max(f.commissionMin, f.commissionPerShare * shares) + Math.max(f.platformMin, f.platformPerShare * shares)) / (shares * r.lastPrice);
+  }
+  return (Math.max(f.commissionMin, f.commissionRate * st.amt) + f.platformPerOrder + f.leviesRate * st.amt) / st.amt;
+}
+const aumUsd = (r) => (r.aum == null ? null : r.market === 'HK' ? r.aum / DATA.settings.usdHkd : r.aum);
+function aumText(r) {
+  if (r.aum == null) return '—';
+  return r.market === 'HK' ? (r.aum / 1e8).toFixed(1) + ' 億港元' : (r.aum / 1e8).toFixed(1) + ' 億美元';
+}
+const sortVal = {
+  netYield: (r) => r.netYield, divVar: (r) => (r.divVar == null ? null : -r.divVar), y3tr: (r) => r.y3?.trNet, mdd: (r) => r.mdd,
+  y3px: (r) => r.y3?.px, y3drip: (r) => r.y3?.dripNet, aum: (r) => aumUsd(r),
+};
+
+function filtered() {
+  const q = st.q.trim().toLowerCase();
+  const dep = st.dep / 100;
+  let a = DATA.results.filter((r) => {
+    const t = r.tags;
+    if (st.market !== 'all' && r.market !== st.market) return false;
+    if (q) return r.symbol.toLowerCase().includes(q) || (r.name ?? '').toLowerCase().includes(q);
+    if (t.includes('數據不足') || t.includes('數據可疑') || t.includes('槓桿/反向')) return false;
+    if (st.onlyStable && !t.includes('高息穩定')) return false;
+    if (st.onlyMonthly && !t.includes('月派')) return false;
+    if (st.hideErode && t.includes('賺息蝕價警告')) return false;
+    if (st.hideSmall && t.includes('規模不足')) return false;
+    if (st.hideShort && t.includes('紀錄不足')) return false;
+    if (st.minY > 0 && !(r.netYield >= st.minY / 100)) return false;
+    if (st.minA > 0 && !(aumUsd(r) >= st.minA * 1e8)) return false;
+    return true;
+  });
+  const f = sortVal[st.sort];
+  a.sort((x, y) => {
+    const vx = f(x), vy = f(y);
+    if (vx == null && vy == null) return 0;
+    if (vx == null) return 1;
+    if (vy == null) return -1;
+    return st.rev ? vx - vy : vy - vx;
+  });
+  return a.map((r) => ({ r, vs: r.netYield == null ? null : r.netYield - dep, cost: buyCost(r) }));
+}
+
+function card({ r, vs, cost }) {
+  const tags = r.tags.map((t) => `<span class="tag ${GOOD.has(t) ? 'g' : WARN.has(t) ? 'w' : ''}">${esc(t)}</span>`).join('');
+  const qii = r.netYieldQii != null ? `<small>若退稅 ${pct(r.netYieldQii)}（未核實）</small>` : '';
+  const b = DATA.results.find((x) => x.symbol === r.benchmark);
+  const first = r.netYield != null && cost != null ? r.netYield - cost : null;
+  return `<div class="card" data-s="${esc(r.symbol)}">
+    <div class="top">
+      <div><span class="sym">${esc(r.symbol.replace('.HK', ''))}</span><span class="mk">${r.market === 'HK' ? '港' : '美'}</span><div class="nm">${esc(r.name)}</div></div>
+      <div class="y"><b>${pct(r.netYield)}</b><small>稅後息率</small><small class="${cls(vs)}">比定存 ${spct(vs)}</small>${qii}</div>
+    </div>
+    <div class="m4">
+      <div><span>近 3 年股價</span><b class="${cls(r.y3?.px)}">${spct(r.y3?.px)}</b></div>
+      <div><span>3 年稅後總回報</span><b class="${cls(r.y3?.trNet)}">${spct(r.y3?.trNet)}</b></div>
+      <div><span>最大跌幅</span>${pct(r.mdd)}</div>
+      <div><span>派息波動</span>${pct(r.divVar, 0)}</div>
+    </div>
+    <div class="tags">${tags}</div>
+    <div class="more">
+      <div><span>稅前息率</span>${pct(r.yield)}</div>
+      <div><span>首年扣買入成本後</span>${pct(first)}</div>
+      <div><span>買入成本</span>${pct(cost, 2)}</div>
+      <div><span>12 個月派息次數</span>${r.payments ?? '—'}</div>
+      <div><span>派息按年變化</span>${spct(r.divChange)}</div>
+      <div><span>單次最大減幅</span>${spct(r.worstCut)}</div>
+      <div><span>上市年期</span>${r.years == null ? '—' : r.years.toFixed(1) + ' 年'}</div>
+      <div><span>上市至今股價每年</span>${spct(r.si?.pxYr)}</div>
+      <div><span>近 1 年／5 年股價</span>${spct(r.y1?.px)}／${spct(r.y5?.px)}</div>
+      <div><span>近 3 年再投資每年</span>${spct(r.y3?.dripNet)}</div>
+      <div><span>基準 ${esc((r.benchmark ?? '—').replace('.HK', ''))} 同期</span>${spct(b?.y3?.dripNet)}</div>
+      <div><span>近 5 年再投資每年</span>${spct(r.y5?.dripNet)}</div>
+      <div><span>規模</span>${aumText(r)}</div>
+      <div><span>現價</span>${r.lastPrice ?? '—'} ${esc(r.currency ?? '')}</div>
+      <div><span>數據至</span>${esc(r.asOf ?? '—')}</div>
+    </div>
+  </div>`;
+}
+
+function render() {
+  if (!DATA) return;
+  const a = filtered();
+  $('count').textContent = `共 ${a.length} 隻` + (st.q ? '（搜尋時不套用篩選）' : '');
+  $('list').innerHTML = a.slice(0, shown).map(card).join('') || '<p class="count">沒有符合條件的 ETF。</p>';
+  $('moreBtn').hidden = a.length <= shown;
+  $('minYv').textContent = st.minY + '%';
+  $('minAv').textContent = st.minA ? st.minA + ' 億美元' : '不限';
+}
+
+function bind() {
+  $('market').addEventListener('click', (e) => {
+    const b = e.target.closest('button'); if (!b) return;
+    st.market = b.dataset.v;
+    for (const x of $('market').children) x.setAttribute('aria-pressed', x === b);
+    shown = 60; render();
+  });
+  $('chips').addEventListener('click', (e) => {
+    const b = e.target.closest('button'); if (!b) return;
+    st[b.dataset.k] = !st[b.dataset.k];
+    b.setAttribute('aria-pressed', st[b.dataset.k]);
+    shown = 60; render();
+  });
+  $('q').addEventListener('input', (e) => { st.q = e.target.value; shown = 60; render(); });
+  $('sort').addEventListener('change', (e) => { st.sort = e.target.value; render(); });
+  $('rev').addEventListener('change', (e) => { st.rev = e.target.value === '1'; render(); });
+  $('dep').addEventListener('input', (e) => { st.dep = +e.target.value || 0; render(); });
+  $('amt').addEventListener('input', (e) => { st.amt = Math.max(1000, +e.target.value || 0); render(); });
+  $('minY').addEventListener('input', (e) => { st.minY = +e.target.value; render(); });
+  $('minA').addEventListener('input', (e) => { st.minA = +e.target.value; render(); });
+  $('moreBtn').addEventListener('click', () => { shown += 60; render(); });
+  $('list').addEventListener('click', (e) => { const c = e.target.closest('.card'); if (c) c.classList.toggle('open'); });
+  $('infoBtn').addEventListener('click', () => $('info').showModal());
+}
+
+async function init() {
+  bind();
+  try {
+    const res = await fetch('data/report.json?t=' + Date.now());
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    DATA = await res.json();
+  } catch (e) {
+    $('updated').textContent = '未有數據';
+    $('banner').innerHTML = '<div class="banner">讀不到 data/report.json。請先在 GitHub Actions 運行一次「收息 ETF 雷達」。</div>';
+    return;
+  }
+  st.dep = +(DATA.settings.deposit.rate * 100).toFixed(2);
+  st.amt = DATA.settings.tradeAmountHKD;
+  $('dep').value = st.dep; $('amt').value = st.amt;
+  const d = new Date(DATA.generated);
+  $('updated').textContent = `更新：${d.toLocaleString('zh-HK', { timeZone: 'Asia/Hong_Kong', dateStyle: 'medium', timeStyle: 'short' })}（香港時間）· 共分析 ${DATA.results.length} 隻`;
+  const notes = [];
+  if (DATA.mode !== 'Yahoo 真實數據') notes.push('這是模擬數據，數字沒有意義。');
+  if (DATA.stoppedEarly) notes.push(DATA.stoppedEarly);
+  if (!DATA.universe) notes.push('未有全市場名單，現在只顯示固定名單。');
+  else if (DATA.universe.sources?.meta && !DATA.universe.sources.meta.ok) notes.push('今次抓不到規模數據，規模篩選未必準確。');
+  $('banner').innerHTML = notes.map((n) => `<div class="banner">${esc(n)}</div>`).join('');
+  render();
+}
+init();
+</script>
+</body>
+</html>
