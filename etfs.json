@@ -1,0 +1,66 @@
+{
+  "settings": {
+    "tradeAmountHKD": 50000,
+    "usdHkd": 7.8,
+    "thresholds": {
+      "minPaymentsIn12m": 11,
+      "minYears": 3,
+      "maxPriceDeclinePerYear": -0.015,
+      "minNetYield": 0.03,
+      "maxTtmDividendCut": -0.3,
+      "minAumUSD": 1000000000,
+      "minAumHKD": 500000000
+    },
+    "fees": {
+      "_note": "富途牛牛收費，未經官方收費表核實，請在 App 內核對後修改",
+      "US": {
+        "commissionPerShare": 0.0049,
+        "commissionMin": 0.99,
+        "platformPerShare": 0.005,
+        "platformMin": 1.0
+      },
+      "HK": {
+        "commissionRate": 0.0003,
+        "commissionMin": 3,
+        "platformPerOrder": 15,
+        "leviesRate": 8.5e-05
+      }
+    },
+    "deposit": {
+      "rate": 0.034,
+      "asOf": "2026-12-05",
+      "note": "12 個月港元定存、低門檻的參考利率（手動填，來自網上比較文章）；個別銀行新資金或大額可較高"
+    }
+  },
+  "etfs": [
+    {"symbol": "JEPI", "market": "US", "name": "JPMorgan Equity Premium Income", "type": "備兌期權（標普）", "group": "candidate", "benchmark": "SPY", "wht": 0.3, "aum": 45000000000},
+    {"symbol": "JEPQ", "market": "US", "name": "JPMorgan Nasdaq Equity Premium Income", "type": "備兌期權（納指）", "group": "candidate", "benchmark": "QQQ", "wht": 0.3, "aum": 40000000000},
+    {"symbol": "SPYI", "market": "US", "name": "NEOS S&P 500 High Income", "type": "期權價差（標普）", "group": "candidate", "benchmark": "SPY", "wht": 0.3, "aum": 12000000000},
+    {"symbol": "DIVO", "market": "US", "name": "Amplify CWP Enhanced Dividend Income", "type": "優質股＋少量備兌", "group": "candidate", "benchmark": "SPY", "wht": 0.3, "aum": 7700000000},
+    {"symbol": "SPHD", "market": "US", "name": "Invesco S&P 500 High Dividend Low Vol", "type": "傳統高息股", "group": "candidate", "benchmark": "SPY", "wht": 0.3, "aum": 3600000000},
+    {"symbol": "QQQI", "market": "US", "name": "NEOS Nasdaq-100 High Income", "type": "期權價差（納指）", "group": "candidate", "benchmark": "QQQ", "wht": 0.3, "aum": null},
+    {"symbol": "GPIX", "market": "US", "name": "Goldman Sachs S&P 500 Premium Income", "type": "備兌期權（標普）", "group": "candidate", "benchmark": "SPY", "wht": 0.3, "aum": null},
+    {"symbol": "DGRW", "market": "US", "name": "WisdomTree US Quality Dividend Growth", "type": "股息增長股", "group": "candidate", "benchmark": "SPY", "wht": 0.3, "aum": null},
+    {"symbol": "DIA", "market": "US", "name": "SPDR Dow Jones Industrial Average", "type": "道指", "group": "candidate", "benchmark": "SPY", "wht": 0.3, "aum": null},
+    {"symbol": "PEY", "market": "US", "name": "Invesco High Yield Equity Dividend Achievers", "type": "傳統高息股", "group": "candidate", "benchmark": "SPY", "wht": 0.3, "aum": null},
+    {"symbol": "QDPL", "market": "US", "name": "Pacer Metaurus US Large Cap Dividend Multiplier 400", "type": "股息倍增", "group": "candidate", "benchmark": "SPY", "wht": 0.3, "aum": null},
+    {"symbol": "XYLD", "market": "US", "name": "Global X S&P 500 Covered Call", "type": "備兌期權（標普）", "group": "candidate", "benchmark": "SPY", "wht": 0.3, "aum": null},
+    {"symbol": "QYLD", "market": "US", "name": "Global X Nasdaq 100 Covered Call", "type": "備兌期權（納指）", "group": "candidate", "benchmark": "QQQ", "wht": 0.3, "aum": null, "note": "反面例子"},
+    {"symbol": "HYG", "market": "US", "name": "iShares iBoxx High Yield Corporate Bond", "type": "高息債券", "group": "bond", "benchmark": "SPY", "wht": 0.3, "aum": null, "note": "債券利息的預扣稅可能較低，未查清，暫按 30% 計"},
+    {"symbol": "SGOV", "market": "US", "name": "iShares 0-3 Month Treasury Bond", "type": "短期國債", "group": "bond", "benchmark": "SPY", "wht": 0.3, "aum": null, "note": "債券利息的預扣稅可能較低，未查清，暫按 30% 計"},
+    {"symbol": "3466.HK", "market": "HK", "name": "恒生高息股30指數 ETF", "type": "傳統高息股", "group": "candidate", "benchmark": "2800.HK", "wht": 0, "aum": null},
+    {"symbol": "3419.HK", "market": "HK", "name": "Global X 恒指備兌認購期權主動型", "type": "備兌期權", "group": "candidate", "benchmark": "2800.HK", "wht": 0, "aum": null},
+    {"symbol": "3416.HK", "market": "HK", "name": "Global X 國指備兌認購期權主動型", "type": "備兌期權", "group": "candidate", "benchmark": "2800.HK", "wht": 0, "aum": null},
+    {"symbol": "3145.HK", "market": "HK", "name": "華夏亞洲高股息 ETF", "type": "亞太高息股", "group": "candidate", "benchmark": "2800.HK", "wht": 0, "aum": null},
+    {"symbol": "3476.HK", "market": "HK", "name": "（名稱待查）", "type": "待查", "group": "candidate", "benchmark": "2800.HK", "wht": 0, "aum": null},
+    {"symbol": "3110.HK", "market": "HK", "name": "Global X 恒生高股息率 ETF", "type": "高息股（半年派）", "group": "control", "benchmark": "2800.HK", "wht": 0, "aum": null},
+    {"symbol": "3070.HK", "market": "HK", "name": "平安香港高息股 ETF", "type": "高息股（每季派）", "group": "control", "benchmark": "2800.HK", "wht": 0, "aum": null},
+    {"symbol": "3190.HK", "market": "HK", "name": "（每季派息，對照）", "type": "高息股（每季派）", "group": "control", "benchmark": "2800.HK", "wht": 0, "aum": null},
+    {"symbol": "3053.HK", "market": "HK", "name": "南方東英港元貨幣市場 ETF", "type": "貨幣市場（港元）", "group": "cash", "benchmark": "2800.HK", "wht": 0, "aum": null},
+    {"symbol": "3096.HK", "market": "HK", "name": "南方東英美元貨幣市場 ETF", "type": "貨幣市場（美元）", "group": "cash", "benchmark": "2800.HK", "wht": 0, "aum": null, "note": "代號及櫃台貨幣待真實數據核實"},
+    {"symbol": "VOO", "market": "US", "name": "Vanguard S&P 500", "type": "標普 500（每季派）", "group": "control", "benchmark": "SPY", "wht": 0.3, "aum": null},
+    {"symbol": "SPY", "market": "US", "name": "SPDR S&P 500", "type": "基準", "group": "benchmark", "wht": 0.3, "aum": null},
+    {"symbol": "QQQ", "market": "US", "name": "Invesco QQQ", "type": "基準", "group": "benchmark", "wht": 0.3, "aum": null},
+    {"symbol": "2800.HK", "market": "HK", "name": "盈富基金", "type": "基準", "group": "benchmark", "wht": 0, "aum": null}
+  ]
+}
