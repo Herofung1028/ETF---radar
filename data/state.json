@@ -737,797 +737,815 @@
     "派息大減"
    ]
   },
-  "0010.HK": {
-   "name": "Hang Lung Group Limited",
-   "kind": "stock",
-   "market": "HK",
-   "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
-   "reasons": [
-    "近 1 年股價急跌"
-   ]
-  },
   "0012.HK": {
    "name": "Henderson Land Development Company Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "0027.HK": {
    "name": "Galaxy Entertainment Group Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "0101.HK": {
    "name": "Hang Lung Properties Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "0168.HK": {
    "name": "Tsingtao Brewery Company Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "0267.HK": {
    "name": "CITIC Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "0291.HK": {
    "name": "China Resources Beer (Holdings) Company Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "0371.HK": {
    "name": "Beijing Enterprises Water Group Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "0384.HK": {
    "name": "China Gas Holdings Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌",
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "0390.HK": {
    "name": "China Railway Group Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌",
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "0425.HK": {
    "name": "Minth Group Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "0512.HK": {
    "name": "Grand Pharmaceutical Group Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
-    "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌",
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "0564.HK": {
    "name": "ZCZL Industrial Technology Group Company Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "0579.HK": {
    "name": "Beijing Jingneng Clean Energy Co., Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "0586.HK": {
    "name": "China Conch Venture Holdings Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "0590.HK": {
    "name": "Luk Fook Holdings (International) Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
-  },
-  "0639.HK": {
-   "name": "Shougang Fushan Resources Group Limited",
-   "kind": "stock",
-   "market": "HK",
-   "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "0688.HK": {
    "name": "China Overseas Land & Investment Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "0696.HK": {
    "name": "TravelSky Technology Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "0728.HK": {
-   "name": "China Telecom Corporation Limited",
-   "kind": "stock",
-   "market": "HK",
-   "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
-   "reasons": [
-    "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "0788.HK": {
    "name": "China Tower Corporation Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "0867.HK": {
    "name": "China Medical System Holdings Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "0868.HK": {
    "name": "Xinyi Glass Holdings Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "0874.HK": {
    "name": "Guangzhou Baiyunshan Pharmaceutical Holdings Company Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "0914.HK": {
    "name": "Anhui Conch Cement Company Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "0921.HK": {
    "name": "Hisense Home Appliances Group Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "近 1 年股價急跌"
-   ]
-  },
-  "0956.HK": {
-   "name": "China Suntien Green Energy Corporation Limited",
-   "kind": "stock",
-   "market": "HK",
-   "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
-   "reasons": [
-    "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1044.HK": {
    "name": "Hengan International Group Company Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1066.HK": {
    "name": "Shandong Weigao Group Medical Polymer Company Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1071.HK": {
    "name": "Huadian Power International Corporation Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1072.HK": {
    "name": "Dongfang Electric Corporation Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1083.HK": {
    "name": "Towngas Smart Energy Company Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1088.HK": {
    "name": "China Shenhua Energy Company Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1099.HK": {
    "name": "Sinopharm Group Co. Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1113.HK": {
    "name": "CK Asset Holdings Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1128.HK": {
    "name": "Wynn Macau, Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1133.HK": {
    "name": "Harbin Electric Company Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1157.HK": {
    "name": "Zoomlion Heavy Industry Science and Technology Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1186.HK": {
    "name": "China Railway Construction Corporation Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1193.HK": {
    "name": "China Resources Gas Group Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1336.HK": {
    "name": "New China Life Insurance Company Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1357.HK": {
    "name": "Meitu, Inc.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌",
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1359.HK": {
    "name": "China Cinda Asset Management Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1378.HK": {
    "name": "China Hongqiao Group Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1508.HK": {
    "name": "China Reinsurance (Group) Corporation",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1513.HK": {
    "name": "Livzon Pharmaceutical Group Inc.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1551.HK": {
    "name": "Guangzhou Rural Commercial Bank Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1578.HK": {
    "name": "Bank of Tianjin Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1585.HK": {
    "name": "Yadea Group Holdings Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1606.HK": {
    "name": "China Development Bank Financial Leasing Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1698.HK": {
    "name": "Tencent Music Entertainment Group",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1776.HK": {
    "name": "GF Securities Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1882.HK": {
    "name": "Haitian International Holdings Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1905.HK": {
    "name": "Haitong Unitrust International Financial Leasing Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1908.HK": {
    "name": "C&D International Investment Group Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
-    "股價長期下跌（賺息蝕價）",
-    "近 1 年股價急跌"
-   ]
+    "股價長期下跌（賺息蝕價）"
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1919.HK": {
    "name": "COSCO SHIPPING Holdings Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1929.HK": {
    "name": "Chow Tai Fook Jewellery Group Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1963.HK": {
    "name": "Bank of Chongqing Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1988.HK": {
    "name": "China Minsheng Banking Corp., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "1997.HK": {
    "name": "Wharf Real Estate Investment Company Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "2016.HK": {
    "name": "China Zheshang Bank Co., Ltd",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "2208.HK": {
    "name": "Goldwind Science&Technology Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "2282.HK": {
    "name": "MGM China Holdings Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "2313.HK": {
    "name": "Shenzhou International Group Holdings Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "2331.HK": {
    "name": "Li Ning Company Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
-    "股價長期下跌（賺息蝕價）",
-    "近 1 年股價急跌"
-   ]
+    "股價長期下跌（賺息蝕價）"
+   ],
+   "evictedAt": "2026-12-07"
   },
   "2333.HK": {
    "name": "Great Wall Motor Company Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "2367.HK": {
    "name": "Giant Biogene Holding Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "2380.HK": {
    "name": "China Power International Development Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "2386.HK": {
    "name": "SINOPEC Engineering (Group) Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "2518.HK": {
    "name": "Autohome Inc.",
@@ -1545,114 +1563,113 @@
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "2580.HK": {
    "name": "Aux Electric Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "2600.HK": {
    "name": "Aluminum Corporation of China Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "2602.HK": {
    "name": "Onewo Inc.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "2607.HK": {
-   "name": "Shanghai Pharmaceuticals Holding Co., Ltd",
-   "kind": "stock",
-   "market": "HK",
-   "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "2611.HK": {
    "name": "Guotai Haitong Securities Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ],
+   "evictedAt": "2026-12-07"
   },
   "2669.HK": {
    "name": "China Overseas Property Holdings Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "2688.HK": {
    "name": "ENN Energy Holdings Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "2778.HK": {
    "name": "Champion Real Estate Investment Trust",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "2788.HK": {
    "name": "Chuangxin Industries Holdings Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "2805.HK": {
    "name": "Galaxy Bosera MSCI China ASEAN Economic Linkage Select Index ETF",
@@ -1670,8 +1687,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1681,8 +1698,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1692,8 +1709,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1703,8 +1720,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1714,8 +1731,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "派息大減"
    ]
@@ -1725,8 +1742,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1736,8 +1753,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1758,8 +1775,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1769,8 +1786,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "派息大減"
    ]
@@ -1780,8 +1797,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1791,8 +1808,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1813,45 +1830,49 @@
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "2880.HK": {
    "name": "Liaoning Port Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "2883.HK": {
    "name": "China Oilfield Services Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "2899.HK": {
    "name": "Zijin Mining Group Company Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "3002.HK": {
    "name": "Microbit Funds Series (Hong Kong) ETF Ofc - Microbit Bitcoin & Gold Value ETF",
@@ -1880,8 +1901,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1891,8 +1912,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1913,8 +1934,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1924,8 +1945,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1935,8 +1956,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1946,8 +1967,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1957,8 +1978,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1968,8 +1989,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1979,8 +2000,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1990,8 +2011,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2001,8 +2022,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2012,8 +2033,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2023,8 +2044,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2034,8 +2055,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2056,8 +2077,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2067,8 +2088,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2078,8 +2099,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2111,8 +2132,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2133,8 +2154,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2144,8 +2165,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "派息大減"
@@ -2156,8 +2177,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2167,8 +2188,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-03",
+   "runs": 2,
+   "lastAsOf": "2026-12-04",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2178,8 +2199,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2189,8 +2210,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2200,8 +2221,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2211,8 +2232,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2233,8 +2254,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2244,8 +2265,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2255,8 +2276,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2266,8 +2287,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2299,8 +2320,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2310,8 +2331,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "派息大減"
    ]
@@ -2321,8 +2342,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2332,8 +2353,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2354,65 +2375,70 @@
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "3320.HK": {
    "name": "China Resources Pharmaceutical Group Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "3323.HK": {
    "name": "China National Building Material Company Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "3360.HK": {
    "name": "Far East Horizon Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "3369.HK": {
    "name": "Qinhuangdao Port Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "3404.HK": {
    "name": "ChinaAMC MSCI India ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2422,8 +2448,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2433,8 +2459,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2444,8 +2470,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2455,8 +2481,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2466,8 +2492,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2477,8 +2503,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2488,8 +2514,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2499,8 +2525,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2510,8 +2536,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2521,8 +2547,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2532,8 +2558,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2543,8 +2569,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-03",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2554,8 +2580,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2565,8 +2591,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2598,8 +2624,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2609,8 +2635,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2620,8 +2646,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "派息大減"
    ]
@@ -2631,8 +2657,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2675,8 +2701,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2686,8 +2712,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2708,8 +2734,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-03",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2719,8 +2745,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2730,8 +2756,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2741,8 +2767,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-03",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2752,8 +2778,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2763,8 +2789,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2785,8 +2811,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2796,8 +2822,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2807,8 +2833,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2818,8 +2844,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2851,8 +2877,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2862,8 +2888,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2873,8 +2899,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2884,21 +2910,10 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-03",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "3606.HK": {
-   "name": "Fuyao Glass Industry Group Co., Ltd.",
-   "kind": "stock",
-   "market": "HK",
-   "redSince": "2026-12-05",
-   "runs": 1,
+   "runs": 2,
    "lastAsOf": "2026-12-04",
    "reasons": [
-    "近 1 年股價急跌"
+    "股價長期下跌（賺息蝕價）"
    ]
   },
   "3898.HK": {
@@ -2906,127 +2921,137 @@
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "3933.HK": {
    "name": "The United Laboratories International Holdings Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
-    "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌",
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "3958.HK": {
    "name": "Orient Securities Company Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "3969.HK": {
    "name": "China Railway Signal & Communication Corporation Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "3993.HK": {
    "name": "CMOC Group Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "3996.HK": {
    "name": "China Energy Engineering Corporation Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "6049.HK": {
    "name": "Poly Property Services Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "6066.HK": {
    "name": "CSC Financial Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "6178.HK": {
    "name": "Everbright Securities Company Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "6181.HK": {
    "name": "Laopu Gold Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "6186.HK": {
    "name": "China Feihe Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "6199.HK": {
    "name": "Bank of Guizhou Co., Ltd.",
@@ -3044,127 +3069,138 @@
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "6680.HK": {
    "name": "JL Mag Rare-Earth Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "6690.HK": {
    "name": "Haier Smart Home Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "6806.HK": {
    "name": "Shenwan Hongyuan Group Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "6862.HK": {
    "name": "Haidilao International Holding Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "6881.HK": {
    "name": "China Galaxy Securities Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "6886.HK": {
    "name": "Huatai Securities Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "6936.HK": {
    "name": "S.F. Holding Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "6963.HK": {
    "name": "Sunshine Insurance Group Company Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "6969.HK": {
    "name": "Smoore International Holdings Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "6993.HK": {
    "name": "Blue Moon Group Holdings Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "9001.HK": {
    "name": "Premia China USD Property Bond ETF",
@@ -3193,8 +3229,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3204,8 +3240,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3248,8 +3284,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3259,8 +3295,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3270,8 +3306,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3281,8 +3317,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3292,8 +3328,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3336,8 +3372,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3347,8 +3383,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3413,8 +3449,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3490,8 +3526,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3501,8 +3537,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3677,8 +3713,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3699,8 +3735,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3721,8 +3757,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-03",
+   "runs": 2,
+   "lastAsOf": "2026-12-04",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3732,19 +3768,20 @@
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "9801.HK": {
    "name": "iShares Asia Trust - iShares Core MSCI China Index ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3776,8 +3813,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3787,8 +3824,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3798,8 +3835,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3842,8 +3879,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3864,8 +3901,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3897,8 +3934,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3908,8 +3945,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3919,8 +3956,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-04",
+   "runs": 3,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3930,95 +3967,103 @@
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "9896.HK": {
    "name": "MINISO Group Holding Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌",
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "9901.HK": {
    "name": "New Oriental Education & Technology Group Inc.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "9927.HK": {
    "name": "Seres Group Co.,Ltd",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "9973.HK": {
    "name": "Chery Automobile Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "9980.HK": {
    "name": "Eastroc Beverage (Group) Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "9985.HK": {
    "name": "WEILONG Delicious Global Holdings Ltd",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "9988.HK": {
    "name": "Alibaba Group Holding Limited",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌",
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "JBS": {
    "name": "JBS N.V.",
@@ -4036,19 +4081,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-06",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "3050.HK": {
-   "name": "Global X China Global Leaders ETF",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-06",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -4058,8 +4092,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-06",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -4091,10 +4125,65 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-06",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3187.HK": {
+   "name": "Samsung ETFs Trust II - Samsung S&P High Dividend APAC EX NZ REITs ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-07",
+   "runs": 1,
+   "lastAsOf": "2026-12-07",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3428.HK": {
+   "name": "Global X China Life Franklin HK-US Equity Select ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-07",
+   "runs": 1,
+   "lastAsOf": "2026-12-07",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3520.HK": {
+   "name": "Chinaamc Choice Fund - Chinaamc Franklin Hk-US Equity Cash Flow Focus ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-07",
    "runs": 1,
    "lastAsOf": "2026-12-04",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "6030.HK": {
+   "name": "CITIC Securities Company Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-07",
+   "runs": 1,
+   "lastAsOf": "2026-12-07",
+   "reasons": [
+    "近 1 年股價急跌"
+   ]
+  },
+  "6099.HK": {
+   "name": "China Merchants Securities Co., Ltd.",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-07",
+   "runs": 1,
+   "lastAsOf": "2026-12-07",
+   "reasons": [
+    "近 1 年股價急跌"
    ]
   }
  }
