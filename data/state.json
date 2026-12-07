@@ -5,19 +5,20 @@
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "COMT": {
    "name": "iShares GSCI Commodity Dynamic Roll Strategy ETF",
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -27,8 +28,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -38,8 +39,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -49,8 +50,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -60,8 +61,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -71,52 +72,56 @@
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "MDLZ": {
    "name": "Mondelez International, Inc.",
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "PAYX": {
    "name": "Paychex, Inc.",
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "PEP": {
    "name": "PepsiCo, Inc.",
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "PFF": {
    "name": "iShares Preferred and Income Securities ETF",
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -126,8 +131,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -137,8 +142,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -148,19 +153,20 @@
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "VCLT": {
    "name": "Vanguard Long-Term Corporate Bond Index Fund ETF Shares",
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -170,8 +176,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -181,8 +187,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -192,87 +198,94 @@
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "ADM": {
    "name": "Archer-Daniels-Midland Company",
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "AMT": {
    "name": "American Tower Corporation",
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "BABA": {
    "name": "Alibaba Group Holding Limited",
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "近 1 年股價急跌",
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "BBD": {
    "name": "Banco Bradesco S.A.",
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "BBDO": {
    "name": "Banco Bradesco S.A.",
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "BEKE": {
    "name": "KE Holdings Inc.",
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "BWX": {
    "name": "State Street SPDR Bloomberg International Treasury Bond ETF",
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -282,19 +295,20 @@
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "DBC": {
    "name": "Invesco DB Commodity Index Tracking Fund",
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "派息大減"
    ]
@@ -304,20 +318,21 @@
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "EMLC": {
    "name": "VanEck J.P. Morgan EM Local Currency Bond ETF",
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -327,8 +342,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -338,8 +353,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -349,42 +364,33 @@
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "HMC": {
    "name": "Honda Motor Co., Ltd.",
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "派息大減"
-   ]
-  },
-  "HSY": {
-   "name": "The Hershey Company",
-   "kind": "stock",
-   "market": "US",
-   "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "IGEB": {
    "name": "iShares Investment Grade Systematic Bond ETF",
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -394,8 +400,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -405,32 +411,34 @@
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌",
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "IX": {
    "name": "ORIX Corporation",
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "JNK": {
    "name": "State Street SPDR Bloomberg High Yield Bond ETF",
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -440,8 +448,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -451,30 +459,32 @@
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "KHC": {
    "name": "The Kraft Heinz Company",
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "LTPZ": {
    "name": "PIMCO 15+ Year U.S. TIPS Index Exchange-Traded Fund",
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -484,47 +494,51 @@
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "MFG": {
    "name": "Mizuho Financial Group, Inc.",
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "MUFG": {
    "name": "Mitsubishi UFJ Financial Group, Inc.",
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "NKE": {
    "name": "NIKE, Inc.",
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "NLR": {
    "name": "VanEck Uranium and Nuclear ETF",
@@ -542,41 +556,44 @@
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "NVO": {
    "name": "Novo Nordisk A/S",
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "PBR": {
    "name": "Petróleo Brasileiro S.A. - Petrobras",
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "PFFD": {
    "name": "Global X U.S. Preferred ETF",
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -586,8 +603,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -597,8 +614,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -608,53 +625,57 @@
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "SKYD": {
    "name": "Skydance Corporation",
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "SMFG": {
    "name": "Sumitomo Mitsui Financial Group, Inc.",
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "SONY": {
    "name": "Sony Group Corporation",
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "SPTL": {
    "name": "State Street SPDR Portfolio Long Term Treasury Index ETF",
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -664,33 +685,36 @@
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "TM": {
    "name": "Toyota Motor Corporation",
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "UPS": {
    "name": "United Parcel Service, Inc.",
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "URA": {
    "name": "Global X Uranium ETF",
@@ -708,34 +732,37 @@
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "VICI": {
    "name": "VICI Properties Inc.",
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "WIT": {
    "name": "Wipro Limited",
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "0012.HK": {
    "name": "Henderson Land Development Company Limited",
@@ -4070,11 +4097,12 @@
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-07"
   },
   "2807.HK": {
    "name": "Global X ETF Series OFC - Global X China Robotics and Artificial Intelligence ETF",
@@ -4184,6 +4212,50 @@
    "lastAsOf": "2026-12-07",
    "reasons": [
     "近 1 年股價急跌"
+   ]
+  },
+  "AMCR": {
+   "name": "Amcor plc",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-07",
+   "runs": 1,
+   "lastAsOf": "2026-12-07",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "EIX": {
+   "name": "Edison International",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-07",
+   "runs": 1,
+   "lastAsOf": "2026-12-07",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "HYDB": {
+   "name": "iShares High Yield Systematic Bond ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-07",
+   "runs": 1,
+   "lastAsOf": "2026-12-07",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "LVHI": {
+   "name": "Franklin International Low Volatility High Dividend Index ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-07",
+   "runs": 1,
+   "lastAsOf": "2026-12-07",
+   "reasons": [
+    "派息大減"
    ]
   }
  }
