@@ -36,6 +36,9 @@ export function parseNasdaq(txt) {
 
 // ---------- 港股：港交所證券名單（xlsx） ----------
 
+// 港股 ETF 的美元櫃台用 9000–9999（例如 9826 是 2826 的美元櫃台）。股票不適用（9988 阿里巴巴是港元櫃台）
+export const isUsdCounter = (code) => code >= 9000 && code <= 9999;
+
 function unzip(buf) {
   let e = buf.length - 22;
   while (e >= 0 && buf.readUInt32LE(e) !== 0x06054b50) e--;
@@ -107,6 +110,7 @@ export function parseHkex(rows) {
     if (!Number.isFinite(code)) continue;
     if (iCur >= 0 && r[iCur] && !/HKD/i.test(r[iCur])) continue; // 只取港元櫃台
     if (code >= 80000) continue; // 人民幣（8xxxx）及美元（9xxxx）櫃台
+    if (kind === 'etf' && isUsdCounter(code)) continue; // ETF 美元櫃台（9000–9999），與港元櫃台是同一隻基金
     const name = (r[iName] ?? '').toString().trim();
     const isin = iIsin >= 0 ? (r[iIsin] ?? '').toString().trim() : '';
     out.push({ symbol: String(code).padStart(4, '0') + '.HK', market: 'HK', kind, name, leveraged: kind === 'etf' && (/leveraged|inverse/i.test(cat) || LEVERAGED.test(name)), hshare: kind === 'stock' && /^CNE/i.test(isin) });
@@ -235,7 +239,7 @@ async function main() {
         const m = meta.get(e.symbol);
         const kind = m.type === 'ETF' ? 'etf' : m.type === 'EQUITY' ? 'stock' : null;
         return { ...e, kind, name: m.name ?? e.symbol, leveraged: kind === 'etf' && (e.leveraged || LEVERAGED.test(m.name ?? '')) };
-      }).filter((e) => e.kind);
+      }).filter((e) => e.kind && (meta.get(e.symbol).currency ?? 'HKD') === 'HKD' && !(e.kind === 'etf' && isUsdCounter(parseInt(e.symbol, 10)))); // 只取港元櫃台
       sources.hk.etf = hk.filter((e) => e.kind === 'etf').length;
       sources.hk.stock = hk.filter((e) => e.kind === 'stock').length;
     } else {
@@ -287,6 +291,13 @@ function selftest() {
   checks.push(['NASDAQ 名單', a.length === 3 && a[0].symbol === 'JEPQ' && a[0].kind === 'etf' && a[1].kind === 'stock' && a[2].leveraged === true]);
   const b = parseNasdaq('ACT Symbol|Security Name|Exchange|CQS Symbol|ETF|Round Lot Size|Test Issue|NASDAQ Symbol\nJEPI|JPMorgan Equity Premium Income ETF|P|JEPI|Y|100|N|JEPI\nBRK.B|Berkshire Hathaway Inc. Common Stock|N|BRK.B|N|1|N|BRK-B\nBAC$B|Bank of America Preferred|N|BACpB|N|100|N|BAC-B\nSPY|SPDR S&P 500|P|SPY|Y|100|N|SPY');
   checks.push(['其他交易所名單', b.length === 3 && b[1].symbol === 'BRK-B' && b[1].kind === 'stock' && b[2].symbol === 'SPY']);
+  const rows = [['Stock Code', 'Name of Securities', 'Category', 'Sub-Category', 'Board Lot', 'ISIN', 'Trading Currency'],
+    ['2826', 'GX CHINA CLOUD', 'Exchange Traded Products', 'Exchange Traded Funds', '100', 'HK0000', 'HKD'],
+    ['9826', 'GX CHINA CLOUD-U', 'Exchange Traded Products', 'Exchange Traded Funds', '100', 'HK0000', ''],
+    ['9988', 'BABA-W', 'Equity', 'Equity Securities (Main Board)', '100', 'KYG0', 'HKD'],
+    ['0939', 'CCB', 'Equity', 'Equity Securities (Main Board)', '1000', 'CNE1000002H1', 'HKD']];
+  const ph = Object.fromEntries(parseHkex(rows).map((e) => [e.symbol, e]));
+  checks.push(['港股：剔除 ETF 美元櫃台、保留 9988', ph['2826.HK']?.kind === 'etf' && !ph['9826.HK'] && ph['9988.HK']?.kind === 'stock' && ph['0939.HK']?.hshare === true]);
   const xp = process.argv.find((x) => x.endsWith('.xlsx'));
   if (xp) {
     const hk = parseHkex(xlsxRows(readFileSync(xp)));

@@ -20,7 +20,10 @@ const flag = (n) => argv.includes('--' + n);
 const opt = (n, d) => (argv.find((a) => a.startsWith(`--${n}=`)) ?? `--${n}=${d}`).split('=')[1];
 
 // 強積金只排股票基金；這裏同樣剔除債券、貨幣、商品、加密貨幣類（按英文／中文名稱關鍵字）
-const NON_EQUITY = /bond|treasury|t-?bill|\bmuni(cipal)?\b|money market|floating rate|mortgage|aggregate|\bcredit\b|\bloans?\b|preferred|high yield|fixed income|ultra short|bitcoin|\bether(eum)?\b|crypto|\bgold\b|\bsilver\b|\boil\b|commodit|futures|債|貨幣|現金|黃金|白銀|比特幣|以太|期貨|原油|商品/i;
+export const NON_EQUITY = /bond|treasury|t-?bill|\bmuni(cipal)?\b|money market|floating rate|mortgage|aggregate|\bcredit\b|\bloans?\b|preferred|high yield|fixed income|ultra short|\btips\b|inflation|bitcoin|\bether(eum)?\b|crypto|\bgold\b|\bsilver\b|\boil\b|commodit|futures|債|貨幣|現金|黃金|白銀|比特幣|以太|期貨|原油|商品/i;
+
+// 港股 ETF 美元櫃台（9000–9999）與港元櫃台是同一隻基金，剔除以免重複
+export const isUsdCounterSym = (m) => m.market === 'HK' && (m.kind ?? 'etf') === 'etf' && /^9\d{3}\.HK$/.test(m.symbol);
 
 // ---------- 數據準備 ----------
 
@@ -51,22 +54,23 @@ export function prepare(meta, raw, divFx = {}) {
   const t = new Float64Array(n), v = new Float64Array(n), c = new Float64Array(n);
   t[0] = p[0][0]; v[0] = 1; c[0] = p[0][1];
   let j = 0, badDiv = 0;
+  const kept = [];
   for (let i = 1; i < n; i++) {
     let d = 0;
     while (j < divs.length && divs[j][0] <= p[i][0]) {
       const amt = divs[j][1] * fx;
       if (amt > 0.3 * p[i - 1][1]) badDiv++; // 單次派息超過股價 30%，當作數據錯誤
-      else d += amt * keep;
+      else { d += amt * keep; kept.push([divs[j][0], amt]); }
       j++;
     }
     t[i] = p[i][0]; c[i] = p[i][1];
     v[i] = v[i - 1] * (p[i][1] + d) / p[i - 1][1];
   }
-  return { ...meta, t, v, c, first: t[0], last: t[n - 1], badDiv };
+  return { ...meta, t, v, c, divs: kept, first: t[0], last: t[n - 1], badDiv };
 }
 
 // 某日（或之前最近一個交易日）的指數；超過 7 日沒有價格（未上市、停牌或已停止）回傳 null
-function lastIdx(a, T) {
+export function lastIdx(a, T) {
   if (T < a.first || T > a.last + 7 * DAY) return -1;
   let lo = 0, hi = a.t.length - 1;
   while (lo < hi) {
@@ -76,8 +80,8 @@ function lastIdx(a, T) {
   }
   return T - a.t[lo] > 7 * DAY ? -1 : lo;
 }
-const at = (a, T) => { const i = lastIdx(a, T); return i < 0 ? null : a.v[i]; };
-const px = (a, T) => { const i = lastIdx(a, T); return i < 0 ? null : a.c[i]; };
+export const at = (a, T) => { const i = lastIdx(a, T); return i < 0 ? null : a.v[i]; };
+export const px = (a, T) => { const i = lastIdx(a, T); return i < 0 ? null : a.c[i]; };
 
 // ---------- 回測 ----------
 
@@ -97,7 +101,7 @@ export function monthEnds(assets) {
 }
 
 // 單邊交易成本（佔交易金額）：富途收費（etfs.json）＋一半買賣差價
-function costRate(a, T, settings, spread) {
+export function costRate(a, T, settings, spread) {
   const p = px(a, T);
   const fee = p ? buyCostPct(a.market, p, settings, a.kind) : 0.002;
   return fee + spread / 2;
@@ -300,7 +304,7 @@ function buildReport(results, meta) {
 
 // ---------- 載入 ----------
 
-function loadReal(cfg) {
+export function loadReal(cfg) {
   const metas = cfg.etfs.map((e) => ({ kind: 'etf', ...e }));
   const seen = new Set(metas.map((e) => e.symbol));
   const up = new URL('./universe.json', ROOT);
@@ -323,13 +327,13 @@ function loadReal(cfg) {
   return { metas, raws };
 }
 
-function loadMock() {
+export function loadMock() {
   let seed = 12345;
   const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 2 ** 32);
   const end = Math.floor(Date.UTC(2026, 11, 4) / 1000 / DAY) * DAY;
   const metas = [], raws = new Map();
   const add = (symbol, market, kind, group = 'universe') => {
-    const years = group === 'benchmark' ? 10 : 1 + rnd() * 9.5;
+    const years = group !== 'universe' ? 10 : 1 + rnd() * 9.5;
     const drift = (rnd() - 0.4) * 0.0008, vol = 0.006 + rnd() * 0.02, yld = rnd() * 0.08;
     const prices = [], divs = [];
     let c = 10 + rnd() * 90, lm = -1;
@@ -344,6 +348,9 @@ function loadMock() {
     raws.set(symbol, { prices, divs });
   };
   add('SPY', 'US', 'etf', 'benchmark'); add('2800.HK', 'HK', 'etf', 'benchmark');
+  for (const s of ['QQQ', 'DIA', 'EFA', 'SPHD', 'DGRW', 'DIVO', 'PEY']) add(s, 'US', 'etf', 'candidate');
+  for (const s of ['3110.HK', '3070.HK']) add(s, 'HK', 'etf', 'candidate');
+  for (const s of ['SHY', 'IEF']) add(s, 'US', 'etf', 'bond');
   for (let i = 0; i < 40; i++) add(`H${i}.HK`, 'HK', 'etf', i < 6 ? 'candidate' : 'universe');
   for (let i = 0; i < 60; i++) add(`UE${i}`, 'US', 'etf', i < 6 ? 'candidate' : 'universe');
   for (let i = 0; i < 30; i++) add(`${1000 + i}.HK`, 'HK', 'stock');
@@ -416,7 +423,7 @@ function selftest(settings) {
   const s = stats([0.1, -0.5, 0.2], 0, 3 * YEAR);
   checks.push(['每年回報', near(s.cagr, Math.pow(1.1 * 0.5 * 1.2, 1 / 3) - 1)], ['最大跌幅', near(s.mdd, -0.5)]);
   // 非股票類剔除
-  checks.push(['剔除債券及黃金', NON_EQUITY.test('iShares 20+ Year Treasury Bond') && NON_EQUITY.test('SPDR Gold Trust') && !NON_EQUITY.test('Goldman Sachs S&P 500 Premium Income') && !NON_EQUITY.test('Pacer US Cash Cows 100')]);
+  checks.push(['剔除債券、TIPS 及黃金', NON_EQUITY.test('PIMCO 15+ Year U.S. TIPS Index Exchange-Traded Fund') && NON_EQUITY.test('iShares 20+ Year Treasury Bond') && NON_EQUITY.test('SPDR Gold Trust') && !NON_EQUITY.test('Goldman Sachs S&P 500 Premium Income') && !NON_EQUITY.test('Pacer US Cash Cows 100')]);
   let ok = true;
   for (const [n, p] of checks) { console.log((p ? '✓ ' : '✗ ') + n); if (!p) ok = false; }
   console.log(ok ? `\n自測 ${checks.length} 項全部通過` : '\n自測有錯');
@@ -443,6 +450,7 @@ function main() {
   for (const m of metas) {
     const raw = raws.get(m.symbol);
     if (!raw) continue;
+    if (isUsdCounterSym(m)) { excluded++; continue; }
     if (m.leveraged || m.group === 'bond' || m.group === 'cash' || NON_EQUITY.test(m.name ?? '')) { excluded++; continue; }
     const a = prepare(m, raw, settings.divFx);
     if (!a) { short++; continue; }
