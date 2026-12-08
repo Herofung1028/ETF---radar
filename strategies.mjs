@@ -138,10 +138,12 @@ export function buildStrategies(ctx) {
   const yearly = (fn) => (k, T) => (k === ctx.k0Now || isDec(T) ? fn(k, T) : null);
 
   // 雷達篩選
-  const pick = (T, { n = 10, market = null, monthly = false, by: order = 'yield' } = {}) => {
+  const pick = (T, { n = 10, market = null, monthly = false, kind = null, pinned = false, by: order = 'yield' } = {}) => {
     const c = [];
     for (const a of assets) {
       if (market && a.market !== market) continue;
+      if (kind && (a.kind ?? 'etf') !== kind) continue;
+      if (pinned && a.group === 'universe') continue;
       const s = screenAt(a, T, th);
       if (!s?.ok || (monthly && s.n < 11)) continue;
       c.push({ sym: a.symbol, s, vol: order === 'vol' ? volAt(a, T) : null });
@@ -179,6 +181,8 @@ export function buildStrategies(ctx) {
     { g: '1 雷達篩選', name: '同上，只限美股 10 隻', d: radar({ n: 10, market: 'US' }) },
     { g: '1 雷達篩選', name: '同上，只揀月派 10 隻', d: radar({ n: 10, monthly: true }) },
     { g: '1 雷達篩選', name: '高息穩定中波幅最低 10 隻', d: radar({ n: 10, by: 'vol' }) },
+    { g: '1 雷達篩選', name: '同上，只揀 ETF 10 隻（偏差較細）', d: radar({ n: 10, kind: 'etf' }) },
+    { g: '1 雷達篩選', name: '同上，只揀固定名單 10 隻', d: radar({ n: 10, pinned: true }) },
     { g: '1 雷達篩選', name: '息率最高 10 隻＋每隻趨勢過濾', need: [SAFE], d: withTrend((k, T) => (k === ctx.k0Now || isDec(T) ? pick(T, { n: 10 }) : null)) },
     { g: '2 趨勢過濾', name: 'SPY，低於 10 個月線轉 SHY', need: ['SPY', SAFE], long: true, d: trend1('SPY') },
     { g: '2 趨勢過濾', name: '2800，低於 10 個月線轉 SHY', need: ['2800.HK', SAFE], long: true, d: trend1('2800.HK') },
@@ -228,8 +232,11 @@ function report(res, meta) {
   const ys = [...new Set(res.flatMap((r) => Object.keys(r.m?.byYear ?? {})))].sort();
   L.push('', '## 每年回報', '', '| 方法 | ' + ys.join(' | ') + ' |', '|---|' + ys.map(() => '---').join('|') + '|');
   for (const r of res) if (r.m) L.push(`| ${r.name} | ${ys.map((y) => spct(r.m.byYear[y], 0)).join(' | ')} |`);
-  L.push('', '## 雷達篩選每年揀了甚麼（息率最高 10 隻）', '');
-  for (const [y, s] of meta.picks) L.push(`- ${y}：${s.map((x) => x.replace('.HK', '') + ' ' + (meta.names.get(x) ?? '')).join('、') || '沒有合格'}`);
+  for (const [title, list] of [['息率最高 10 隻', meta.picks], ['只揀 ETF 10 隻', meta.picksEtf]]) {
+    L.push('', `## 雷達篩選每年揀了甚麼（${title}）`, '');
+    for (const [y, s] of list) L.push(`- ${y}：${s.map((x) => x.replace('.HK', '') + ' ' + (meta.names.get(x) ?? '')).join('、') || '沒有合格'}`);
+  }
+  if (meta.issues.length) L.push('', `## 數據疑似錯誤（已處理）`, '', meta.issues.slice(0, 40).map(([s, x]) => `${s.replace('.HK', '')}（${x.join('、')}）`).join('、'));
   const notes = res.filter((r) => r.note);
   if (notes.length) L.push('', '## 組合成分', '', ...notes.map((r) => `- ${r.name}：${r.note}`));
   L.push('', '## 怎樣看', '', '- **前半段／後半段**：把期間平分兩段各自計。兩段都好才較可信，只有一段好多數是碰巧。', '- **稅後息收／年**：每年實際收到的稅後派息，佔組合價值的百分比（不包括股價升跌）。', '- **最差一年**：完整曆年中最差的一年。', '- 方法在看結果之前已定好。不要按結果再挑選或微調，否則會變成「事後揀贏家」。', '', '只是資料整理，不是投資建議。過去表現不代表將來。', '');
@@ -341,14 +348,17 @@ function main() {
   });
   // 記錄雷達篩選每年揀了甚麼
   ctx.k0Now = kCommon;
-  const picks = [];
+  const picks = [], picksEtf = [];
   for (let k = kCommon; k <= k1; k++) {
     if (k !== kCommon && !isDec(ends[k])) continue;
     const s = [];
-    for (const a of assets) { const r = screenAt(a, ends[k], ctx.th); if (r?.ok) s.push([a.symbol, r.net]); }
-    picks.push([ymd(ends[k]).slice(0, 4) === '2019' ? '2020' : String(+ymd(ends[k]).slice(0, 4) + 1), s.sort((x, y) => y[1] - x[1]).slice(0, 10).map((x) => x[0])]);
+    for (const a of assets) { const r = screenAt(a, ends[k], ctx.th); if (r?.ok) s.push([a.symbol, r.net, (a.kind ?? 'etf') === 'etf']); }
+    s.sort((x, y) => y[1] - x[1]);
+    const y = String(+ymd(ends[k]).slice(0, 4) + 1);
+    picks.push([y, s.slice(0, 10).map((x) => x[0])]);
+    picksEtf.push([y, s.filter((x) => x[2]).slice(0, 10).map((x) => x[0])]);
   }
-  const text = report(res, { generated: new Date().toISOString(), mode: mock ? '模擬數據' : '真實數據（收息 ETF 雷達緩存）', mock, spread, picks, names });
+  const text = report(res, { generated: new Date().toISOString(), mode: mock ? '模擬數據' : '真實數據（收息 ETF 雷達緩存）', mock, spread, picks, picksEtf, names, issues: [...by.values()].filter((a) => a.issues?.length).map((a) => [a.symbol, a.issues]) });
   mkdirSync(new URL('./debug/', ROOT), { recursive: true });
   writeFileSync(new URL('./debug/strategies_report.md', ROOT), text);
   writeFileSync(new URL('./strategies_summary.md', ROOT), text);

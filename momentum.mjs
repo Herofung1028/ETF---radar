@@ -27,17 +27,29 @@ export const isUsdCounterSym = (m) => m.market === 'HK' && (m.kind ?? 'etf') ===
 
 // ---------- 數據準備 ----------
 
-// 去掉明顯的壞價：某日比前後兩日都偏離 25% 以上，而前後兩日相差不到 5%
+// 去掉壞價：價格突然偏離 25% 以上，而 10 個交易日內回到原水平（8% 內），中間幾日都當錯價刪除
 export function cleanTicks(p) {
-  if (p.length < 3) return p;
+  if (p.length < 3) return Object.assign([...p], { removed: 0 });
   const out = [p[0]];
-  for (let i = 1; i < p.length - 1; i++) {
-    const a = out[out.length - 1][1], b = p[i][1], c = p[i + 1][1];
-    if (Math.abs(c / a - 1) < 0.05 && Math.abs(b / a - 1) > 0.25) continue;
+  let removed = 0;
+  for (let i = 1; i < p.length; ) {
+    const a = out[out.length - 1][1];
+    if (Math.abs(p[i][1] / a - 1) > 0.25) {
+      let j = -1;
+      for (let k = i + 1; k < Math.min(p.length, i + 11); k++) if (Math.abs(p[k][1] / a - 1) < 0.08) { j = k; break; }
+      if (j > 0) { removed += j - i; i = j; continue; }
+    }
     out.push(p[i]);
+    i++;
   }
-  out.push(p[p.length - 1]);
-  return out;
+  return Object.assign(out, { removed });
+}
+
+// 一日升 150% 以上或跌 60% 以上而沒有回復：多數是未調整的合併／拆細，只用之後的數據
+export function cutBreaks(p) {
+  let cut = 0;
+  for (let i = 1; i < p.length; i++) { const r = p[i][1] / p[i - 1][1]; if (r > 2.5 || r < 0.4) cut = i; }
+  return { p: cut ? p.slice(cut) : p, cutAt: cut ? p[cut][0] : null };
 }
 
 // 稅後總回報指數（派息扣預扣稅後即時再投資）。只用最後一段連續日線（更早的月線不用）
@@ -45,8 +57,13 @@ export function prepare(meta, raw, divFx = {}) {
   let p = (raw?.prices ?? []).filter(([, c]) => c > 0);
   let s = 0;
   for (let i = 1; i < p.length; i++) if (p[i][0] - p[i - 1][0] > 10 * DAY) s = i;
-  p = cleanTicks(p.slice(s));
+  const cl = cleanTicks(p.slice(s));
+  const br = cutBreaks(cl);
+  p = br.p;
   if (p.length < 60) return null;
+  const issues = [];
+  if (cl.removed) issues.push(`刪除 ${cl.removed} 日錯價`);
+  if (br.cutAt) issues.push(`${new Date(br.cutAt * 1000).toISOString().slice(0, 10)} 前的數據不用（價格斷層）`);
   const fx = divFx[meta.symbol] ?? 1;
   const keep = 1 - (meta.wht ?? 0);
   const divs = (raw.divs ?? []).filter(([t]) => t > p[0][0]).sort((a, b) => a[0] - b[0]);
@@ -66,7 +83,8 @@ export function prepare(meta, raw, divFx = {}) {
     t[i] = p[i][0]; c[i] = p[i][1];
     v[i] = v[i - 1] * (p[i][1] + d) / p[i - 1][1];
   }
-  return { ...meta, t, v, c, divs: kept, first: t[0], last: t[n - 1], badDiv };
+  if (badDiv) issues.push(`略過 ${badDiv} 次異常派息`);
+  return { ...meta, t, v, c, divs: kept, first: t[0], last: t[n - 1], badDiv, issues };
 }
 
 // 某日（或之前最近一個交易日）的指數；超過 7 日沒有價格（未上市、停牌或已停止）回傳 null
@@ -281,6 +299,9 @@ function poolReport(pool, res, bySym, names) {
   L.push('', '**排名有沒有用**（6 個月升幅排名，下個月的平均回報，未計成本）', '', '| 第 1 名 | 頭 10% | 中間 10% | 尾 10% | 全組平均 |', '|---|---|---|---|---|');
   L.push(`| ${spct(mean(ly.r1), 2)} | ${spct(mean(ly.top), 2)} | ${spct(mean(ly.mid), 2)} | ${spct(mean(ly.bot), 2)} | ${spct(mean(ly.all), 2)} |`);
   L.push('', '頭 10% 明顯高過尾 10%，排名才有預測力；如果第 1 名高但頭 10% 不高，多數只是個別標的碰巧。', '');
+  const big = [];
+  for (const { name, rows } of res.out) for (const r of rows) for (const e of r.elig ?? []) if (e.ret > 1 && r.top === e.a.symbol) big.push(`${e.a.symbol.replace('.HK', '')} ${new Date(r.tEnd * 1000).toISOString().slice(0, 7)}（${name.split('：')[0]}，${spct(e.ret, 0)}）`);
+  if (big.length) L.push('**⚠️ 持有期間單月升超過 100%（請核對是否數據錯誤）**：' + [...new Set(big)].slice(0, 10).join('、'), '');
   const top = Object.entries(res.freq).sort((a, b) => b[1] - a[1]).slice(0, 8);
   L.push('**基本規則最常持有**：' + top.map(([s, n]) => `${s.replace('.HK', '')} ${names.get(s) ?? ''}（${n} 個月）`).join('、'), '');
   return L;
@@ -297,6 +318,7 @@ function buildReport(results, meta) {
   L.push('- 名單是今日的倖存者：已淘汰、已除牌、已合併的標的不在數據內；美股 ETF 及個股按今日規模及息率選入');
   L.push('- 只有近 10 年日線，未包括 2008 年金融海嘯');
   L.push('- 未計港元美元匯率（聯繫匯率下影響很小）', '');
+  if (meta.issues.length) L.push(`**數據疑似錯誤（已處理）${meta.issues.length} 隻**：` + meta.issues.slice(0, 30).map(([s, x]) => `${s.replace('.HK', '')}（${x.join('、')}）`).join('、') + (meta.issues.length > 30 ? ' 等' : ''), '');
   for (const { pool, res } of results) L.push(...poolReport(pool, res, meta.bySym, meta.names));
   L.push('## 怎樣看', '', '- **t 值**：第 1 名每月比同組平均多賺的部分，除以其波動。少於 2 代表差距可能只是運氣。', '- **每年轉換**：基本規則下每年換馬次數。每次換馬都要付買賣成本（強積金轉換免費，這裏不是）。', '- **同組平均**每組每條規則略有不同，因為回看期愈長，可揀的標的愈少。', '', '只是資料整理，不是投資建議。過去表現不代表將來。', '');
   return L.join('\n');
@@ -419,6 +441,12 @@ function selftest(settings) {
   // 壞價清除
   const cl = cleanTicks([[1, 10], [2, 10.1], [3, 30], [4, 10.2], [5, 10.3]]);
   checks.push(['壞價清除', cl.length === 4 && !cl.some(([, c]) => c === 30)]);
+  const cl2 = cleanTicks([[1, 10], [2, 10.1], [3, 100], [4, 101], [5, 99], [6, 10.2], [7, 10.3]]);
+  checks.push(['連續幾日錯價清除', cl2.length === 4 && cl2.removed === 3]);
+  const cl3 = cleanTicks([[1, 10], [2, 7], [3, 6.8], [4, 6.5], [5, 6.6]]);
+  checks.push(['真正大跌不刪', cl3.length === 5]);
+  const bk = cutBreaks([[1, 10], [2, 10.1], [3, 101], [4, 102]]);
+  checks.push(['價格斷層：只用之後', bk.p.length === 2 && bk.cutAt === 3]);
   // CAGR 及最大跌幅
   const s = stats([0.1, -0.5, 0.2], 0, 3 * YEAR);
   checks.push(['每年回報', near(s.cagr, Math.pow(1.1 * 0.5 * 1.2, 1 / 3) - 1)], ['最大跌幅', near(s.mdd, -0.5)]);
@@ -471,7 +499,7 @@ function main() {
   const meta = {
     generated: new Date().toISOString(), mode: mock ? '模擬數據' : '真實數據（收息 ETF 雷達緩存）',
     loaded: raws.size, equity: assets.length, missing: metas.length - raws.size, excluded, short,
-    spread, amt: settings.tradeAmountHKD, bySym, names,
+    spread, amt: settings.tradeAmountHKD, bySym, names, issues: assets.filter((a) => a.issues.length).map((a) => [a.symbol, a.issues]),
   };
   const report = buildReport(results, meta);
   mkdirSync(new URL('./debug/', ROOT), { recursive: true });
