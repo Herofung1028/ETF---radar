@@ -219,6 +219,45 @@ function mockData(symbol, nowSec) {
   return { currency: symbol.endsWith('.HK') ? 'HKD' : 'USD', prices, divs, how: '模擬' };
 }
 
+// ---------- 數據清理（回測 momentum.mjs 亦用這兩個函數） ----------
+
+// 去掉壞價：價格突然偏離 25% 以上，而 10 個交易日內回到原水平（8% 內），中間幾日都當錯價刪除
+export function cleanTicks(p) {
+  if (p.length < 3) return Object.assign([...p], { removed: 0 });
+  const out = [p[0]];
+  let removed = 0;
+  for (let i = 1; i < p.length; ) {
+    const a = out[out.length - 1][1];
+    if (Math.abs(p[i][1] / a - 1) > 0.25) {
+      let j = -1;
+      for (let k = i + 1; k < Math.min(p.length, i + 11); k++) if (Math.abs(p[k][1] / a - 1) < 0.08) { j = k; break; }
+      if (j > 0) { removed += j - i; i = j; continue; }
+    }
+    out.push(p[i]);
+    i++;
+  }
+  return Object.assign(out, { removed });
+}
+
+// 一日升 150% 以上或跌 60% 以上而沒有回復：多數是未調整的合併／拆細，只用之後的數據
+export function cutBreaks(p) {
+  let cut = 0;
+  for (let i = 1; i < p.length; i++) { const r = p[i][1] / p[i - 1][1]; if (r > 2.5 || r < 0.4) cut = i; }
+  return { p: cut ? p.slice(cut) : p, cutAt: cut ? p[cut][0] : null };
+}
+
+// 只清理最後一段連續日線（更早的月線不動）；回傳清理後的價格及處理紀錄
+export function cleanPrices(raw) {
+  let s = 0;
+  for (let i = 1; i < raw.length; i++) if (raw[i][0] - raw[i - 1][0] > 10 * DAY) s = i;
+  const cl = cleanTicks(raw.slice(s));
+  const br = cutBreaks(cl);
+  const issues = [];
+  if (cl.removed) issues.push(`刪除 ${cl.removed} 日錯價`);
+  if (br.cutAt) issues.push(`${new Date(br.cutAt * 1000).toISOString().slice(0, 10)} 前價格斷層，之前的數據不用`);
+  return { prices: br.cutAt ? br.p : [...raw.slice(0, s), ...br.p], issues };
+}
+
 // ---------- 計算 ----------
 
 // 該日或之後第一個收市價的位置；歷史不夠長則回傳 -1
@@ -391,12 +430,13 @@ function frequencyTag(n, years) {
 export function analyse(etf, raw, settings, nowSec) {
   const th = settings.thresholds;
   const out = { symbol: etf.symbol, market: etf.market, kind: etf.kind ?? 'etf', name: etf.name, type: etf.type ?? null, group: etf.group ?? 'universe', benchmark: etf.benchmark ?? null, note: etf.note ?? null, currency: raw?.currency ?? null, aum: etf.aum ?? null, tags: [] };
-  const prices = (raw?.prices ?? []).map(([t, c]) => ({ t, c }));
+  const cleaned = cleanPrices((raw?.prices ?? []).filter(([, c]) => c > 0));
+  const prices = cleaned.prices.map(([t, c]) => ({ t, c }));
   if (prices.length < 20) return { ...out, tags: ['數據不足'] };
 
   // 派息貨幣與報價貨幣不同時，按設定的匯率換算（Yahoo 不提供派息貨幣，只能手動在 etfs.json 的 divFx 指定）
   const fx = settings.divFx?.[etf.symbol] ?? 1;
-  const divs = (raw.divs ?? []).map(([t, amt]) => ({ t, amt: amt * fx }));
+  const divs = (raw.divs ?? []).filter(([t]) => t > prices[0].t - 400 * DAY).map(([t, amt]) => ({ t, amt: amt * fx }));
   const tags = [];
   const first = prices[0];
   const last = prices[prices.length - 1];
@@ -468,6 +508,7 @@ export function analyse(etf, raw, settings, nowSec) {
   if (out.aum == null) tags.push('規模未知');
   if (qii) tags.push('美債退稅（未核實）');
   if (etf.hshare) tags.push('H股扣10%稅');
+  if (cleaned.issues.length) { tags.push('數據已修正'); out.dataFix = cleaned.issues.join('；'); }
   if (etf.addedAt && nowSec != null && nowSec - Date.parse(etf.addedAt) / 1000 < settings.redLines.listDays * DAY) tags.push('新納入');
   if (out.group !== 'cash' && out.group !== 'benchmark' && !stale && !suspicious && !short && !eroding && !cut && !small && !etf.leveraged && out.netYield >= th.minNetYield) tags.push('高息穩定');
 
@@ -488,7 +529,7 @@ function compact(r) {
     payments: r.paymentsIn12m ?? null, yield: round(r.yield), netYield: round(r.netYield), netYieldQii: round(r.netYieldQii),
     divChange: round(r.ttmDividendChange), divVar: round(r.dividendVariation), worstCut: round(r.worstSingleCut), mdd: round(r.maxDrawdown),
     si: p(r.sinceInception), y1: p(r.y1), y3: p(r.y3), y5: p(r.y5),
-    d1: sp(r.d1), w1: sp(r.w1), m1: sp(r.m1),
+    d1: sp(r.d1), w1: sp(r.w1), m1: sp(r.m1), fix: r.dataFix ?? undefined,
   };
 }
 
@@ -636,6 +677,17 @@ function selftest(settings) {
     updateState(st3, [bad], settings, '2026-12-01');
     updateState(st3, [{ ...good, symbol: 'T' }], settings, '2026-12-02');
     checks.push(['改善後清除紅線紀錄', !st3.items.T]);
+  }
+  // 17b) 價格斷層：中段價格突然 ×10（未調整的合併）→ 只用之後的數據，標「數據已修正」
+  {
+    const prices = [];
+    for (let i = 0; i < 1300; i++) prices.push([now - (1300 - i) * DAY, i < 700 ? 10 : 100]);
+    r = analyse(base, { currency: 'USD', prices, divs: [] }, settings, now);
+    checks.push(['價格斷層：只用之後', has(r, '數據已修正') && near(r.sinceInception.priceChange, 0, 1e-9) && r.years < 1.7]);
+    const p2 = [];
+    for (let i = 0; i < 300; i++) p2.push([now - (300 - i) * DAY, i >= 150 && i < 153 ? 30 : 10]);
+    r = analyse(base, { currency: 'USD', prices: p2, divs: [] }, settings, now);
+    checks.push(['幾日錯價：刪除', has(r, '數據已修正') && near(r.maxDrawdown, 0, 1e-9)]);
   }
   // 18) H 股扣 10%
   r = analyse({ ...base, market: 'HK', kind: 'stock', group: 'universe', hshare: true, wht: settings.hShareWht }, mk(5, () => 100, () => 0.5), settings, now);

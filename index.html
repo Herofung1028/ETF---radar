@@ -76,6 +76,9 @@
   .btn { padding: 7px 14px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); cursor: pointer; }
   .btn.main { background: var(--accent); color: var(--card); border-color: var(--accent); }
   .btn.sm { padding: 2px 10px; font-size: .78rem; }
+  .mix { width: 100%; font-size: .82rem; margin-top: 6px; }
+  .mix td, .mix th { padding: 5px 4px; }
+  .mix td.l { white-space: normal; }
   .err { color: var(--warn); font-size: .85rem; margin: 6px 0 0; min-height: 1.2em; }
   dialog textarea { width: 100%; height: 110px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); font: .8rem/1.4 ui-monospace, monospace; padding: 8px; }
   .banner { background: var(--warn-soft); color: var(--warn); border-radius: 10px; padding: 8px 12px; font-size: .85rem; margin-bottom: 10px; }
@@ -169,6 +172,11 @@
     <div class="chg" id="refs"></div>
   </details>
 
+  <details class="set" id="mixBox" hidden>
+    <summary>參考組合（回測，不是推介）</summary>
+    <div class="chg" id="mix"></div>
+  </details>
+
   <details class="set" id="chgBox" hidden>
     <summary id="chgSum">新納入及已淘汰</summary>
     <div class="chg" id="chg"></div>
@@ -223,6 +231,8 @@
     <dt>稅後總回報／再投資回報</dt><dd>前者是股價升跌加稅後派息，派息不再投資；後者假設派息扣稅後即時買回，折算成每年複合回報。</dd>
     <dt>美債退稅（未核實）</dt><dd>美國國債 ETF 的利息，部分券商會退回預扣稅。是否退、退多少未經核實，所以另外顯示「若退稅」的數字。</dd>
     <dt>我的倉</dt><dd>自己輸入買入日期、股數及買入價，系統每日按最新收市價計賺蝕，並估算買入後收到的稅後派息。美股按設定匯率折成港元。未計買賣手續費。</dd>
+    <dt>數據已修正</dt><dd>Yahoo 數據偶有錯價，或基金合併／拆細後舊價未調整。系統會刪除幾日內回復的錯價；價格一日變 2.5 倍以上或跌 60% 以上而不回復，只用之後的數據。展開可看詳情。</dd>
+    <dt>參考組合</dt><dd>股債組合的回測結果，用來對照「要多少回報就要承受多少跌幅」。不是推介。</dd>
     <dt>歷史長度</dt><dd>近 10 年用每日價格，更早用每月價格。</dd>
   </dl>
   <form method="dialog"><button>關閉</button></form>
@@ -320,6 +330,7 @@ function moreHtml({ r, cost }) {
       <div><span>${(r.kind ?? 'etf') === 'stock' ? '市值' : '規模'}</span>${aumText(r)}</div>
       <div><span>現價</span>${r.lastPrice ?? '—'} ${esc(r.currency ?? '')}</div>
       <div><span>數據至</span>${esc(r.asOf ?? '—')}</div>
+      ${r.fix ? `<div style="grid-column:1/-1"><span>數據已修正</span>${esc(r.fix)}</div>` : ''}
     </div>`;
 }
 
@@ -564,6 +575,18 @@ function changes() {
     (ch.hiddenStocks ? `<p>另有 ${ch.hiddenStocks} 隻個股觸發紅線，暫不顯示，下個交易日仍未改善就會淘汰。</p>` : '');
 }
 
+function mixes() {
+  fetch('data/strategies.json?t=' + Date.now()).then((x) => (x.ok ? x.json() : Promise.reject())).then((j) => {
+    if (!j.items?.length) return;
+    $('mixBox').hidden = false;
+    const rows = j.items.map((x) => `<tr><td class="l">${esc(x.label)}</td><td class="${cls(x.cagr)}">${spct(x.cagr)}</td><td class="${cls(x.worstYear)}">${spct(x.worstYear, 0)}</td><td>${pct(x.mdd, 0)}</td><td>${pct(x.income)}</td></tr>`).join('');
+    $('mix').innerHTML = `<p>${esc(j.from ?? '')} 至 ${esc(j.to ?? '')}，已扣收費及美股 30% 股息稅，每年再平衡一次。</p>
+      <table class="mix"><thead><tr><th class="l">組合</th><th>每年</th><th>最差一年</th><th>最大跌幅</th><th>稅後息收</th></tr></thead><tbody>${rows}
+      <tr><td class="l">港元定存（參考）</td><td>${pct(j.deposit, 1)}</td><td>0%</td><td>0%</td><td>${pct(j.deposit, 1)}</td></tr></tbody></table>
+      <p>這段時間美股特別好景，將來未必一樣。股票愈多，回報可能愈高，但最差一年跌得愈多。按雷達條件揀高息股或高息 ETF 的回測未達標（ETF 版每年約 4%），所以不列出。只是資料整理，不是投資建議。</p>`;
+  }).catch(() => {});
+}
+
 async function init() {
   bind();
   try {
@@ -593,6 +616,7 @@ async function init() {
   }
   $('banner').innerHTML = notes.map((x) => `<div class="banner">${esc(x)}</div>`).join('');
   changes();
+  mixes();
   render();
 }
 init();

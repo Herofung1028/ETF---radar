@@ -171,9 +171,9 @@ export function buildStrategies(ctx) {
   const INTL = ['SPY', 'EFA', 'VEA', '2800.HK'].filter(has);
 
   return [
-    { g: '對照', name: '一直持有 SPY', need: ['SPY'], long: true, d: once(W([['SPY', 1]])) },
+    { id: 'spy', g: '對照', name: '一直持有 SPY', need: ['SPY'], long: true, d: once(W([['SPY', 1]])) },
     { g: '對照', name: '一直持有 2800（盈富）', need: ['2800.HK'], long: true, d: once(W([['2800.HK', 1]])) },
-    { g: '對照', name: '一直持有 SHY（短期美債）', need: ['SHY'], long: true, d: once(W([['SHY', 1]])) },
+    { id: 'shy', g: '對照', name: '一直持有 SHY（短期美債）', need: ['SHY'], long: true, d: once(W([['SHY', 1]])) },
     { g: '1 雷達篩選', name: '高息穩定，息率最高 10 隻，每年換', d: radar({ n: 10 }) },
     { g: '1 雷達篩選', name: '同上，5 隻', d: radar({ n: 5 }) },
     { g: '1 雷達篩選', name: '同上，20 隻', d: radar({ n: 20 }) },
@@ -187,10 +187,10 @@ export function buildStrategies(ctx) {
     { g: '2 趨勢過濾', name: 'SPY，低於 10 個月線轉 SHY', need: ['SPY', SAFE], long: true, d: trend1('SPY') },
     { g: '2 趨勢過濾', name: '2800，低於 10 個月線轉 SHY', need: ['2800.HK', SAFE], long: true, d: trend1('2800.HK') },
     { g: '2 趨勢過濾', name: '收息 ETF 均分＋每隻趨勢過濾', need: [SAFE], long: true, d: withTrend((k) => (k === ctx.k0Now ? INCOME : null)), note: INCOME.join('、') },
-    { g: '3 固定組合', name: 'SPY 60%＋IEF 40%，每年再平衡', need: ['SPY', 'IEF'], long: true, d: yearly(() => W([['SPY', 0.6], ['IEF', 0.4]])) },
-    { g: '3 固定組合', name: 'SPY 50%＋SHY 50%，每年再平衡', need: ['SPY', SAFE], long: true, d: yearly(() => W([['SPY', 0.5], [SAFE, 0.5]])) },
+    { id: 'mix6040', g: '3 固定組合', name: 'SPY 60%＋IEF 40%，每年再平衡', need: ['SPY', 'IEF'], long: true, d: yearly(() => W([['SPY', 0.6], ['IEF', 0.4]])) },
+    { id: 'mix5050', g: '3 固定組合', name: 'SPY 50%＋SHY 50%，每年再平衡', need: ['SPY', SAFE], long: true, d: yearly(() => W([['SPY', 0.5], [SAFE, 0.5]])) },
     { g: '3 固定組合', name: '收息 ETF 均分，每年再平衡', long: true, d: yearly(() => eq(INCOME)), note: INCOME.join('、') },
-    { g: '3 固定組合', name: '收息 ETF 70%＋SHY 30%', need: [SAFE], long: true, d: yearly(() => W([...INCOME.map((s) => [s, 0.7 / INCOME.length]), [SAFE, 0.3]])) },
+    { id: 'inc7030', g: '3 固定組合', name: '收息 ETF 70%＋SHY 30%', need: [SAFE], long: true, d: yearly(() => W([...INCOME.map((s) => [s, 0.7 / INCOME.length]), [SAFE, 0.3]])) },
     { g: '4 動量（只用大市指數）', name: '雙重動量：12 個月最強大市，跑輸 SHY 就轉 IEF', need: ['IEF', SAFE], long: true, d: onChange((k) => {
       const best = INTL.map((s) => [s, tr(s, k, 12)]).filter(([, r]) => r != null).sort((x, y) => y[1] - x[1])[0];
       const safe = tr(SAFE, k, 12);
@@ -362,6 +362,19 @@ function main() {
   mkdirSync(new URL('./debug/', ROOT), { recursive: true });
   writeFileSync(new URL('./debug/strategies_report.md', ROOT), text);
   writeFileSync(new URL('./strategies_summary.md', ROOT), text);
+  // 網站「參考組合」用：只放股債組合及對照（雷達篩選未達標，不放）
+  if (!mock) {
+    const SHOW = { mix5050: 'SPY 50%＋SHY 50%', mix6040: 'SPY 60%＋IEF 40%', inc7030: '收息 ETF 70%＋SHY 30%', spy: '全部 SPY', shy: '全部 SHY（短期美債）' };
+    const r5 = (x) => (x == null || !Number.isFinite(x) ? null : Math.round(x * 1e4) / 1e4);
+    const items = Object.entries(SHOW).map(([id, label]) => {
+      const r = res.find((x) => x.id === id);
+      if (!r?.m) return null;
+      return { id, label, note: r.note ?? null, cagr: r5(r.m.cagr), worstYear: r5(r.m.worstYear), mdd: r5(r.m.mdd), income: r5(r.m.incYr), h1: r5(r.m.h1), h2: r5(r.m.h2), longCagr: r5(r.ml?.cagr) };
+    }).filter(Boolean);
+    const m0 = res.find((x) => x.m)?.m;
+    mkdirSync(new URL('./data/', ROOT), { recursive: true });
+    writeFileSync(new URL('./data/strategies.json', ROOT), JSON.stringify({ generated: new Date().toISOString(), from: m0?.from, to: m0?.to, deposit: settings.deposit.rate, items }));
+  }
   console.log('已寫入 debug/strategies_report.md');
 }
 

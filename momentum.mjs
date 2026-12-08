@@ -10,7 +10,8 @@
 
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { buyCostPct } from './screen.mjs';
+import { buyCostPct, cleanTicks, cutBreaks } from './screen.mjs';
+export { cleanTicks, cutBreaks };
 
 const DAY = 86400;
 const YEAR = 365.25 * DAY;
@@ -26,31 +27,6 @@ export const NON_EQUITY = /bond|treasury|t-?bill|\bmuni(cipal)?\b|money market|f
 export const isUsdCounterSym = (m) => m.market === 'HK' && (m.kind ?? 'etf') === 'etf' && /^9\d{3}\.HK$/.test(m.symbol);
 
 // ---------- 數據準備 ----------
-
-// 去掉壞價：價格突然偏離 25% 以上，而 10 個交易日內回到原水平（8% 內），中間幾日都當錯價刪除
-export function cleanTicks(p) {
-  if (p.length < 3) return Object.assign([...p], { removed: 0 });
-  const out = [p[0]];
-  let removed = 0;
-  for (let i = 1; i < p.length; ) {
-    const a = out[out.length - 1][1];
-    if (Math.abs(p[i][1] / a - 1) > 0.25) {
-      let j = -1;
-      for (let k = i + 1; k < Math.min(p.length, i + 11); k++) if (Math.abs(p[k][1] / a - 1) < 0.08) { j = k; break; }
-      if (j > 0) { removed += j - i; i = j; continue; }
-    }
-    out.push(p[i]);
-    i++;
-  }
-  return Object.assign(out, { removed });
-}
-
-// 一日升 150% 以上或跌 60% 以上而沒有回復：多數是未調整的合併／拆細，只用之後的數據
-export function cutBreaks(p) {
-  let cut = 0;
-  for (let i = 1; i < p.length; i++) { const r = p[i][1] / p[i - 1][1]; if (r > 2.5 || r < 0.4) cut = i; }
-  return { p: cut ? p.slice(cut) : p, cutAt: cut ? p[cut][0] : null };
-}
 
 // 稅後總回報指數（派息扣預扣稅後即時再投資）。只用最後一段連續日線（更早的月線不用）
 export function prepare(meta, raw, divFx = {}) {
