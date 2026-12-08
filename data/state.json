@@ -28,8 +28,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-07",
+   "runs": 3,
+   "lastAsOf": "2026-12-08",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -39,8 +39,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-07",
+   "runs": 3,
+   "lastAsOf": "2026-12-08",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -353,8 +353,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-07",
+   "runs": 3,
+   "lastAsOf": "2026-12-08",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -448,8 +448,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-07",
+   "runs": 3,
+   "lastAsOf": "2026-12-08",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -545,8 +545,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-08",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -721,8 +721,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 1,
-   "lastAsOf": "2026-12-04",
+   "runs": 2,
+   "lastAsOf": "2026-12-08",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1700,7 +1700,7 @@
    "evictedAt": "2026-12-07"
   },
   "2805.HK": {
-   "name": "Galaxy Bosera MSCI China ASEAN Economic Linkage Select Index ETF",
+   "name": "Galaxy Bosera MSCI China ASEAN Economic Linkage Select Index ETF HKD",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -1711,7 +1711,7 @@
    ]
   },
   "2806.HK": {
-   "name": "Global X ETF Series OFC - Global X China Consumer Brand ETF",
+   "name": "Global X China Consumer Brand ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -1722,7 +1722,7 @@
    ]
   },
   "2811.HK": {
-   "name": "Value Partners Optical Communication Active Etf",
+   "name": "Value Partners Fund Series OFC - Value Partners Optical Communication Active ETF - HKG Counter",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -1733,7 +1733,7 @@
    ]
   },
   "2812.HK": {
-   "name": "Samsung Asset Management (Hong Kong) Limited- CSI China Dragon Internet ETF",
+   "name": "Samsung CSI China Dragon Internet ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -1744,7 +1744,7 @@
    ]
   },
   "2813.HK": {
-   "name": "Value Partners Printed Circuit Board Active Etf",
+   "name": "Value Partners Fund Series OFC - Value Partners Printed Circuit Board Active ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -1755,7 +1755,7 @@
    ]
   },
   "2823.HK": {
-   "name": "iShares Asia Trust - iShares FTSE A50 China Index ETF",
+   "name": "iShares FTSE China A50 ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -1766,7 +1766,7 @@
    ]
   },
   "2824.HK": {
-   "name": "E Fund ETFs Trust - E Fund (HK) Solactive Global Gold Miner Select Index ETF",
+   "name": "E Fund (HK) Solactive Global Gold Miner Select Index ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -1777,7 +1777,7 @@
    ]
   },
   "2826.HK": {
-   "name": "Global X ETF Series - Global X China Cloud Computing ETF",
+   "name": "Global X China Cloud Computing ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -1788,7 +1788,7 @@
    ]
   },
   "2831.HK": {
-   "name": "Pando Virtual Assets Etf Series Ofc - Pando Solana Etf",
+   "name": "Pando Solana ETF USD Acc",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -1799,7 +1799,7 @@
    ]
   },
   "2835.HK": {
-   "name": "Phillip Capital Management HK - Phillip HK New LST EQ",
+   "name": "Phillip HK Newly Listed Equities Index ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -1810,7 +1810,7 @@
    ]
   },
   "2836.HK": {
-   "name": "iShares Asia Trust - iShares Core SENSEX India ETF",
+   "name": "iShares Core SENSEX India ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -1821,7 +1821,7 @@
    ]
   },
   "2837.HK": {
-   "name": "Global X ETF Series - Global X Hang Seng TECH ETF",
+   "name": "Global X Hang Seng TECH ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -1843,7 +1843,7 @@
    ]
   },
   "2841.HK": {
-   "name": "Global X China Medtech ETF",
+   "name": "Global X China MedTech ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -1903,7 +1903,7 @@
    "evictedAt": "2026-12-07"
   },
   "3002.HK": {
-   "name": "Microbit Funds Series (Hong Kong) ETF Ofc - Microbit Bitcoin & Gold Value ETF",
+   "name": "MicroBit Bitcoin & Gold Value ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -1913,19 +1913,8 @@
     "股價長期下跌（賺息蝕價）"
    ]
   },
-  "3004.HK": {
-   "name": "CSOP ETF Series OFC - CSOP FTSE Vietnam 30 ETF",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-05",
-   "runs": 3,
-   "lastAsOf": "2026-12-08",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
   "3008.HK": {
-   "name": "Bosera Global Exchange Traded Funds Series Open-ended Fund Company - Bosera Hashkey Bitcoin Etf",
+   "name": "Bosera HashKey Bitcoin ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -1936,7 +1925,7 @@
    ]
   },
   "3009.HK": {
-   "name": "Bosera Global Exchange Traded Funds Series Open-ended Fund Company - Bosera Hashkey Ether ETF",
+   "name": "Bosera HashKey Ether ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -1947,7 +1936,7 @@
    ]
   },
   "3014.HK": {
-   "name": "Global X Exchange Traded Funds Series OFC - Global X Copper Miners ETF",
+   "name": "Global X Copper Miners ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -1958,7 +1947,7 @@
    ]
   },
   "3030.HK": {
-   "name": "Csop Etf Series Ii - Csop Gold Etf",
+   "name": "CSOP Gold ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -1969,7 +1958,7 @@
    ]
   },
   "3031.HK": {
-   "name": "Fullgoal Hang Seng Hk High Dividend Etf",
+   "name": "Fullgoal Hang Seng HK High Dividend ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -1980,7 +1969,7 @@
    ]
   },
   "3032.HK": {
-   "name": "Hang Seng Investment Index Funds Series - Hang Seng Tech Index ETF",
+   "name": "Hang Seng TECH Index ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -1991,7 +1980,7 @@
    ]
   },
   "3033.HK": {
-   "name": "CSOP ETF Series - CSOP Hang Seng TECH Index ETF",
+   "name": "CSOP Hang Seng TECH Index ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2002,7 +1991,7 @@
    ]
   },
   "3037.HK": {
-   "name": "CSOP ETF Series III - CSOP Hang Seng Index ETF",
+   "name": "CSOP Hang Seng Index ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2013,7 +2002,7 @@
    ]
   },
   "3042.HK": {
-   "name": "China Asset Management (Hong Kong) Limited - Select OFC Bitcoin ETF Fund",
+   "name": "ChinaAMC Bitcoin ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2024,7 +2013,7 @@
    ]
   },
   "3046.HK": {
-   "name": "China Asset Management (Hong Kong) Limited - Select OFC Ether ETF Fund",
+   "name": "ChinaAMC Ether ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2035,7 +2024,7 @@
    ]
   },
   "3047.HK": {
-   "name": "Ssif ETF I - Ssif Dce Iron Ore Futures Index ETF",
+   "name": "SSIF DCE Iron Ore Futures Index ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2057,7 +2046,7 @@
    ]
   },
   "3068.HK": {
-   "name": "CSOP ETF Series - CSOP Ether Futures ETF",
+   "name": "CSOP Ether Futures ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2068,7 +2057,7 @@
    ]
   },
   "3069.HK": {
-   "name": "CHINAAMC Hang Seng Biotech ETF",
+   "name": "ChinaAMC Hang Seng Hong Kong Biotech Index ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2101,7 +2090,7 @@
    ]
   },
   "3085.HK": {
-   "name": "Pando Virtual Assets ETF Series OFC - Pando Ethereum ETF",
+   "name": "Pando Ethereum ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2112,7 +2101,7 @@
    ]
   },
   "3088.HK": {
-   "name": "ChinaAMC Global ETF Series - ChinaAMC Hang Seng Tech Index ETF",
+   "name": "ChinaAMC Hang Seng TECH Index ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2123,7 +2112,7 @@
    ]
   },
   "3093.HK": {
-   "name": "Fullgoal ETF Series - Fullgoal Hang Seng HK-US Robotics ETF",
+   "name": "Fullgoal Hang Seng HK-US Robotics ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2134,7 +2123,7 @@
    ]
   },
   "3101.HK": {
-   "name": "CSOP Huatai-PB CSI A500 ETF",
+   "name": "CSOP Huatai-PineBridge CSI A500 ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2145,7 +2134,7 @@
    ]
   },
   "3102.HK": {
-   "name": "Icbc Ubs Etf Series - Icbc Ubs Kraneshares Kweb Csi China Internet Etf",
+   "name": "ICBC UBS KraneShares KWEB CSI China Internet ETF HKD",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2156,7 +2145,7 @@
    ]
   },
   "3121.HK": {
-   "name": "Csop Etf Series - Csop Kospi 200 Etf",
+   "name": "CSOP KOSPI 200 ETF KRW Inc",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2167,7 +2156,7 @@
    ]
   },
   "3134.HK": {
-   "name": "CSOP Huatai-PB CSI Photovoltaic Industry ETF",
+   "name": "CSOP Huatai-PineBridge CSI Photovoltaic Industry ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2178,7 +2167,7 @@
    ]
   },
   "3135.HK": {
-   "name": "Samsung Bitcoin Futures Active Etf",
+   "name": "Samsung Bitcoin Futures Active ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2189,7 +2178,7 @@
    ]
   },
   "3136.HK": {
-   "name": "Hang Seng Investment Index Funds Series II - Hsi ESG Enhanced Select Index ETF",
+   "name": "HSI ESG Enhanced Select Index ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2201,7 +2190,7 @@
    ]
   },
   "3140.HK": {
-   "name": "China Asset Management (HK) – ChinaAMC Hong Kong - US AI ETF",
+   "name": "ChinaAMC HK-US AI ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2212,7 +2201,7 @@
    ]
   },
   "3146.HK": {
-   "name": "Chinaamc 20+ Year Us Treasury Bond Etf",
+   "name": "ChinaAMC 20+ Year US Treasury Bond ETF HKD counter (Distributing Listed Class)",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2223,7 +2212,7 @@
    ]
   },
   "3147.HK": {
-   "name": "CSOP ETF Series - CSOP SZSE ChiNext ETF",
+   "name": "CSOP SZSE ChiNext ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2234,40 +2223,18 @@
    ]
   },
   "3149.HK": {
-   "name": "Csop Hang Seng Pioneer Technology Index Etf",
+   "name": "CSOP Hang Seng Pioneer Technology Index ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
    "runs": 4,
    "lastAsOf": "2026-12-08",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "3153.HK": {
-   "name": "CSOP Nikkei 225 Index ETF",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-05",
-   "runs": 4,
-   "lastAsOf": "2026-12-08",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "3158.HK": {
-   "name": "Global X K-pop and Culture ETF",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-05",
-   "runs": 3,
-   "lastAsOf": "2026-12-07",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
   },
   "3169.HK": {
-   "name": "Harvest ETF Series - Harvest Tech 50 ETF",
+   "name": "Harvest G2 Tech 50 ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2278,7 +2245,7 @@
    ]
   },
   "3170.HK": {
-   "name": "Hang Seng Investment Funds Series V - Hang Seng Gold Etf",
+   "name": "Hang Seng Gold ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2289,7 +2256,7 @@
    ]
   },
   "3174.HK": {
-   "name": "CSOP ETF Series OFC - CSOP Hang Seng Biotech ETF",
+   "name": "CSOP Hang Seng Biotech ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2311,7 +2278,7 @@
    ]
   },
   "3184.HK": {
-   "name": "Global X Etf Series - Global X India Select Top 10 Etf",
+   "name": "Global X India Select Top 10 ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2322,7 +2289,7 @@
    ]
   },
   "3185.HK": {
-   "name": "Global X Innovative Finance ETF",
+   "name": "Global X FinTech ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2333,7 +2300,7 @@
    ]
   },
   "3186.HK": {
-   "name": "E Fund ETFs Trust - E Fund (HK) Solactive Biopharma Select Index ETF",
+   "name": "E Fund (HK) Solactive Biopharma Select Index ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2344,7 +2311,7 @@
    ]
   },
   "3188.HK": {
-   "name": "ChinaAMC ETF Series - ChinaAMC CSI 300 Index ETF",
+   "name": "ChinaAMC CSI 300 Index ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2355,7 +2322,7 @@
    ]
   },
   "3189.HK": {
-   "name": "E Fund ETFs Trust - E Fund (HK) CSI Liquor Index ETF",
+   "name": "E Fund (HK) CSI Liquor Index ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2366,7 +2333,7 @@
    ]
   },
   "3193.HK": {
-   "name": "CSOP ETF Series - CSOP Yinhua CSI 5G Communications Theme ETF",
+   "name": "CSOP Yinhua CSI 5G Communications Theme ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2377,7 +2344,7 @@
    ]
   },
   "3197.HK": {
-   "name": "Guotai Haitong Global Strategic Resources Etf",
+   "name": "Guotai Haitong Global Strategic Resources ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2461,7 +2428,7 @@
    ]
   },
   "3406.HK": {
-   "name": "Ping An of China Trust - Ping An Technology Select ETF",
+   "name": "Ping An Technology Select ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2472,7 +2439,7 @@
    ]
   },
   "3408.HK": {
-   "name": "Global X Kospi 200 Etf",
+   "name": "Global X KOSPI 200 ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2483,7 +2450,7 @@
    ]
   },
   "3415.HK": {
-   "name": "Global X Exchange Traded Funds Series OFC - Global X S&P 500 Covered Call Active ETF",
+   "name": "Global X S&P 500 Covered Call Active ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2505,7 +2472,7 @@
    ]
   },
   "3418.HK": {
-   "name": "Chinaamc Digital Ofc - Chinaamc Digital Gold Etf",
+   "name": "ChinaAMC Digital Gold ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2516,7 +2483,7 @@
    ]
   },
   "3423.HK": {
-   "name": "CMS VP Hang Seng Tech & US Semiconductors Index ETF",
+   "name": "CMS Hang Seng Tech Index ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2527,7 +2494,7 @@
    ]
   },
   "3425.HK": {
-   "name": "Microbit Funds Series (Hong Kong) Etf Ofc - Microbit Ether Spot Etf",
+   "name": "MicroBit Ether Spot ETF USD",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2538,7 +2505,7 @@
    ]
   },
   "3430.HK": {
-   "name": "Microbit Bitcoin Spot Etf",
+   "name": "MicroBit Bitcoin Spot ETF USD",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2549,7 +2516,7 @@
    ]
   },
   "3434.HK": {
-   "name": "E Fund Etfs Trust - E Fund (hk) Wind Digital Technology Index Etf",
+   "name": "E Fund (HK) Wind Digital Technology Index ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2560,7 +2527,7 @@
    ]
   },
   "3435.HK": {
-   "name": "Hang Seng Cms Bloomberg Us Treasury 7-10 Year Index Etf",
+   "name": "Hang Seng CMS Bloomberg US Treasury 7-10 Year Index ETF Listed Class HKD Income",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2571,7 +2538,7 @@
    ]
   },
   "3437.HK": {
-   "name": "Bosera China Reform Hong Kong Central-SOEs High Dividend Yield Index ETF",
+   "name": "SOEs High Dividend Yield Index ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2582,7 +2549,7 @@
    ]
   },
   "3438.HK": {
-   "name": "Hang Seng Investment Funds Series IV- Hang Seng Ai Advancement Etf",
+   "name": "Hang Seng AI Advancement ETF (Listed Class) - HKD",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2615,7 +2582,7 @@
    ]
   },
   "3444.HK": {
-   "name": "Hang Seng Ftse Hong Kong Equity ETF",
+   "name": "Hang Seng FTSE Hong Kong Equity ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2626,7 +2593,7 @@
    ]
   },
   "3447.HK": {
-   "name": "CSOP ETF Series II - CSOP FTSE Asia Pacific Select REITs ETF",
+   "name": "CSOP FTSE Asia Pacific Select REITs ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2637,7 +2604,7 @@
    ]
   },
   "3448.HK": {
-   "name": "Global X Exchange Traded Funds Series Ofc - Global X China Core Tech Etf",
+   "name": "Global X China Core TECH ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2648,7 +2615,7 @@
    ]
   },
   "3451.HK": {
-   "name": "Global X Exchange Traded Funds Series Ofc - Global X Nasdaq 100 Covered Call Active Etf",
+   "name": "Global X NADAQ 100 Covered Call Active ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2659,7 +2626,7 @@
    ]
   },
   "3453.HK": {
-   "name": "Premia Etf Series - Premia Ftse Twse Taiwan 50 Etf",
+   "name": "Premia FTSE TWSE Taiwan 50 ETF Listed Distributing Class",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2681,7 +2648,7 @@
    ]
   },
   "3459.HK": {
-   "name": "Chinaamc Choice Fund - Chinaamc Ftse Hong Kong Growth Etf",
+   "name": "ChinaAMC FTSE Hong Kong Growth ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2692,7 +2659,7 @@
    ]
   },
   "3478.HK": {
-   "name": "Premia Partners Company Ltd - Bochk Saudi Arabia Government Sukuk Fund",
+   "name": "Premia BOCHK Saudi Arabia Government Sukuk ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2703,7 +2670,7 @@
    ]
   },
   "3479.HK": {
-   "name": "Chinaamc Hk-Us Halo Etf",
+   "name": "ChinaAMC HK-US HALO ETF- Class B RMB Units",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2714,7 +2681,7 @@
    ]
   },
   "3486.HK": {
-   "name": "E Fund ETFs Trust - E Fund (HK) Solactive Asia Semiconductor Select Index ETF",
+   "name": "E Fund (HK) Solactive Asia Semiconductor Select Index ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2740,14 +2707,14 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-07",
+   "runs": 3,
+   "lastAsOf": "2026-12-08",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
   },
   "3510.HK": {
-   "name": "Ping An Ai Select Etf",
+   "name": "Ping An AI Select ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2758,7 +2725,7 @@
    ]
   },
   "3516.HK": {
-   "name": "Bosera Hkex Krx Semiconductor Index Etf",
+   "name": "Bosera HKEX KRX Semiconductor Index ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2769,7 +2736,7 @@
    ]
   },
   "3519.HK": {
-   "name": "Hang Seng Hscei Covered Call Active Etf",
+   "name": "Hang Seng HSCEI Covered Call Active ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2780,7 +2747,7 @@
    ]
   },
   "3525.HK": {
-   "name": "Chinaamc Choice Fund - Chinaamc Franklin Ftse Global Innovative Drugs Etf",
+   "name": "ChinaAMC Franklin FTSE Innovative Drugs ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2791,7 +2758,7 @@
    ]
   },
   "3533.HK": {
-   "name": "Global X Exchange Traded Funds Series Ofc - Global X Gold Covered Call Active Etf",
+   "name": "Global X Gold Covered Call Active ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2802,7 +2769,7 @@
    ]
   },
   "3535.HK": {
-   "name": "Csop Nomura Ftse Hk-japan Cash Flow Index Etf",
+   "name": "CSOP Nomura FTSE HK-Japan Equity Cash Flow Focus Index ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2835,7 +2802,7 @@
    ]
   },
   "3566.HK": {
-   "name": "GFI ETF UNIT TRUST - GF MSCI Global Strategic Metals Select ETF",
+   "name": "GF MSCI Global Strategic Metals Select ETF HKD Inc",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2846,7 +2813,7 @@
    ]
   },
   "3569.HK": {
-   "name": "Huatai-pcg Public Open-ended Fund Company - Huatai-pcg Hkex Krx Semiconductor Index Etf",
+   "name": "Huatai-PCG HKEX KRX Semiconductor Index ETF HKD",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2861,14 +2828,14 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-07",
+   "runs": 3,
+   "lastAsOf": "2026-12-08",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
   },
   "3585.HK": {
-   "name": "Guotai Haitong Global Future Tech Etf",
+   "name": "Guotai Haitong Global Future Tech ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2879,7 +2846,7 @@
    ]
   },
   "3587.HK": {
-   "name": "Icbc Ubs Etf Series - Icbc Ubs Hk-Global Artificial Intelligence Etf",
+   "name": "ICBC UBS HK-Global Artificial Intelligence ETF (Listed Class)",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2890,7 +2857,7 @@
    ]
   },
   "3589.HK": {
-   "name": "Hang Seng Investment Funds Series IV - Hang Seng Tech Covered Call Active ETF",
+   "name": "Hang Seng TECH Covered Call Active ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2901,7 +2868,7 @@
    ]
   },
   "3590.HK": {
-   "name": "Chinaamc Choice Fund - Chinaamc FTSE Hong Kong High Dividend Income ETF",
+   "name": "ChinaAMC FTSE Hong Kong High Dividend Income ETF Distribution",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2912,7 +2879,7 @@
    ]
   },
   "3592.HK": {
-   "name": "Chinaamc Choice Fund - Chinaamc FTSE Hong Kong High Dividend Income ETF",
+   "name": "ChinaAMC FTSE Hong Kong High Dividend Income ETF Accumulation",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -4085,7 +4052,7 @@
    "evictedAt": "2026-12-07"
   },
   "3066.HK": {
-   "name": "CSOP ETF Series - CSOP Bitcoin Futures ETF",
+   "name": "CSOP Bitcoin Futures ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-06",
@@ -4096,7 +4063,7 @@
    ]
   },
   "3412.HK": {
-   "name": "VGrowth Digital Payments ETF",
+   "name": "Doo Wealth Selected Digital Payments ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-06",
@@ -4107,7 +4074,7 @@
    ]
   },
   "3473.HK": {
-   "name": "Csop Etf Series - Csop Ftse Asia Tech Index Etf",
+   "name": "CSOP FTSE Asia Tech Index ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-06",
@@ -4118,7 +4085,7 @@
    ]
   },
   "3187.HK": {
-   "name": "Samsung ETFs Trust II - Samsung S&P High Dividend APAC EX NZ REITs ETF",
+   "name": "Samsung S&P High Dividend APAC ex NZ REITs ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-07",
@@ -4221,7 +4188,7 @@
    ]
   },
   "3012.HK": {
-   "name": "AMUNDI ETF Series - AMUNDI Hang Seng HK 35 Index ETF",
+   "name": "Amundi Hang Seng HK 35 Index ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-08",
@@ -4287,6 +4254,150 @@
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌"
+   ]
+  },
+  "BCE": {
+   "name": "BCE Inc.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-08",
+   "runs": 1,
+   "lastAsOf": "2026-12-08",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "派息大減"
+   ]
+  },
+  "2810.HK": {
+   "name": "Premia Emerging ASEAN Titans 100 ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-08",
+   "runs": 1,
+   "lastAsOf": "2026-12-08",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3001.HK": {
+   "name": "Premia China USD Property Bond ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-08",
+   "runs": 1,
+   "lastAsOf": "2026-12-07",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3139.HK": {
+   "name": "Global X EV and Humanoid Robot Active ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-08",
+   "runs": 1,
+   "lastAsOf": "2026-12-07",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3143.HK": {
+   "name": "Da Cheng Galaxy HKEX Bursa Malaysia Large Cap ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-08",
+   "runs": 1,
+   "lastAsOf": "2026-12-07",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3156.HK": {
+   "name": "Bosera 20+ Year US Treasury Bond ETF Distributing",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-08",
+   "runs": 1,
+   "lastAsOf": "2026-12-07",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3161.HK": {
+   "name": "ChinaAMC RMB Money Market ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-08",
+   "runs": 1,
+   "lastAsOf": "2026-12-08",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3402.HK": {
+   "name": "Global X G2 Tech ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-08",
+   "runs": 1,
+   "lastAsOf": "2026-12-07",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3460.HK": {
+   "name": "ChinaAMC Solana ETF Acc",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-08",
+   "runs": 1,
+   "lastAsOf": "2026-12-08",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3499.HK": {
+   "name": "CSOP Solactive Asia AI Bottleneck Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-08",
+   "runs": 1,
+   "lastAsOf": "2026-12-08",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3520.HK": {
+   "name": "ChinaAMC Franklin HK-US Equity Cash Flow Focus ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-08",
+   "runs": 1,
+   "lastAsOf": "2026-12-07",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3537.HK": {
+   "name": "CSOP KOSPI 200 Covered Call Active ETF USD",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-08",
+   "runs": 1,
+   "lastAsOf": "2026-12-08",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3599.HK": {
+   "name": "GF HKEX Tech & US Tech 100 Index ETF HKD Inc",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-08",
+   "runs": 1,
+   "lastAsOf": "2026-12-07",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
    ]
   }
  }
