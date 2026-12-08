@@ -142,8 +142,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 2,
-   "lastAsOf": "2026-12-07",
+   "runs": 3,
+   "lastAsOf": "2026-12-08",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
