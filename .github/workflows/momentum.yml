@@ -1,4 +1,4 @@
-name: 強積金規則回測（ETF／股票）
+name: 回測：強積金規則及收息策略
 
 on:
   workflow_dispatch:
@@ -30,22 +30,24 @@ jobs:
           key: etf-cache-${{ github.run_id }}
           restore-keys: etf-cache-
       - name: 自測計算
-        run: node momentum.mjs --selftest
+        run: node momentum.mjs --selftest && node strategies.mjs --selftest
       - name: 回測
         env:
           SPREAD: ${{ inputs.spread }}
-        run: node momentum.mjs --spread="${SPREAD:-0.2}"
+        run: |
+          node momentum.mjs --spread="${SPREAD:-0.2}"
+          node strategies.mjs --spread="${SPREAD:-0.2}"
       - name: 在頁面顯示結果
         if: always()
-        run: test -f momentum_summary.md && cat momentum_summary.md >> "$GITHUB_STEP_SUMMARY" || true
+        run: for f in strategies_summary.md momentum_summary.md; do test -f $f && cat $f >> "$GITHUB_STEP_SUMMARY"; done; true
       - name: 提交報告
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add debug/momentum_report.md
+          for f in debug/momentum_report.md debug/strategies_report.md; do test -f $f && git add $f; done
           if git diff --cached --quiet; then
             echo "沒有變化"
           else
-            git commit -m "debug: 強積金規則回測 $(date -u +%Y-%m-%dT%H:%MZ)"
+            git commit -m "debug: 回測 $(date -u +%Y-%m-%dT%H:%MZ)"
             for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
           fi
