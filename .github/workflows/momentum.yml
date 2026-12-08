@@ -1,0 +1,51 @@
+name: 強積金規則回測（ETF／股票）
+
+on:
+  workflow_dispatch:
+    inputs:
+      spread:
+        description: 假設買賣差價 %（每次買或賣各計一半）
+        default: '0.2'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: etf-radar
+  cancel-in-progress: false
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 取回「收息 ETF 雷達」的歷史數據緩存
+        uses: actions/cache/restore@v4
+        with:
+          path: data/cache
+          key: etf-cache-${{ github.run_id }}
+          restore-keys: etf-cache-
+      - name: 自測計算
+        run: node momentum.mjs --selftest
+      - name: 回測
+        env:
+          SPREAD: ${{ inputs.spread }}
+        run: node momentum.mjs --spread="${SPREAD:-0.2}"
+      - name: 在頁面顯示結果
+        if: always()
+        run: test -f momentum_summary.md && cat momentum_summary.md >> "$GITHUB_STEP_SUMMARY" || true
+      - name: 提交報告
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add debug/momentum_report.md
+          if git diff --cached --quiet; then
+            echo "沒有變化"
+          else
+            git commit -m "debug: 強積金規則回測 $(date -u +%Y-%m-%dT%H:%MZ)"
+            for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+          fi
