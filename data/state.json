@@ -17,8 +17,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -28,8 +28,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -39,8 +39,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -50,8 +50,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -61,8 +61,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -120,8 +120,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -131,8 +131,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -142,8 +142,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -165,8 +165,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -176,8 +176,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -187,8 +187,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -284,8 +284,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -307,8 +307,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "派息大減"
    ]
@@ -331,8 +331,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -342,11 +342,10 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
-    "股價長期下跌（賺息蝕價）",
-    "派息大減"
+    "股價長期下跌（賺息蝕價）"
    ]
   },
   "GMIE": {
@@ -354,8 +353,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -390,8 +389,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -401,8 +400,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -438,8 +437,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -449,8 +448,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -484,8 +483,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -546,8 +545,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 9,
-   "lastAsOf": "2026-12-17",
+   "runs": 10,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -593,8 +592,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -604,8 +603,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -615,8 +614,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -675,8 +674,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -722,8 +721,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 9,
-   "lastAsOf": "2026-12-17",
+   "runs": 10,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -4370,8 +4369,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-10",
-   "runs": 6,
-   "lastAsOf": "2026-12-17",
+   "runs": 7,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -4381,8 +4380,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-10",
-   "runs": 6,
-   "lastAsOf": "2026-12-17",
+   "runs": 7,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -4435,17 +4434,6 @@
    ],
    "evictedAt": "2026-12-15"
   },
-  "DUSG": {
-   "name": "U.S. Small Cap Growth Portfolio: ETF Class Shares",
-   "kind": "etf",
-   "market": "US",
-   "redSince": "2026-12-14",
-   "runs": 4,
-   "lastAsOf": "2026-12-17",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
   "TROW": {
    "name": "T. Rowe Price Group, Inc.",
    "kind": "stock",
@@ -4463,8 +4451,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-14",
-   "runs": 4,
-   "lastAsOf": "2026-12-17",
+   "runs": 5,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -4474,8 +4462,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-14",
-   "runs": 4,
-   "lastAsOf": "2026-12-17",
+   "runs": 5,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -4485,8 +4473,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-14",
-   "runs": 4,
-   "lastAsOf": "2026-12-17",
+   "runs": 5,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -4496,8 +4484,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-14",
-   "runs": 4,
-   "lastAsOf": "2026-12-17",
+   "runs": 5,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -4507,8 +4495,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-14",
-   "runs": 4,
-   "lastAsOf": "2026-12-17",
+   "runs": 5,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -4518,8 +4506,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-14",
-   "runs": 4,
-   "lastAsOf": "2026-12-17",
+   "runs": 5,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -4619,8 +4607,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-16",
-   "runs": 2,
-   "lastAsOf": "2026-12-17",
+   "runs": 3,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -4637,70 +4625,15 @@
    ],
    "evictedAt": "2026-12-18"
   },
-  "ACWX": {
-   "name": "iShares MSCI ACWI ex U.S. ETF",
-   "kind": "etf",
-   "market": "US",
-   "redSince": "2026-12-17",
-   "runs": 1,
-   "lastAsOf": "2026-12-17",
-   "reasons": [
-    "派息大減"
-   ]
-  },
   "BNDW": {
    "name": "Vanguard Total World Bond ETF",
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-17",
-   "runs": 1,
-   "lastAsOf": "2026-12-17",
+   "runs": 2,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "EMXC": {
-   "name": "iShares MSCI Emerging Markets ex China ETF",
-   "kind": "etf",
-   "market": "US",
-   "redSince": "2026-12-17",
-   "runs": 1,
-   "lastAsOf": "2026-12-17",
-   "reasons": [
-    "派息大減"
-   ]
-  },
-  "IXUS": {
-   "name": "iShares Core MSCI Total International Stock ETF",
-   "kind": "etf",
-   "market": "US",
-   "redSince": "2026-12-17",
-   "runs": 1,
-   "lastAsOf": "2026-12-17",
-   "reasons": [
-    "派息大減"
-   ]
-  },
-  "SCZ": {
-   "name": "iShares MSCI EAFE Small-Cap ETF",
-   "kind": "etf",
-   "market": "US",
-   "redSince": "2026-12-17",
-   "runs": 1,
-   "lastAsOf": "2026-12-17",
-   "reasons": [
-    "派息大減"
-   ]
-  },
-  "SOXX": {
-   "name": "iShares Semiconductor ETF",
-   "kind": "etf",
-   "market": "US",
-   "redSince": "2026-12-17",
-   "runs": 1,
-   "lastAsOf": "2026-12-17",
-   "reasons": [
-    "派息大減"
    ]
   },
   "EFG": {
@@ -4708,19 +4641,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-17",
-   "runs": 1,
-   "lastAsOf": "2026-12-17",
-   "reasons": [
-    "派息大減"
-   ]
-  },
-  "EPP": {
-   "name": "iShares MSCI Pacific ex Japan ETF",
-   "kind": "etf",
-   "market": "US",
-   "redSince": "2026-12-17",
-   "runs": 1,
-   "lastAsOf": "2026-12-17",
+   "runs": 2,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "派息大減"
    ]
@@ -4730,8 +4652,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-17",
-   "runs": 1,
-   "lastAsOf": "2026-12-17",
+   "runs": 2,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "派息大減"
    ]
@@ -4741,19 +4663,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-17",
-   "runs": 1,
-   "lastAsOf": "2026-12-17",
-   "reasons": [
-    "派息大減"
-   ]
-  },
-  "EWU": {
-   "name": "iShares MSCI United Kingdom ETF",
-   "kind": "etf",
-   "market": "US",
-   "redSince": "2026-12-17",
-   "runs": 1,
-   "lastAsOf": "2026-12-17",
+   "runs": 2,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "派息大減"
    ]
@@ -4763,41 +4674,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-17",
-   "runs": 1,
-   "lastAsOf": "2026-12-17",
-   "reasons": [
-    "派息大減"
-   ]
-  },
-  "FXI": {
-   "name": "iShares China Large-Cap ETF",
-   "kind": "etf",
-   "market": "US",
-   "redSince": "2026-12-17",
-   "runs": 1,
-   "lastAsOf": "2026-12-17",
-   "reasons": [
-    "派息大減"
-   ]
-  },
-  "IDEV": {
-   "name": "iShares Core MSCI International Developed Markets ETF",
-   "kind": "etf",
-   "market": "US",
-   "redSince": "2026-12-17",
-   "runs": 1,
-   "lastAsOf": "2026-12-17",
-   "reasons": [
-    "派息大減"
-   ]
-  },
-  "ILF": {
-   "name": "iShares Latin America 40 ETF",
-   "kind": "etf",
-   "market": "US",
-   "redSince": "2026-12-17",
-   "runs": 1,
-   "lastAsOf": "2026-12-17",
+   "runs": 2,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "派息大減"
    ]
@@ -4807,8 +4685,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-17",
-   "runs": 1,
-   "lastAsOf": "2026-12-17",
+   "runs": 2,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "派息大減"
    ]
@@ -4839,6 +4717,28 @@
    "name": "GT BTC",
    "kind": "etf",
    "market": "HK",
+   "redSince": "2026-12-18",
+   "runs": 1,
+   "lastAsOf": "2026-12-18",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "JD": {
+   "name": "JD.com, Inc.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-18",
+   "runs": 1,
+   "lastAsOf": "2026-12-18",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "PFE": {
+   "name": "Pfizer Inc.",
+   "kind": "stock",
+   "market": "US",
    "redSince": "2026-12-18",
    "runs": 1,
    "lastAsOf": "2026-12-18",
