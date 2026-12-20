@@ -1913,45 +1913,12 @@
     "股價長期下跌（賺息蝕價）"
    ]
   },
-  "3008.HK": {
-   "name": "Bosera Global Exchange Traded Funds Series Open-ended Fund Company - Bosera Hashkey Bitcoin Etf",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "3009.HK": {
-   "name": "Bosera Global Exchange Traded Funds Series Open-ended Fund Company - Bosera Hashkey Ether ETF",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-05",
-   "runs": 11,
-   "lastAsOf": "2026-12-18",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
   "3014.HK": {
    "name": "Global X Exchange Traded Funds Series OFC - Global X Copper Miners ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
    "runs": 9,
-   "lastAsOf": "2026-12-18",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "3030.HK": {
-   "name": "Csop Etf Series Ii - Csop Gold Etf",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-05",
-   "runs": 12,
    "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
@@ -1992,28 +1959,6 @@
   },
   "3037.HK": {
    "name": "CSOP ETF Series III - CSOP Hang Seng Index ETF",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "3042.HK": {
-   "name": "China Asset Management (Hong Kong) Limited - Select OFC Bitcoin ETF Fund",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "3046.HK": {
-   "name": "China Asset Management (Hong Kong) Limited - Select OFC Ether ETF Fund",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2127,8 +2072,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 9,
-   "lastAsOf": "2026-12-17",
+   "runs": 10,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2257,17 +2202,6 @@
   },
   "3174.HK": {
    "name": "CSOP ETF Series OFC - CSOP Hang Seng Biotech ETF",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "3179.HK": {
-   "name": "Harvest Ether Spot ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2471,45 +2405,12 @@
     "股價長期下跌（賺息蝕價）"
    ]
   },
-  "3418.HK": {
-   "name": "Chinaamc Digital Ofc - Chinaamc Digital Gold Etf",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
   "3423.HK": {
    "name": "CMS VP Hang Seng Tech & US Semiconductors Index ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
    "runs": 12,
-   "lastAsOf": "2026-12-18",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "3425.HK": {
-   "name": "Microbit Funds Series (Hong Kong) Etf Ofc - Microbit Ether Spot Etf",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-05",
-   "runs": 11,
-   "lastAsOf": "2026-12-18",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "3430.HK": {
-   "name": "Microbit Bitcoin Spot Etf",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-05",
-   "runs": 10,
    "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
@@ -2548,17 +2449,6 @@
     "股價長期下跌（賺息蝕價）"
    ]
   },
-  "3439.HK": {
-   "name": "Harvest Bitcoin Spot ETF",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
   "3442.HK": {
    "name": "CSOP Hang Seng HK-US TECH ETF",
    "kind": "etf",
@@ -2576,17 +2466,6 @@
    "market": "HK",
    "redSince": "2026-12-05",
    "runs": 9,
-   "lastAsOf": "2026-12-17",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "3447.HK": {
-   "name": "CSOP ETF Series II - CSOP FTSE Asia Pacific Select REITs ETF",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-05",
-   "runs": 10,
    "lastAsOf": "2026-12-17",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
@@ -2614,17 +2493,6 @@
     "股價長期下跌（賺息蝕價）"
    ]
   },
-  "3453.HK": {
-   "name": "Premia Etf Series - Premia Ftse Twse Taiwan 50 Etf",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
-   "reasons": [
-    "派息大減"
-   ]
-  },
   "3456.HK": {
    "name": "E Fund (Hk) Hkex Tech 100 Index Etf",
    "kind": "etf",
@@ -2641,8 +2509,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2718,8 +2586,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 11,
-   "lastAsOf": "2026-12-17",
+   "runs": 12,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2817,8 +2685,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 8,
-   "lastAsOf": "2026-12-17",
+   "runs": 9,
+   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -4132,17 +4000,6 @@
    ],
    "evictedAt": "2026-12-08"
   },
-  "3012.HK": {
-   "name": "AMUNDI ETF Series - AMUNDI Hang Seng HK 35 Index ETF",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-08",
-   "runs": 8,
-   "lastAsOf": "2026-12-17",
-   "reasons": [
-    "派息大減"
-   ]
-  },
   "MCHP": {
    "name": "Microchip Technology Incorporated",
    "kind": "stock",
@@ -4258,17 +4115,6 @@
    "redSince": "2026-12-08",
    "runs": 8,
    "lastAsOf": "2026-12-17",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "3460.HK": {
-   "name": "China Asset Management (HK) - Solana ETF",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-08",
-   "runs": 9,
-   "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -4580,17 +4426,6 @@
     "股價長期下跌（賺息蝕價）"
    ]
   },
-  "3520.HK": {
-   "name": "Chinaamc Choice Fund - Chinaamc Franklin Hk-US Equity Cash Flow Focus ETF",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-16",
-   "runs": 3,
-   "lastAsOf": "2026-12-17",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
   "3599.HK": {
    "name": "Gfi Etf Unit Trust - Gf Hkex Tech & Us Tech 100 Index Etf",
    "kind": "etf",
@@ -4740,6 +4575,129 @@
    "kind": "stock",
    "market": "US",
    "redSince": "2026-12-18",
+   "runs": 1,
+   "lastAsOf": "2026-12-18",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "RCI": {
+   "name": "Rogers Communications Inc.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-20",
+   "runs": 1,
+   "lastAsOf": "2026-12-18",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "STZ": {
+   "name": "Constellation Brands, Inc.",
+   "kind": "stock",
+   "market": "US",
+   "redSince": "2026-12-20",
+   "runs": 1,
+   "lastAsOf": "2026-12-18",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "0151.HK": {
+   "name": "Want Want China Holdings Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-20",
+   "runs": 1,
+   "lastAsOf": "2026-12-18",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌",
+    "派息大減"
+   ]
+  },
+  "3003.HK": {
+   "name": "CSOP Asset Management Limited-CSOP MSCI China A 50 Connect ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-20",
+   "runs": 1,
+   "lastAsOf": "2026-12-18",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3108.HK": {
+   "name": "Harvest Funds Series (Hong Kong) ETF - Harvest CSI 300 ESG Leaders Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-20",
+   "runs": 1,
+   "lastAsOf": "2026-12-18",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3109.HK": {
+   "name": "Csop Asset Management Limited - CSOP STAR 50 Index ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-20",
+   "runs": 1,
+   "lastAsOf": "2026-12-18",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3111.HK": {
+   "name": "E FUND MANAGEMENT(HK) CO LIMITED - MSCI CHINA A50 CONNECT ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-20",
+   "runs": 1,
+   "lastAsOf": "2026-12-18",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3151.HK": {
+   "name": "Premia China STAR50 ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-20",
+   "runs": 1,
+   "lastAsOf": "2026-12-18",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3199.HK": {
+   "name": "CSOP ETF Series II - CSOP China 5-Year Treasury Bond ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-20",
+   "runs": 1,
+   "lastAsOf": "2026-12-18",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3420.HK": {
+   "name": "Value Partners RMB Money Market ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-20",
+   "runs": 1,
+   "lastAsOf": "2026-12-18",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3461.HK": {
+   "name": "Chinaamc Rmb Digital Money Market Fund",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-20",
    "runs": 1,
    "lastAsOf": "2026-12-18",
    "reasons": [
