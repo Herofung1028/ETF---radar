@@ -1704,8 +1704,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-18",
+   "runs": 11,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1715,8 +1715,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1726,8 +1726,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1737,8 +1737,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 9,
-   "lastAsOf": "2026-12-18",
+   "runs": 10,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1748,8 +1748,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1759,8 +1759,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "派息大減"
    ]
@@ -1770,19 +1770,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "2826.HK": {
-   "name": "Global X ETF Series - Global X China Cloud Computing ETF",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1792,8 +1781,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 9,
-   "lastAsOf": "2026-12-18",
+   "runs": 10,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1814,8 +1803,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "派息大減"
    ]
@@ -1825,8 +1814,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1836,8 +1825,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1918,8 +1907,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 9,
-   "lastAsOf": "2026-12-18",
+   "runs": 10,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1929,8 +1918,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1940,8 +1929,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1951,8 +1940,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1962,8 +1951,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1973,8 +1962,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-17",
+   "runs": 11,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1984,8 +1973,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1995,8 +1984,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2006,10 +1995,11 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
-    "股價長期下跌（賺息蝕價）"
+    "股價長期下跌（賺息蝕價）",
+    "派息大減"
    ]
   },
   "3081.HK": {
@@ -2017,8 +2007,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2039,8 +2029,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2050,10 +2040,11 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
-    "股價長期下跌（賺息蝕價）"
+    "股價長期下跌（賺息蝕價）",
+    "派息大減"
    ]
   },
   "3093.HK": {
@@ -2061,8 +2052,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-18",
+   "runs": 11,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2094,8 +2085,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2105,8 +2096,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 9,
-   "lastAsOf": "2026-12-18",
+   "runs": 10,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2139,8 +2130,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2161,8 +2152,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2183,8 +2174,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 11,
-   "lastAsOf": "2026-12-18",
+   "runs": 12,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2194,8 +2185,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2205,8 +2196,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2238,8 +2229,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 11,
-   "lastAsOf": "2026-12-18",
+   "runs": 12,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2249,8 +2240,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "派息大減"
    ]
@@ -2260,8 +2251,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2355,8 +2346,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2366,8 +2357,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 11,
-   "lastAsOf": "2026-12-18",
+   "runs": 12,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2377,8 +2368,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 11,
-   "lastAsOf": "2026-12-18",
+   "runs": 12,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2388,8 +2379,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2399,8 +2390,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2410,8 +2401,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2421,8 +2412,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 9,
-   "lastAsOf": "2026-12-17",
+   "runs": 10,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2432,8 +2423,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2443,8 +2434,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 11,
-   "lastAsOf": "2026-12-18",
+   "runs": 12,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2454,8 +2445,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2476,8 +2467,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2487,8 +2478,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2498,8 +2489,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 11,
-   "lastAsOf": "2026-12-18",
+   "runs": 12,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2542,8 +2533,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2553,8 +2544,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2575,8 +2566,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 9,
-   "lastAsOf": "2026-12-18",
+   "runs": 10,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2597,8 +2588,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 11,
-   "lastAsOf": "2026-12-18",
+   "runs": 12,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2619,8 +2610,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2630,8 +2621,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2652,8 +2643,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2674,8 +2665,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2696,8 +2687,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 11,
-   "lastAsOf": "2026-12-18",
+   "runs": 12,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2718,8 +2709,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2729,8 +2720,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-18",
+   "runs": 13,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2740,8 +2731,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 11,
-   "lastAsOf": "2026-12-18",
+   "runs": 12,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3913,8 +3904,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-06",
-   "runs": 11,
-   "lastAsOf": "2026-12-18",
+   "runs": 12,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3924,8 +3915,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-06",
-   "runs": 11,
-   "lastAsOf": "2026-12-18",
+   "runs": 12,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -3935,19 +3926,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-07",
-   "runs": 8,
-   "lastAsOf": "2026-12-17",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "3428.HK": {
-   "name": "Global X China Life Franklin HK-US Equity Select ETF",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-07",
-   "runs": 10,
-   "lastAsOf": "2026-12-18",
+   "runs": 9,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -4124,8 +4104,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-08",
-   "runs": 9,
-   "lastAsOf": "2026-12-18",
+   "runs": 10,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -4135,8 +4115,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-08",
-   "runs": 9,
-   "lastAsOf": "2026-12-18",
+   "runs": 10,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -4158,8 +4138,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-09",
-   "runs": 8,
-   "lastAsOf": "2026-12-18",
+   "runs": 9,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "派息大減"
    ]
@@ -4169,8 +4149,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-09",
-   "runs": 6,
-   "lastAsOf": "2026-12-17",
+   "runs": 7,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -4370,17 +4350,6 @@
    ],
    "evictedAt": "2026-12-16"
   },
-  "3050.HK": {
-   "name": "Global X China Global Leaders ETF",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-15",
-   "runs": 4,
-   "lastAsOf": "2026-12-18",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
   "HSY": {
    "name": "The Hershey Company",
    "kind": "stock",
@@ -4406,17 +4375,6 @@
   },
   "3158.HK": {
    "name": "Global X K-pop and Culture ETF",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-16",
-   "runs": 2,
-   "lastAsOf": "2026-12-17",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "3477.HK": {
-   "name": "Ping An Of China Trust - Ping An East-west Select Etf",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-16",
@@ -4526,27 +4484,17 @@
     "派息大減"
    ]
   },
-  "3161.HK": {
-   "name": "Chinaamc Global Etf Series - Chinaamc Rmb Money Market Etf",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-18",
-   "runs": 1,
-   "lastAsOf": "2026-12-18",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
   "3328.HK": {
    "name": "Bank of Communications Co., Ltd.",
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-18",
-   "runs": 1,
-   "lastAsOf": "2026-12-18",
+   "runs": 2,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "派息大減"
-   ]
+   ],
+   "evictedAt": "2026-12-21"
   },
   "3556.HK": {
    "name": "GT BTC",
@@ -4608,79 +4556,14 @@
    "kind": "stock",
    "market": "HK",
    "redSince": "2026-12-20",
-   "runs": 1,
-   "lastAsOf": "2026-12-18",
+   "runs": 2,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）",
     "近 1 年股價急跌",
     "派息大減"
-   ]
-  },
-  "3003.HK": {
-   "name": "CSOP Asset Management Limited-CSOP MSCI China A 50 Connect ETF",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-20",
-   "runs": 1,
-   "lastAsOf": "2026-12-18",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "3108.HK": {
-   "name": "Harvest Funds Series (Hong Kong) ETF - Harvest CSI 300 ESG Leaders Index ETF",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-20",
-   "runs": 1,
-   "lastAsOf": "2026-12-18",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "3109.HK": {
-   "name": "Csop Asset Management Limited - CSOP STAR 50 Index ETF",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-20",
-   "runs": 1,
-   "lastAsOf": "2026-12-18",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "3111.HK": {
-   "name": "E FUND MANAGEMENT(HK) CO LIMITED - MSCI CHINA A50 CONNECT ETF",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-20",
-   "runs": 1,
-   "lastAsOf": "2026-12-18",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "3151.HK": {
-   "name": "Premia China STAR50 ETF",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-20",
-   "runs": 1,
-   "lastAsOf": "2026-12-18",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "3199.HK": {
-   "name": "CSOP ETF Series II - CSOP China 5-Year Treasury Bond ETF",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-20",
-   "runs": 1,
-   "lastAsOf": "2026-12-18",
-   "reasons": [
-    "股價長期下跌（賺息蝕價）"
-   ]
+   ],
+   "evictedAt": "2026-12-21"
   },
   "3420.HK": {
    "name": "Value Partners RMB Money Market ETF",
@@ -4700,6 +4583,116 @@
    "redSince": "2026-12-20",
    "runs": 1,
    "lastAsOf": "2026-12-18",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "2822.HK": {
+   "name": "CSOP ETF Series - CSOP FTSE China A50 ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-21",
+   "runs": 1,
+   "lastAsOf": "2026-12-21",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "3008.HK": {
+   "name": "Bosera Global Exchange Traded Funds Series Open-ended Fund Company - Bosera Hashkey Bitcoin Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-21",
+   "runs": 1,
+   "lastAsOf": "2026-12-21",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3030.HK": {
+   "name": "Csop Etf Series Ii - Csop Gold Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-21",
+   "runs": 1,
+   "lastAsOf": "2026-12-21",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3042.HK": {
+   "name": "China Asset Management (Hong Kong) Limited - Select OFC Bitcoin ETF Fund",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-21",
+   "runs": 1,
+   "lastAsOf": "2026-12-21",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3418.HK": {
+   "name": "Chinaamc Digital Ofc - Chinaamc Digital Gold Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-21",
+   "runs": 1,
+   "lastAsOf": "2026-12-21",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3430.HK": {
+   "name": "Microbit Bitcoin Spot Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-21",
+   "runs": 1,
+   "lastAsOf": "2026-12-21",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3439.HK": {
+   "name": "Harvest Bitcoin Spot ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-21",
+   "runs": 1,
+   "lastAsOf": "2026-12-21",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3453.HK": {
+   "name": "Premia Etf Series - Premia Ftse Twse Taiwan 50 Etf",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-21",
+   "runs": 1,
+   "lastAsOf": "2026-12-21",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "3460.HK": {
+   "name": "China Asset Management (HK) - Solana ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-21",
+   "runs": 1,
+   "lastAsOf": "2026-12-21",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
+   ]
+  },
+  "3520.HK": {
+   "name": "Chinaamc Choice Fund - Chinaamc Franklin Hk-US Equity Cash Flow Focus ETF",
+   "kind": "etf",
+   "market": "HK",
+   "redSince": "2026-12-21",
+   "runs": 1,
+   "lastAsOf": "2026-12-17",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
