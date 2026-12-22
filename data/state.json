@@ -2489,8 +2489,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-21",
+   "runs": 13,
+   "lastAsOf": "2026-12-22",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2555,8 +2555,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 9,
-   "lastAsOf": "2026-12-18",
+   "runs": 10,
+   "lastAsOf": "2026-12-22",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2632,8 +2632,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 9,
-   "lastAsOf": "2026-12-18",
+   "runs": 10,
+   "lastAsOf": "2026-12-22",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -2676,8 +2676,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
-   "runs": 9,
-   "lastAsOf": "2026-12-18",
+   "runs": 10,
+   "lastAsOf": "2026-12-22",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -4502,8 +4502,8 @@
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-18",
-   "runs": 1,
-   "lastAsOf": "2026-12-18",
+   "runs": 2,
+   "lastAsOf": "2026-12-22",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -4590,17 +4590,6 @@
    "lastAsOf": "2026-12-18",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
-   ]
-  },
-  "2822.HK": {
-   "name": "CSOP ETF Series - CSOP FTSE China A50 ETF",
-   "kind": "etf",
-   "market": "HK",
-   "redSince": "2026-12-21",
-   "runs": 1,
-   "lastAsOf": "2026-12-21",
-   "reasons": [
-    "派息大減"
    ]
   },
   "3008.HK": {
