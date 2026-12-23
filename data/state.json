@@ -28,8 +28,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-21",
+   "runs": 13,
+   "lastAsOf": "2026-12-22",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -39,8 +39,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-21",
+   "runs": 13,
+   "lastAsOf": "2026-12-22",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -142,8 +142,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-21",
+   "runs": 13,
+   "lastAsOf": "2026-12-22",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -353,8 +353,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 12,
-   "lastAsOf": "2026-12-21",
+   "runs": 13,
+   "lastAsOf": "2026-12-22",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -4206,8 +4206,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-10",
-   "runs": 7,
-   "lastAsOf": "2026-12-18",
+   "runs": 8,
+   "lastAsOf": "2026-12-21",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -4755,6 +4755,17 @@
    "lastAsOf": "2026-12-21",
    "reasons": [
     "派息大減"
+   ]
+  },
+  "ITM": {
+   "name": "VanEck Intermediate Muni ETF",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-23",
+   "runs": 1,
+   "lastAsOf": "2026-12-22",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
    ]
   }
  }
