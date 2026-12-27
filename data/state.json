@@ -545,10 +545,11 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-18",
+   "runs": 11,
+   "lastAsOf": "2026-12-24",
    "reasons": [
-    "股價長期下跌（賺息蝕價）"
+    "股價長期下跌（賺息蝕價）",
+    "派息大減"
    ]
   },
   "NMR": {
@@ -721,8 +722,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 10,
-   "lastAsOf": "2026-12-18",
+   "runs": 11,
+   "lastAsOf": "2026-12-24",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -1755,7 +1756,7 @@
    ]
   },
   "2823.HK": {
-   "name": "iShares Asia Trust - iShares FTSE A50 China Index ETF",
+   "name": "iShares FTSE China A50 ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -1799,7 +1800,7 @@
    ]
   },
   "2836.HK": {
-   "name": "iShares Asia Trust - iShares Core SENSEX India ETF",
+   "name": "iShares Core SENSEX India ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -2606,7 +2607,7 @@
    ]
   },
   "3535.HK": {
-   "name": "Csop Nomura Ftse Hk-japan Cash Flow Index Etf",
+   "name": "CSOP Nomura FTSE HK-Japan Equity Cash Flow Focus and Dividend Index ETF",
    "kind": "etf",
    "market": "HK",
    "redSince": "2026-12-05",
@@ -4277,8 +4278,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-14",
-   "runs": 5,
-   "lastAsOf": "2026-12-18",
+   "runs": 6,
+   "lastAsOf": "2026-12-24",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -4288,8 +4289,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-14",
-   "runs": 5,
-   "lastAsOf": "2026-12-18",
+   "runs": 6,
+   "lastAsOf": "2026-12-24",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -4413,8 +4414,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-17",
-   "runs": 2,
-   "lastAsOf": "2026-12-18",
+   "runs": 3,
+   "lastAsOf": "2026-12-24",
    "reasons": [
     "派息大減"
    ]
@@ -4424,8 +4425,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-17",
-   "runs": 2,
-   "lastAsOf": "2026-12-18",
+   "runs": 3,
+   "lastAsOf": "2026-12-24",
    "reasons": [
     "派息大減"
    ]
@@ -4865,6 +4866,40 @@
    "lastAsOf": "2026-12-24",
    "reasons": [
     "派息大減"
+   ]
+  },
+  "VEU": {
+   "name": "Vanguard FTSE All-World ex-US Index Fund ETF Shares",
+   "kind": "etf",
+   "market": "US",
+   "redSince": "2026-12-27",
+   "runs": 1,
+   "lastAsOf": "2026-12-24",
+   "reasons": [
+    "派息大減"
+   ]
+  },
+  "1368.HK": {
+   "name": "Xtep International Holdings Limited",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-27",
+   "runs": 1,
+   "lastAsOf": "2026-12-24",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）",
+    "近 1 年股價急跌"
+   ]
+  },
+  "6656.HK": {
+   "name": "Sigenergy Technology Co., Ltd",
+   "kind": "stock",
+   "market": "HK",
+   "redSince": "2026-12-27",
+   "runs": 1,
+   "lastAsOf": "2026-12-24",
+   "reasons": [
+    "股價長期下跌（賺息蝕價）"
    ]
   }
  }
