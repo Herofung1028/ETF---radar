@@ -28,8 +28,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 16,
-   "lastAsOf": "2026-12-28",
+   "runs": 17,
+   "lastAsOf": "2026-12-29",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -39,8 +39,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 16,
-   "lastAsOf": "2026-12-28",
+   "runs": 17,
+   "lastAsOf": "2026-12-29",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -142,8 +142,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 16,
-   "lastAsOf": "2026-12-28",
+   "runs": 17,
+   "lastAsOf": "2026-12-29",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
@@ -353,8 +353,8 @@
    "kind": "etf",
    "market": "US",
    "redSince": "2026-12-05",
-   "runs": 16,
-   "lastAsOf": "2026-12-28",
+   "runs": 17,
+   "lastAsOf": "2026-12-29",
    "reasons": [
     "股價長期下跌（賺息蝕價）"
    ]
